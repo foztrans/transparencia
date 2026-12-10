@@ -3157,11 +3157,11 @@ window.DADOS = {
     "pagantes": 669551,
     "gratuitos": 414776,
     "estudantes": null,
-    "integracao": null,
+    "integracao": 187653,
     "idosos": null,
     "pcd": null,
     "funcionarios": null,
-    "outras": null
+    "outras": 227123
    },
    "km": {
     "total": 567264.0,
@@ -3210,7 +3210,8 @@ window.DADOS = {
     "veiculos_rodaram_media": 73.8
    },
    "notas": [
-    "Neste fechamento os estudantes são contados entre os pagantes, como na prestação de contas publicada."
+    "Neste fechamento os estudantes são contados entre os pagantes, como na prestação de contas publicada.",
+    "As categorias de gratuidade deste fechamento foram calculadas a partir da planilha de medição do contrato; a prestação publicada traz apenas o total de gratuitos."
    ],
    "linhas": [
     {
@@ -4208,11 +4209,11 @@ window.DADOS = {
     "total": 1122985,
     "pagantes": 630847,
     "gratuitos": 492138,
-    "estudantes": null,
-    "integracao": null,
-    "idosos": null,
-    "pcd": null,
-    "funcionarios": null,
+    "estudantes": 118160,
+    "integracao": 194365,
+    "idosos": 134187,
+    "pcd": 39504,
+    "funcionarios": 5922,
     "outras": null
    },
    "km": {
@@ -4261,7 +4262,9 @@ window.DADOS = {
     "veiculos_rodaram_max": 88,
     "veiculos_rodaram_media": 44.5
    },
-   "notas": [],
+   "notas": [
+    "As categorias de gratuidade deste fechamento foram calculadas a partir da planilha de medição do contrato; a prestação publicada traz apenas o total de gratuitos."
+   ],
    "linhas": [
     {
      "codigo": "0005",
@@ -5323,11 +5326,11 @@ window.DADOS = {
     "total": 1126883,
     "pagantes": 583682,
     "gratuitos": 543201,
-    "estudantes": null,
-    "integracao": null,
-    "idosos": null,
-    "pcd": null,
-    "funcionarios": null,
+    "estudantes": 176312,
+    "integracao": 196008,
+    "idosos": 128252,
+    "pcd": 36398,
+    "funcionarios": 6231,
     "outras": null
    },
    "km": {
@@ -5376,7 +5379,9 @@ window.DADOS = {
     "veiculos_rodaram_max": 90,
     "veiculos_rodaram_media": 38.7
    },
-   "notas": [],
+   "notas": [
+    "As categorias de gratuidade deste fechamento foram calculadas a partir da planilha de medição do contrato; a prestação publicada traz apenas o total de gratuitos."
+   ],
    "linhas": [
     {
      "codigo": "0005",
@@ -6466,11 +6471,11 @@ window.DADOS = {
     "total": 1169960,
     "pagantes": 584129,
     "gratuitos": 585831,
-    "estudantes": null,
-    "integracao": null,
-    "idosos": null,
-    "pcd": null,
-    "funcionarios": null,
+    "estudantes": 206471,
+    "integracao": 201913,
+    "idosos": 133626,
+    "pcd": 37358,
+    "funcionarios": 6463,
     "outras": null
    },
    "km": {
@@ -6519,7 +6524,9 @@ window.DADOS = {
     "veiculos_rodaram_max": 89,
     "veiculos_rodaram_media": 63.4
    },
-   "notas": [],
+   "notas": [
+    "As categorias de gratuidade deste fechamento foram calculadas a partir da planilha de medição do contrato; a prestação publicada traz apenas o total de gratuitos."
+   ],
    "linhas": [
     {
      "codigo": "0005",
@@ -37438,7 +37445,7 @@ window.DADOS = {
    "km": {
     "total": 586014.493,
     "fonte_total": "prestação de contas publicada",
-    "its_produtiva": null,
+    "its_produtiva": 514714.7,
     "limite": 500000,
     "preco_ate": 10.07662,
     "preco_excedente": 8.677479,
@@ -37477,11 +37484,1127 @@ window.DADOS = {
     "veiculos_reserva": null,
     "veiculos_pico": 93,
     "veiculos_operantes": null,
-    "frota": []
+    "frota": [],
+    "veiculos_rodaram_max": 96,
+    "veiculos_rodaram_media": 79.6
    },
    "notas": [],
-   "linhas": [],
-   "dias": []
+   "linhas": [
+    {
+     "codigo": "0010",
+     "nome": "Cidade Nova",
+     "passageiros": 81239,
+     "gratuitos": 45832,
+     "km": 29974.8,
+     "c": {
+      "int": 13089,
+      "est": 18797,
+      "ido": 10747,
+      "pag": 35407,
+      "pcd": 2655,
+      "fun": 489,
+      "out": 55
+     }
+    },
+    {
+     "codigo": "0035",
+     "nome": "Linha 35",
+     "passageiros": 359,
+     "gratuitos": 239,
+     "km": 285.5,
+     "c": {
+      "int": 167,
+      "pag": 120,
+      "est": 47,
+      "ido": 23,
+      "fun": 2
+     }
+    },
+    {
+     "codigo": "0040",
+     "nome": "Conjunto C Rodoviária",
+     "passageiros": 25667,
+     "gratuitos": 16262,
+     "km": 18384.2,
+     "c": {
+      "int": 3983,
+      "est": 7318,
+      "ido": 3741,
+      "pcd": 1076,
+      "pag": 9405,
+      "fun": 127,
+      "out": 17
+     }
+    },
+    {
+     "codigo": "0045",
+     "nome": "TTU - Rodoviária",
+     "passageiros": 1433,
+     "gratuitos": 1071,
+     "km": 370.1,
+     "c": {
+      "int": 706,
+      "est": 174,
+      "ido": 135,
+      "pag": 362,
+      "pcd": 55,
+      "fun": 1
+     }
+    },
+    {
+     "codigo": "0050",
+     "nome": "Vila A Via Paraná",
+     "passageiros": 13946,
+     "gratuitos": 8112,
+     "km": 11609.0,
+     "c": {
+      "est": 3332,
+      "int": 2579,
+      "ido": 1846,
+      "pag": 5834,
+      "pcd": 322,
+      "fun": 22,
+      "out": 11
+     }
+    },
+    {
+     "codigo": "0055",
+     "nome": "Vila A via JK",
+     "passageiros": 11989,
+     "gratuitos": 6965,
+     "km": 9193.0,
+     "c": {
+      "int": 2504,
+      "est": 2300,
+      "ido": 1796,
+      "pag": 5024,
+      "pcd": 325,
+      "fun": 27,
+      "out": 13
+     }
+    },
+    {
+     "codigo": "0065",
+     "nome": "Universitária",
+     "passageiros": 19436,
+     "gratuitos": 13379,
+     "km": 14494.3,
+     "c": {
+      "int": 2845,
+      "est": 6959,
+      "ido": 2743,
+      "pag": 6057,
+      "pcd": 795,
+      "fun": 31,
+      "out": 6
+     }
+    },
+    {
+     "codigo": "0070",
+     "nome": "Cidade Nova INSS",
+     "passageiros": 14023,
+     "gratuitos": 8311,
+     "km": 6300.6,
+     "c": {
+      "int": 2452,
+      "est": 2863,
+      "ido": 2215,
+      "pcd": 767,
+      "pag": 5712,
+      "out": 5,
+      "fun": 9
+     }
+    },
+    {
+     "codigo": "0100",
+     "nome": "Alimentador Remanso Grande",
+     "passageiros": 206,
+     "gratuitos": 109,
+     "km": 1165.0,
+     "c": {
+      "pag": 97,
+      "int": 41,
+      "ido": 46,
+      "est": 11,
+      "pcd": 11
+     }
+    },
+    {
+     "codigo": "0101",
+     "nome": "Vila C Norte",
+     "passageiros": 63044,
+     "gratuitos": 38084,
+     "km": 26147.0,
+     "c": {
+      "int": 14197,
+      "est": 14204,
+      "ido": 7509,
+      "pag": 24960,
+      "pcd": 1485,
+      "fun": 657,
+      "out": 32
+     }
+    },
+    {
+     "codigo": "0102",
+     "nome": "Vila C Sul",
+     "passageiros": 45016,
+     "gratuitos": 26293,
+     "km": 14706.7,
+     "c": {
+      "int": 9166,
+      "est": 9423,
+      "ido": 6229,
+      "pcd": 1074,
+      "pag": 18723,
+      "fun": 377,
+      "out": 24
+     }
+    },
+    {
+     "codigo": "0103",
+     "nome": "Porto Belo",
+     "passageiros": 48301,
+     "gratuitos": 28410,
+     "km": 18894.1,
+     "c": {
+      "int": 10515,
+      "est": 8296,
+      "ido": 7614,
+      "pag": 19891,
+      "pcd": 1381,
+      "fun": 571,
+      "out": 33
+     }
+    },
+    {
+     "codigo": "0105",
+     "nome": "Novo Horizonte",
+     "passageiros": 31385,
+     "gratuitos": 16853,
+     "km": 17294.2,
+     "c": {
+      "int": 5955,
+      "est": 4772,
+      "ido": 5078,
+      "pag": 14532,
+      "pcd": 987,
+      "out": 23,
+      "fun": 38
+     }
+    },
+    {
+     "codigo": "0110",
+     "nome": "SOHAB - M3",
+     "passageiros": 11270,
+     "gratuitos": 6003,
+     "km": 5600.6,
+     "c": {
+      "int": 2564,
+      "est": 1357,
+      "ido": 1682,
+      "pag": 5267,
+      "pcd": 352,
+      "fun": 42,
+      "out": 6
+     }
+    },
+    {
+     "codigo": "0116",
+     "nome": "Jd. das Flores",
+     "passageiros": 48306,
+     "gratuitos": 26091,
+     "km": 19268.4,
+     "c": {
+      "int": 9353,
+      "est": 6479,
+      "ido": 8561,
+      "pag": 22215,
+      "fun": 102,
+      "pcd": 1583,
+      "out": 13
+     }
+    },
+    {
+     "codigo": "0117",
+     "nome": "Profilurb",
+     "passageiros": 38896,
+     "gratuitos": 21927,
+     "km": 15704.5,
+     "c": {
+      "est": 4342,
+      "int": 9797,
+      "pag": 16969,
+      "ido": 6487,
+      "pcd": 1119,
+      "fun": 163,
+      "out": 19
+     }
+    },
+    {
+     "codigo": "0120",
+     "nome": "Parque Nacional",
+     "passageiros": 112625,
+     "gratuitos": 51261,
+     "km": 44104.9,
+     "c": {
+      "int": 27509,
+      "est": 15820,
+      "ido": 6486,
+      "pag": 61364,
+      "pcd": 1310,
+      "fun": 105,
+      "out": 31
+     }
+    },
+    {
+     "codigo": "0200",
+     "nome": "Gleba Guarani",
+     "passageiros": 51403,
+     "gratuitos": 26390,
+     "km": 27415.9,
+     "c": {
+      "est": 9127,
+      "int": 7851,
+      "ido": 7125,
+      "pag": 25013,
+      "pcd": 2195,
+      "fun": 75,
+      "out": 17
+     }
+    },
+    {
+     "codigo": "0205",
+     "nome": "Santa Rita",
+     "passageiros": 5902,
+     "gratuitos": 2200,
+     "km": 4196.5,
+     "c": {
+      "est": 906,
+      "ido": 903,
+      "int": 167,
+      "pag": 3702,
+      "pcd": 211,
+      "out": 11,
+      "fun": 2
+     }
+    },
+    {
+     "codigo": "0210",
+     "nome": "Linha 210",
+     "passageiros": 6333,
+     "gratuitos": 4046,
+     "km": 6144.4,
+     "c": {
+      "int": 1667,
+      "est": 694,
+      "ido": 1307,
+      "pag": 2287,
+      "pcd": 344,
+      "fun": 30,
+      "out": 4
+     }
+    },
+    {
+     "codigo": "0225",
+     "nome": "Três Lagoas - Centro",
+     "passageiros": 48123,
+     "gratuitos": 21069,
+     "km": 25651.4,
+     "c": {
+      "est": 6090,
+      "int": 6439,
+      "ido": 7102,
+      "pcd": 1363,
+      "pag": 27054,
+      "fun": 56,
+      "out": 19
+     }
+    },
+    {
+     "codigo": "0230",
+     "nome": "Três Lagoas - Ponte",
+     "passageiros": 5150,
+     "gratuitos": 1681,
+     "km": 3462.3,
+     "c": {
+      "ido": 813,
+      "int": 147,
+      "est": 611,
+      "pag": 3469,
+      "pcd": 105,
+      "fun": 3,
+      "out": 2
+     }
+    },
+    {
+     "codigo": "0245",
+     "nome": "Três Lagoas - Praia",
+     "passageiros": 47337,
+     "gratuitos": 24495,
+     "km": 24749.8,
+     "c": {
+      "int": 6843,
+      "ido": 8165,
+      "pcd": 1807,
+      "est": 7569,
+      "pag": 22842,
+      "fun": 82,
+      "out": 29
+     }
+    },
+    {
+     "codigo": "0250",
+     "nome": "Três Bandeiras",
+     "passageiros": 22369,
+     "gratuitos": 11526,
+     "km": 18273.6,
+     "c": {
+      "ido": 3076,
+      "pcd": 648,
+      "pag": 10843,
+      "est": 3223,
+      "int": 4460,
+      "fun": 89,
+      "out": 30
+     }
+    },
+    {
+     "codigo": "0310",
+     "nome": "Conjunto Libra",
+     "passageiros": 14417,
+     "gratuitos": 7847,
+     "km": 9737.6,
+     "c": {
+      "ido": 2886,
+      "est": 2148,
+      "pcd": 451,
+      "pag": 6570,
+      "fun": 75,
+      "int": 2284,
+      "out": 3
+     }
+    },
+    {
+     "codigo": "0315",
+     "nome": "Primeiro De Maio",
+     "passageiros": 59754,
+     "gratuitos": 31259,
+     "km": 22356.8,
+     "c": {
+      "ido": 11985,
+      "est": 8578,
+      "pcd": 1904,
+      "pag": 28495,
+      "fun": 129,
+      "int": 8623,
+      "out": 40
+     }
+    },
+    {
+     "codigo": "0320",
+     "nome": "Interbairros",
+     "passageiros": 83038,
+     "gratuitos": 47516,
+     "km": 47165.5,
+     "c": {
+      "ido": 13897,
+      "est": 22723,
+      "pcd": 3102,
+      "pag": 35522,
+      "fun": 379,
+      "int": 7337,
+      "out": 78
+     }
+    },
+    {
+     "codigo": "0325",
+     "nome": "Jardim Guarapuava",
+     "passageiros": 24811,
+     "gratuitos": 14232,
+     "km": 16017.8,
+     "c": {
+      "pag": 10579,
+      "fun": 138,
+      "ido": 5233,
+      "est": 3252,
+      "pcd": 769,
+      "int": 4838,
+      "out": 2
+     }
+    },
+    {
+     "codigo": "0335",
+     "nome": "Morumbi Centro",
+     "passageiros": 46574,
+     "gratuitos": 23804,
+     "km": 17789.6,
+     "c": {
+      "ido": 7372,
+      "pcd": 1430,
+      "est": 5912,
+      "pag": 22770,
+      "fun": 275,
+      "int": 8782,
+      "out": 33
+     }
+    },
+    {
+     "codigo": "0345",
+     "nome": "Lote Grande",
+     "passageiros": 3892,
+     "gratuitos": 1790,
+     "km": 7055.5,
+     "c": {
+      "est": 410,
+      "pag": 2102,
+      "int": 641,
+      "ido": 612,
+      "pcd": 110,
+      "fun": 12,
+      "out": 5
+     }
+    },
+    {
+     "codigo": "0350",
+     "nome": "Linha 350",
+     "passageiros": 5704,
+     "gratuitos": 2040,
+     "km": 2621.4,
+     "c": {
+      "pag": 3664,
+      "est": 636,
+      "int": 275,
+      "ido": 987,
+      "pcd": 137,
+      "out": 5
+     }
+    },
+    {
+     "codigo": "0360",
+     "nome": "Portal da Foz",
+     "passageiros": 3378,
+     "gratuitos": 1462,
+     "km": 3926.6,
+     "c": {
+      "int": 733,
+      "est": 291,
+      "ido": 335,
+      "pag": 1916,
+      "pcd": 103
+     }
+    },
+    {
+     "codigo": "0380",
+     "nome": "Jardim São Roque",
+     "passageiros": 23041,
+     "gratuitos": 14355,
+     "km": 12724.4,
+     "c": {
+      "pag": 8686,
+      "est": 3863,
+      "int": 5316,
+      "ido": 4451,
+      "pcd": 616,
+      "fun": 98,
+      "out": 11
+     }
+    },
+    {
+     "codigo": "070B",
+     "nome": "CIDADE NOVA",
+     "passageiros": 1097,
+     "gratuitos": 1072,
+     "km": 788.9,
+     "c": {
+      "est": 1069,
+      "pag": 25,
+      "int": 3
+     }
+    },
+    {
+     "codigo": "105B",
+     "nome": "NOVO HORIZONTE",
+     "passageiros": 1840,
+     "gratuitos": 1797,
+     "km": 1402.1,
+     "c": {
+      "est": 1773,
+      "pag": 43,
+      "pcd": 18,
+      "int": 3,
+      "fun": 1,
+      "ido": 2
+     }
+    },
+    {
+     "codigo": "107B",
+     "nome": "JD. ITAIPU",
+     "passageiros": 1258,
+     "gratuitos": 1230,
+     "km": 400.2,
+     "c": {
+      "est": 1225,
+      "pcd": 2,
+      "pag": 28,
+      "int": 3
+     }
+    },
+    {
+     "codigo": "200B",
+     "nome": "GLEBA GUARANI",
+     "passageiros": 2664,
+     "gratuitos": 2567,
+     "km": 1194.9,
+     "c": {
+      "est": 2531,
+      "ido": 6,
+      "pag": 97,
+      "int": 29,
+      "fun": 1
+     }
+    },
+    {
+     "codigo": "225A",
+     "nome": "Alimentadora Três Lagoas",
+     "passageiros": 2558,
+     "gratuitos": 1685,
+     "km": 6420.5,
+     "c": {
+      "int": 536,
+      "ido": 632,
+      "pag": 873,
+      "est": 423,
+      "pcd": 89,
+      "out": 2,
+      "fun": 3
+     }
+    },
+    {
+     "codigo": "245B",
+     "nome": "TRÊS LAGOAS",
+     "passageiros": 1828,
+     "gratuitos": 1662,
+     "km": 1249.3,
+     "c": {
+      "pag": 166,
+      "est": 1577,
+      "int": 50,
+      "pcd": 12,
+      "ido": 23
+     }
+    },
+    {
+     "codigo": "380B",
+     "nome": "JD. SÃO ROQUE",
+     "passageiros": 815,
+     "gratuitos": 775,
+     "km": 472.8,
+     "c": {
+      "est": 775,
+      "pag": 40
+     }
+    }
+   ],
+   "dias": [
+    {
+     "data": "2025-12-01",
+     "passageiros": 48630,
+     "gratuitos": 29554,
+     "km": 18715.4,
+     "c": {
+      "int": 8538,
+      "est": 12305,
+      "ido": 7026,
+      "pag": 19076,
+      "pcd": 1479,
+      "fun": 182,
+      "out": 24
+     },
+     "v": 95
+    },
+    {
+     "data": "2025-12-02",
+     "passageiros": 49671,
+     "gratuitos": 30069,
+     "km": 19464.5,
+     "c": {
+      "est": 12738,
+      "int": 8730,
+      "ido": 6870,
+      "pag": 19602,
+      "pcd": 1532,
+      "fun": 173,
+      "out": 26
+     },
+     "v": 95
+    },
+    {
+     "data": "2025-12-03",
+     "passageiros": 49725,
+     "gratuitos": 29951,
+     "km": 19487.1,
+     "c": {
+      "est": 12591,
+      "int": 8674,
+      "ido": 7011,
+      "pcd": 1480,
+      "pag": 19774,
+      "fun": 175,
+      "out": 20
+     },
+     "v": 96
+    },
+    {
+     "data": "2025-12-04",
+     "passageiros": 48571,
+     "gratuitos": 29060,
+     "km": 19459.7,
+     "c": {
+      "int": 8584,
+      "est": 12012,
+      "pag": 19511,
+      "ido": 6738,
+      "pcd": 1526,
+      "fun": 173,
+      "out": 27
+     },
+     "v": 95
+    },
+    {
+     "data": "2025-12-05",
+     "passageiros": 48255,
+     "gratuitos": 28592,
+     "km": 19207.3,
+     "c": {
+      "pag": 19663,
+      "est": 11181,
+      "pcd": 1445,
+      "fun": 184,
+      "int": 8464,
+      "ido": 7297,
+      "out": 21
+     },
+     "v": 96
+    },
+    {
+     "data": "2025-12-06",
+     "passageiros": 28021,
+     "gratuitos": 14196,
+     "km": 15537.2,
+     "c": {
+      "est": 4761,
+      "int": 4728,
+      "pag": 13825,
+      "ido": 3764,
+      "pcd": 826,
+      "out": 20,
+      "fun": 97
+     },
+     "v": 74
+    },
+    {
+     "data": "2025-12-07",
+     "passageiros": 11175,
+     "gratuitos": 5474,
+     "km": 7411.7,
+     "c": {
+      "est": 2039,
+      "int": 1779,
+      "ido": 1271,
+      "pcd": 343,
+      "pag": 5701,
+      "fun": 37,
+      "out": 5
+     },
+     "v": 42
+    },
+    {
+     "data": "2025-12-08",
+     "passageiros": 40120,
+     "gratuitos": 22943,
+     "km": 19194.5,
+     "c": {
+      "ido": 5291,
+      "est": 8948,
+      "pag": 17177,
+      "pcd": 1075,
+      "out": 22,
+      "fun": 184,
+      "int": 7423
+     },
+     "v": 95
+    },
+    {
+     "data": "2025-12-09",
+     "passageiros": 48870,
+     "gratuitos": 28631,
+     "km": 19566.1,
+     "c": {
+      "est": 10564,
+      "int": 8726,
+      "pag": 20239,
+      "ido": 7646,
+      "pcd": 1516,
+      "fun": 151,
+      "out": 28
+     },
+     "v": 94
+    },
+    {
+     "data": "2025-12-10",
+     "passageiros": 47382,
+     "gratuitos": 27206,
+     "km": 19412.9,
+     "c": {
+      "int": 8469,
+      "est": 9919,
+      "pag": 20176,
+      "ido": 7185,
+      "pcd": 1444,
+      "fun": 160,
+      "out": 29
+     },
+     "v": 94
+    },
+    {
+     "data": "2025-12-11",
+     "passageiros": 45556,
+     "gratuitos": 25926,
+     "km": 19458.1,
+     "c": {
+      "int": 8212,
+      "est": 9429,
+      "ido": 6558,
+      "pag": 19630,
+      "pcd": 1559,
+      "fun": 145,
+      "out": 23
+     },
+     "v": 96
+    },
+    {
+     "data": "2025-12-12",
+     "passageiros": 36693,
+     "gratuitos": 19448,
+     "km": 19109.9,
+     "c": {
+      "est": 6950,
+      "int": 6896,
+      "ido": 4474,
+      "pag": 17245,
+      "pcd": 963,
+      "fun": 155,
+      "out": 10
+     },
+     "v": 94
+    },
+    {
+     "data": "2025-12-13",
+     "passageiros": 27700,
+     "gratuitos": 14167,
+     "km": 15444.8,
+     "c": {
+      "int": 4880,
+      "est": 4312,
+      "pag": 13533,
+      "ido": 4054,
+      "pcd": 779,
+      "out": 23,
+      "fun": 119
+     },
+     "v": 73
+    },
+    {
+     "data": "2025-12-14",
+     "passageiros": 10655,
+     "gratuitos": 5201,
+     "km": 7806.5,
+     "c": {
+      "int": 1803,
+      "ido": 1307,
+      "est": 1708,
+      "pcd": 334,
+      "pag": 5454,
+      "fun": 42,
+      "out": 7
+     },
+     "v": 38
+    },
+    {
+     "data": "2025-12-15",
+     "passageiros": 41106,
+     "gratuitos": 22638,
+     "km": 19073.8,
+     "c": {
+      "int": 7821,
+      "pcd": 1315,
+      "pag": 18468,
+      "fun": 186,
+      "est": 6798,
+      "ido": 6490,
+      "out": 28
+     },
+     "v": 93
+    },
+    {
+     "data": "2025-12-16",
+     "passageiros": 43010,
+     "gratuitos": 23380,
+     "km": 19406.8,
+     "c": {
+      "int": 7846,
+      "est": 7457,
+      "ido": 6536,
+      "pag": 19630,
+      "pcd": 1330,
+      "out": 31,
+      "fun": 180
+     },
+     "v": 93
+    },
+    {
+     "data": "2025-12-17",
+     "passageiros": 42447,
+     "gratuitos": 22880,
+     "km": 19355.6,
+     "c": {
+      "ido": 6362,
+      "pcd": 1295,
+      "est": 7256,
+      "pag": 19567,
+      "fun": 156,
+      "int": 7779,
+      "out": 32
+     },
+     "v": 92
+    },
+    {
+     "data": "2025-12-18",
+     "passageiros": 41592,
+     "gratuitos": 22174,
+     "km": 19463.8,
+     "c": {
+      "pag": 19418,
+      "ido": 6180,
+      "est": 7019,
+      "pcd": 1229,
+      "fun": 183,
+      "int": 7540,
+      "out": 23
+     },
+     "v": 93
+    },
+    {
+     "data": "2025-12-19",
+     "passageiros": 39825,
+     "gratuitos": 21298,
+     "km": 19538.0,
+     "c": {
+      "est": 6373,
+      "int": 7321,
+      "ido": 6187,
+      "pag": 18527,
+      "pcd": 1227,
+      "fun": 171,
+      "out": 19
+     },
+     "v": 91
+    },
+    {
+     "data": "2025-12-20",
+     "passageiros": 25889,
+     "gratuitos": 12704,
+     "km": 15020.4,
+     "c": {
+      "est": 3743,
+      "pag": 13185,
+      "int": 4415,
+      "fun": 117,
+      "pcd": 725,
+      "ido": 3695,
+      "out": 9
+     },
+     "v": 71
+    },
+    {
+     "data": "2025-12-21",
+     "passageiros": 10133,
+     "gratuitos": 4509,
+     "km": 7452.2,
+     "c": {
+      "pag": 5624,
+      "int": 1578,
+      "est": 1473,
+      "fun": 41,
+      "ido": 1157,
+      "pcd": 255,
+      "out": 5
+     },
+     "v": 34
+    },
+    {
+     "data": "2025-12-22",
+     "passageiros": 35205,
+     "gratuitos": 17840,
+     "km": 18256.4,
+     "c": {
+      "int": 6426,
+      "est": 4590,
+      "ido": 5643,
+      "pcd": 1019,
+      "pag": 17365,
+      "fun": 147,
+      "out": 15
+     },
+     "v": 88
+    },
+    {
+     "data": "2025-12-23",
+     "passageiros": 34562,
+     "gratuitos": 17521,
+     "km": 19028.8,
+     "c": {
+      "int": 6218,
+      "ido": 5421,
+      "pcd": 1012,
+      "est": 4683,
+      "pag": 17041,
+      "fun": 166,
+      "out": 21
+     },
+     "v": 89
+    },
+    {
+     "data": "2025-12-24",
+     "passageiros": 21887,
+     "gratuitos": 10934,
+     "km": 15643.9,
+     "c": {
+      "ido": 3179,
+      "pcd": 622,
+      "est": 3000,
+      "pag": 10953,
+      "fun": 130,
+      "int": 3986,
+      "out": 17
+     },
+     "v": 68
+    },
+    {
+     "data": "2025-12-25",
+     "passageiros": 7445,
+     "gratuitos": 3361,
+     "km": 7705.5,
+     "c": {
+      "est": 1157,
+      "pag": 4084,
+      "fun": 29,
+      "int": 1251,
+      "pcd": 193,
+      "ido": 726,
+      "out": 5
+     },
+     "v": 38
+    },
+    {
+     "data": "2025-12-26",
+     "passageiros": 27862,
+     "gratuitos": 13675,
+     "km": 18923.6,
+     "c": {
+      "int": 4995,
+      "est": 3741,
+      "pcd": 761,
+      "pag": 14187,
+      "fun": 144,
+      "ido": 4010,
+      "out": 24
+     },
+     "v": 87
+    },
+    {
+     "data": "2025-12-27",
+     "passageiros": 22468,
+     "gratuitos": 10705,
+     "km": 15483.9,
+     "c": {
+      "pag": 11763,
+      "ido": 3025,
+      "fun": 115,
+      "est": 2867,
+      "pcd": 701,
+      "int": 3989,
+      "out": 8
+     },
+     "v": 69
+    },
+    {
+     "data": "2025-12-28",
+     "passageiros": 10316,
+     "gratuitos": 4506,
+     "km": 7714.0,
+     "c": {
+      "int": 1567,
+      "est": 1412,
+      "ido": 1199,
+      "pcd": 285,
+      "pag": 5810,
+      "fun": 39,
+      "out": 4
+     },
+     "v": 39
+    },
+    {
+     "data": "2025-12-29",
+     "passageiros": 32537,
+     "gratuitos": 16466,
+     "km": 18771.2,
+     "c": {
+      "est": 4125,
+      "int": 6004,
+      "ido": 5164,
+      "pcd": 992,
+      "pag": 16071,
+      "fun": 158,
+      "out": 23
+     },
+     "v": 87
+    },
+    {
+     "data": "2025-12-30",
+     "passageiros": 32168,
+     "gratuitos": 16618,
+     "km": 19094.5,
+     "c": {
+      "est": 4156,
+      "pcd": 908,
+      "pag": 15550,
+      "fun": 160,
+      "ido": 5360,
+      "int": 6017,
+      "out": 17
+     },
+     "v": 88
+    },
+    {
+     "data": "2025-12-31",
+     "passageiros": 20951,
+     "gratuitos": 10075,
+     "km": 15506.9,
+     "c": {
+      "int": 3790,
+      "est": 2593,
+      "ido": 3024,
+      "pcd": 543,
+      "pag": 10876,
+      "fun": 112,
+      "out": 13
+     },
+     "v": 70
+    }
+   ],
+   "detalhe_v": 3
   },
   {
    "id": "2026-01",
@@ -37502,7 +38625,7 @@ window.DADOS = {
    "km": {
     "total": 593877.551,
     "fonte_total": "prestação de contas publicada",
-    "its_produtiva": null,
+    "its_produtiva": 527046.2,
     "limite": 500000,
     "preco_ate": 10.132751,
     "preco_excedente": 8.65181,
@@ -37562,11 +38685,1065 @@ window.DADOS = {
       "quantidade": 5,
       "idade_media": 11.2
      }
-    ]
+    ],
+    "veiculos_rodaram_max": 94,
+    "veiculos_rodaram_media": 78.8
    },
    "notas": [],
-   "linhas": [],
-   "dias": []
+   "linhas": [
+    {
+     "codigo": "0010",
+     "nome": "Cidade Nova",
+     "passageiros": 71445,
+     "gratuitos": 36265,
+     "km": 30292.8,
+     "c": {
+      "int": 11353,
+      "est": 11151,
+      "ido": 10680,
+      "pcd": 2505,
+      "pag": 35180,
+      "fun": 526,
+      "out": 50
+     }
+    },
+    {
+     "codigo": "0035",
+     "nome": "Linha 35",
+     "passageiros": 378,
+     "gratuitos": 191,
+     "km": 356.8,
+     "c": {
+      "int": 136,
+      "ido": 32,
+      "pcd": 3,
+      "pag": 187,
+      "est": 19,
+      "fun": 1
+     }
+    },
+    {
+     "codigo": "0040",
+     "nome": "Conjunto C Rodoviária",
+     "passageiros": 21852,
+     "gratuitos": 12488,
+     "km": 18121.2,
+     "c": {
+      "int": 3499,
+      "pag": 9364,
+      "est": 4202,
+      "ido": 3840,
+      "pcd": 810,
+      "fun": 125,
+      "out": 12
+     }
+    },
+    {
+     "codigo": "0045",
+     "nome": "TTU - Rodoviária",
+     "passageiros": 1423,
+     "gratuitos": 1035,
+     "km": 341.3,
+     "c": {
+      "int": 619,
+      "ido": 173,
+      "est": 229,
+      "pag": 388,
+      "pcd": 10,
+      "fun": 4
+     }
+    },
+    {
+     "codigo": "0050",
+     "nome": "Vila A Via Paraná",
+     "passageiros": 13069,
+     "gratuitos": 6982,
+     "km": 11563.4,
+     "c": {
+      "int": 2693,
+      "est": 2158,
+      "pcd": 364,
+      "pag": 6087,
+      "ido": 1701,
+      "out": 23,
+      "fun": 43
+     }
+    },
+    {
+     "codigo": "0055",
+     "nome": "Vila A via JK",
+     "passageiros": 11637,
+     "gratuitos": 6550,
+     "km": 9189.6,
+     "c": {
+      "pcd": 372,
+      "pag": 5087,
+      "ido": 1806,
+      "est": 1642,
+      "int": 2695,
+      "out": 14,
+      "fun": 21
+     }
+    },
+    {
+     "codigo": "0065",
+     "nome": "Universitária",
+     "passageiros": 16355,
+     "gratuitos": 9759,
+     "km": 15155.9,
+     "c": {
+      "pag": 6596,
+      "ido": 2778,
+      "est": 3437,
+      "pcd": 792,
+      "fun": 38,
+      "int": 2701,
+      "out": 13
+     }
+    },
+    {
+     "codigo": "0070",
+     "nome": "Cidade Nova INSS",
+     "passageiros": 13331,
+     "gratuitos": 7504,
+     "km": 6377.4,
+     "c": {
+      "pag": 5827,
+      "est": 2098,
+      "pcd": 807,
+      "out": 4,
+      "ido": 2242,
+      "int": 2345,
+      "fun": 8
+     }
+    },
+    {
+     "codigo": "0100",
+     "nome": "Alimentador Remanso Grande",
+     "passageiros": 198,
+     "gratuitos": 130,
+     "km": 1223.9,
+     "c": {
+      "ido": 67,
+      "int": 37,
+      "pag": 68,
+      "pcd": 25,
+      "est": 1
+     }
+    },
+    {
+     "codigo": "0101",
+     "nome": "Vila C Norte",
+     "passageiros": 59270,
+     "gratuitos": 33908,
+     "km": 26556.4,
+     "c": {
+      "int": 13519,
+      "ido": 7944,
+      "pcd": 1492,
+      "pag": 25362,
+      "est": 10243,
+      "fun": 696,
+      "out": 14
+     }
+    },
+    {
+     "codigo": "0102",
+     "nome": "Vila C Sul",
+     "passageiros": 39631,
+     "gratuitos": 22057,
+     "km": 14729.5,
+     "c": {
+      "int": 8410,
+      "ido": 6137,
+      "pag": 17574,
+      "pcd": 1063,
+      "est": 6073,
+      "fun": 368,
+      "out": 6
+     }
+    },
+    {
+     "codigo": "0103",
+     "nome": "Porto Belo",
+     "passageiros": 44056,
+     "gratuitos": 24812,
+     "km": 18777.3,
+     "c": {
+      "ido": 7290,
+      "pag": 19244,
+      "est": 4895,
+      "pcd": 1385,
+      "fun": 551,
+      "int": 10661,
+      "out": 30
+     }
+    },
+    {
+     "codigo": "0105",
+     "nome": "Novo Horizonte",
+     "passageiros": 29475,
+     "gratuitos": 15659,
+     "km": 17769.7,
+     "c": {
+      "ido": 5146,
+      "pag": 13816,
+      "pcd": 988,
+      "est": 3978,
+      "int": 5480,
+      "fun": 39,
+      "out": 28
+     }
+    },
+    {
+     "codigo": "0110",
+     "nome": "SOHAB - M3",
+     "passageiros": 11332,
+     "gratuitos": 5879,
+     "km": 5573.1,
+     "c": {
+      "est": 995,
+      "pcd": 321,
+      "pag": 5453,
+      "fun": 47,
+      "ido": 1759,
+      "int": 2754,
+      "out": 3
+     }
+    },
+    {
+     "codigo": "0116",
+     "nome": "Jd. das Flores",
+     "passageiros": 45699,
+     "gratuitos": 24153,
+     "km": 19307.4,
+     "c": {
+      "est": 4514,
+      "int": 9099,
+      "ido": 8854,
+      "pag": 21546,
+      "pcd": 1543,
+      "fun": 122,
+      "out": 21
+     }
+    },
+    {
+     "codigo": "0117",
+     "nome": "Profilurb",
+     "passageiros": 36940,
+     "gratuitos": 20490,
+     "km": 15839.5,
+     "c": {
+      "est": 3760,
+      "int": 9167,
+      "ido": 6366,
+      "pag": 16450,
+      "fun": 151,
+      "out": 8,
+      "pcd": 1038
+     }
+    },
+    {
+     "codigo": "0120",
+     "nome": "Parque Nacional",
+     "passageiros": 119455,
+     "gratuitos": 51869,
+     "km": 52950.1,
+     "c": {
+      "pag": 67586,
+      "int": 27331,
+      "ido": 7323,
+      "est": 15646,
+      "out": 29,
+      "pcd": 1445,
+      "fun": 95
+     }
+    },
+    {
+     "codigo": "0200",
+     "nome": "Gleba Guarani",
+     "passageiros": 49871,
+     "gratuitos": 24281,
+     "km": 29464.7,
+     "c": {
+      "ido": 7410,
+      "pcd": 2011,
+      "pag": 25590,
+      "est": 7120,
+      "fun": 89,
+      "int": 7629,
+      "out": 22
+     }
+    },
+    {
+     "codigo": "0205",
+     "nome": "Santa Rita",
+     "passageiros": 6024,
+     "gratuitos": 1917,
+     "km": 4082.9,
+     "c": {
+      "ido": 970,
+      "pag": 4107,
+      "pcd": 218,
+      "est": 567,
+      "int": 146,
+      "out": 8,
+      "fun": 8
+     }
+    },
+    {
+     "codigo": "0210",
+     "nome": "Linha 210",
+     "passageiros": 6019,
+     "gratuitos": 3581,
+     "km": 6235.8,
+     "c": {
+      "ido": 1237,
+      "pcd": 233,
+      "pag": 2438,
+      "int": 1552,
+      "est": 476,
+      "fun": 74,
+      "out": 9
+     }
+    },
+    {
+     "codigo": "0225",
+     "nome": "Três Lagoas - Centro",
+     "passageiros": 47136,
+     "gratuitos": 20710,
+     "km": 27219.0,
+     "c": {
+      "ido": 7113,
+      "pcd": 1104,
+      "pag": 26426,
+      "est": 5395,
+      "int": 7030,
+      "fun": 54,
+      "out": 14
+     }
+    },
+    {
+     "codigo": "0230",
+     "nome": "Três Lagoas - Ponte",
+     "passageiros": 5413,
+     "gratuitos": 1786,
+     "km": 3309.1,
+     "c": {
+      "ido": 865,
+      "int": 172,
+      "est": 604,
+      "pag": 3627,
+      "pcd": 136,
+      "out": 4,
+      "fun": 5
+     }
+    },
+    {
+     "codigo": "0245",
+     "nome": "Três Lagoas - Praia",
+     "passageiros": 46553,
+     "gratuitos": 22975,
+     "km": 25565.7,
+     "c": {
+      "ido": 8612,
+      "pag": 23578,
+      "pcd": 1757,
+      "est": 5686,
+      "int": 6822,
+      "out": 31,
+      "fun": 67
+     }
+    },
+    {
+     "codigo": "0250",
+     "nome": "Três Bandeiras",
+     "passageiros": 21480,
+     "gratuitos": 10908,
+     "km": 19706.9,
+     "c": {
+      "pag": 10572,
+      "fun": 75,
+      "int": 4412,
+      "est": 2696,
+      "ido": 3054,
+      "pcd": 639,
+      "out": 32
+     }
+    },
+    {
+     "codigo": "0310",
+     "nome": "Conjunto Libra",
+     "passageiros": 14794,
+     "gratuitos": 7744,
+     "km": 11282.4,
+     "c": {
+      "pag": 7050,
+      "int": 2217,
+      "est": 1984,
+      "ido": 3028,
+      "pcd": 424,
+      "fun": 89,
+      "out": 2
+     }
+    },
+    {
+     "codigo": "0315",
+     "nome": "Primeiro De Maio",
+     "passageiros": 58308,
+     "gratuitos": 30266,
+     "km": 22495.3,
+     "c": {
+      "int": 8421,
+      "est": 7611,
+      "ido": 12193,
+      "pag": 28042,
+      "pcd": 1862,
+      "fun": 142,
+      "out": 37
+     }
+    },
+    {
+     "codigo": "0320",
+     "nome": "Interbairros",
+     "passageiros": 71886,
+     "gratuitos": 37004,
+     "km": 46609.7,
+     "c": {
+      "int": 7059,
+      "est": 12073,
+      "ido": 14500,
+      "pcd": 2846,
+      "pag": 34882,
+      "fun": 435,
+      "out": 91
+     }
+    },
+    {
+     "codigo": "0325",
+     "nome": "Jardim Guarapuava",
+     "passageiros": 24566,
+     "gratuitos": 14018,
+     "km": 15933.2,
+     "c": {
+      "int": 4687,
+      "est": 3078,
+      "ido": 5461,
+      "pag": 10548,
+      "pcd": 654,
+      "fun": 133,
+      "out": 5
+     }
+    },
+    {
+     "codigo": "0335",
+     "nome": "Morumbi Centro",
+     "passageiros": 44946,
+     "gratuitos": 22163,
+     "km": 17971.6,
+     "c": {
+      "int": 8497,
+      "est": 5060,
+      "ido": 6987,
+      "pag": 22783,
+      "fun": 255,
+      "pcd": 1338,
+      "out": 26
+     }
+    },
+    {
+     "codigo": "0345",
+     "nome": "Lote Grande",
+     "passageiros": 4033,
+     "gratuitos": 1843,
+     "km": 7035.1,
+     "c": {
+      "est": 474,
+      "ido": 531,
+      "pcd": 128,
+      "pag": 2190,
+      "int": 682,
+      "fun": 28
+     }
+    },
+    {
+     "codigo": "0350",
+     "nome": "Linha 350",
+     "passageiros": 5578,
+     "gratuitos": 2032,
+     "km": 2555.9,
+     "c": {
+      "int": 251,
+      "ido": 1116,
+      "est": 521,
+      "pag": 3546,
+      "pcd": 138,
+      "out": 5,
+      "fun": 1
+     }
+    },
+    {
+     "codigo": "0360",
+     "nome": "Portal da Foz",
+     "passageiros": 3455,
+     "gratuitos": 1543,
+     "km": 3972.4,
+     "c": {
+      "int": 781,
+      "est": 323,
+      "ido": 334,
+      "pcd": 101,
+      "pag": 1912,
+      "fun": 3,
+      "out": 1
+     }
+    },
+    {
+     "codigo": "0380",
+     "nome": "Jardim São Roque",
+     "passageiros": 22991,
+     "gratuitos": 14414,
+     "km": 12615.9,
+     "c": {
+      "int": 5772,
+      "est": 3366,
+      "ido": 4598,
+      "pag": 8577,
+      "fun": 82,
+      "pcd": 589,
+      "out": 7
+     }
+    },
+    {
+     "codigo": "200B",
+     "nome": "GLEBA GUARANI",
+     "passageiros": 102,
+     "gratuitos": 47,
+     "km": 0.0,
+     "c": {
+      "pag": 55,
+      "int": 17,
+      "pcd": 3,
+      "ido": 12,
+      "est": 15
+     }
+    },
+    {
+     "codigo": "225A",
+     "nome": "Alimentadora Três Lagoas",
+     "passageiros": 2859,
+     "gratuitos": 1817,
+     "km": 6865.3,
+     "c": {
+      "int": 613,
+      "ido": 670,
+      "pcd": 154,
+      "pag": 1042,
+      "est": 367,
+      "fun": 7,
+      "out": 6
+     }
+    }
+   ],
+   "dias": [
+    {
+     "data": "2026-01-01",
+     "passageiros": 7161,
+     "gratuitos": 3086,
+     "km": 7763.5,
+     "c": {
+      "int": 1213,
+      "est": 940,
+      "ido": 672,
+      "pcd": 200,
+      "pag": 4075,
+      "fun": 53,
+      "out": 8
+     },
+     "v": 35
+    },
+    {
+     "data": "2026-01-02",
+     "passageiros": 27794,
+     "gratuitos": 13885,
+     "km": 19529.9,
+     "c": {
+      "int": 5166,
+      "est": 3496,
+      "ido": 4230,
+      "pcd": 838,
+      "pag": 13909,
+      "fun": 145,
+      "out": 10
+     },
+     "v": 89
+    },
+    {
+     "data": "2026-01-03",
+     "passageiros": 21965,
+     "gratuitos": 10512,
+     "km": 15717.7,
+     "c": {
+      "int": 3952,
+      "ido": 3044,
+      "pcd": 637,
+      "pag": 11453,
+      "est": 2752,
+      "fun": 119,
+      "out": 8
+     },
+     "v": 70
+    },
+    {
+     "data": "2026-01-04",
+     "passageiros": 10178,
+     "gratuitos": 4573,
+     "km": 7862.3,
+     "c": {
+      "int": 1594,
+      "est": 1374,
+      "ido": 1232,
+      "pcd": 329,
+      "pag": 5605,
+      "fun": 36,
+      "out": 8
+     },
+     "v": 36
+    },
+    {
+     "data": "2026-01-05",
+     "passageiros": 38546,
+     "gratuitos": 20442,
+     "km": 19604.2,
+     "c": {
+      "int": 7178,
+      "est": 4839,
+      "ido": 6992,
+      "pcd": 1257,
+      "pag": 18104,
+      "fun": 157,
+      "out": 19
+     },
+     "v": 89
+    },
+    {
+     "data": "2026-01-06",
+     "passageiros": 38869,
+     "gratuitos": 20499,
+     "km": 19311.4,
+     "c": {
+      "pag": 18370,
+      "fun": 180,
+      "int": 7277,
+      "est": 5052,
+      "ido": 6828,
+      "pcd": 1147,
+      "out": 15
+     },
+     "v": 89
+    },
+    {
+     "data": "2026-01-07",
+     "passageiros": 39410,
+     "gratuitos": 20656,
+     "km": 19724.4,
+     "c": {
+      "int": 7225,
+      "est": 5056,
+      "ido": 6957,
+      "pcd": 1210,
+      "pag": 18754,
+      "fun": 178,
+      "out": 30
+     },
+     "v": 88
+    },
+    {
+     "data": "2026-01-08",
+     "passageiros": 38715,
+     "gratuitos": 20330,
+     "km": 19655.9,
+     "c": {
+      "int": 7155,
+      "est": 5089,
+      "pag": 18385,
+      "ido": 6635,
+      "pcd": 1250,
+      "fun": 176,
+      "out": 25
+     },
+     "v": 91
+    },
+    {
+     "data": "2026-01-09",
+     "passageiros": 37797,
+     "gratuitos": 19711,
+     "km": 19664.3,
+     "c": {
+      "fun": 172,
+      "pag": 18086,
+      "est": 4867,
+      "out": 21,
+      "int": 7140,
+      "ido": 6414,
+      "pcd": 1097
+     },
+     "v": 89
+    },
+    {
+     "data": "2026-01-10",
+     "passageiros": 19160,
+     "gratuitos": 9001,
+     "km": 15663.6,
+     "c": {
+      "int": 3566,
+      "est": 2328,
+      "ido": 2512,
+      "pcd": 472,
+      "pag": 10159,
+      "fun": 114,
+      "out": 9
+     },
+     "v": 73
+    },
+    {
+     "data": "2026-01-11",
+     "passageiros": 10133,
+     "gratuitos": 4633,
+     "km": 7917.3,
+     "c": {
+      "pag": 5500,
+      "ido": 1340,
+      "est": 1406,
+      "pcd": 326,
+      "fun": 44,
+      "int": 1514,
+      "out": 3
+     },
+     "v": 37
+    },
+    {
+     "data": "2026-01-12",
+     "passageiros": 40099,
+     "gratuitos": 21152,
+     "km": 19328.2,
+     "c": {
+      "int": 7445,
+      "est": 5330,
+      "pcd": 1232,
+      "pag": 18947,
+      "fun": 186,
+      "ido": 6934,
+      "out": 25
+     },
+     "v": 89
+    },
+    {
+     "data": "2026-01-13",
+     "passageiros": 39855,
+     "gratuitos": 20782,
+     "km": 19672.9,
+     "c": {
+      "int": 7475,
+      "est": 5473,
+      "ido": 6387,
+      "pag": 19073,
+      "pcd": 1249,
+      "fun": 164,
+      "out": 34
+     },
+     "v": 89
+    },
+    {
+     "data": "2026-01-14",
+     "passageiros": 39580,
+     "gratuitos": 20731,
+     "km": 19273.1,
+     "c": {
+      "int": 7387,
+      "est": 5573,
+      "ido": 6412,
+      "pcd": 1147,
+      "pag": 18849,
+      "fun": 175,
+      "out": 37
+     },
+     "v": 89
+    },
+    {
+     "data": "2026-01-15",
+     "passageiros": 38607,
+     "gratuitos": 19972,
+     "km": 19660.6,
+     "c": {
+      "est": 5451,
+      "int": 7230,
+      "ido": 5939,
+      "pcd": 1166,
+      "pag": 18635,
+      "fun": 160,
+      "out": 26
+     },
+     "v": 90
+    },
+    {
+     "data": "2026-01-16",
+     "passageiros": 37467,
+     "gratuitos": 19093,
+     "km": 19302.0,
+     "c": {
+      "pag": 18374,
+      "ido": 5710,
+      "est": 5152,
+      "pcd": 1029,
+      "int": 7009,
+      "fun": 172,
+      "out": 21
+     },
+     "v": 89
+    },
+    {
+     "data": "2026-01-17",
+     "passageiros": 23944,
+     "gratuitos": 11461,
+     "km": 15393.0,
+     "c": {
+      "int": 4219,
+      "est": 3043,
+      "ido": 3363,
+      "pcd": 700,
+      "pag": 12483,
+      "fun": 126,
+      "out": 10
+     },
+     "v": 71
+    },
+    {
+     "data": "2026-01-18",
+     "passageiros": 10276,
+     "gratuitos": 4706,
+     "km": 7907.4,
+     "c": {
+      "int": 1676,
+      "est": 1396,
+      "ido": 1309,
+      "pag": 5570,
+      "pcd": 282,
+      "fun": 41,
+      "out": 2
+     },
+     "v": 37
+    },
+    {
+     "data": "2026-01-19",
+     "passageiros": 38491,
+     "gratuitos": 20255,
+     "km": 19460.4,
+     "c": {
+      "ido": 6198,
+      "pag": 18236,
+      "pcd": 1184,
+      "fun": 160,
+      "est": 5421,
+      "out": 14,
+      "int": 7278
+     },
+     "v": 88
+    },
+    {
+     "data": "2026-01-20",
+     "passageiros": 40199,
+     "gratuitos": 21091,
+     "km": 19656.6,
+     "c": {
+      "pag": 19108,
+      "est": 5755,
+      "ido": 6427,
+      "pcd": 1248,
+      "out": 23,
+      "fun": 170,
+      "int": 7468
+     },
+     "v": 89
+    },
+    {
+     "data": "2026-01-21",
+     "passageiros": 39601,
+     "gratuitos": 20546,
+     "km": 19502.5,
+     "c": {
+      "pcd": 1189,
+      "pag": 19055,
+      "fun": 167,
+      "est": 5555,
+      "int": 7400,
+      "ido": 6212,
+      "out": 23
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-01-22",
+     "passageiros": 39028,
+     "gratuitos": 20190,
+     "km": 19503.0,
+     "c": {
+      "ido": 5941,
+      "est": 5629,
+      "pag": 18838,
+      "pcd": 1169,
+      "fun": 177,
+      "out": 22,
+      "int": 7252
+     },
+     "v": 91
+    },
+    {
+     "data": "2026-01-23",
+     "passageiros": 39185,
+     "gratuitos": 20239,
+     "km": 19626.8,
+     "c": {
+      "ido": 6021,
+      "pcd": 1211,
+      "pag": 18946,
+      "fun": 164,
+      "est": 5560,
+      "int": 7256,
+      "out": 27
+     },
+     "v": 91
+    },
+    {
+     "data": "2026-01-24",
+     "passageiros": 24454,
+     "gratuitos": 11772,
+     "km": 15405.9,
+     "c": {
+      "int": 4278,
+      "est": 3220,
+      "pag": 12682,
+      "ido": 3460,
+      "pcd": 709,
+      "fun": 98,
+      "out": 7
+     },
+     "v": 77
+    },
+    {
+     "data": "2026-01-25",
+     "passageiros": 10005,
+     "gratuitos": 4559,
+     "km": 7971.4,
+     "c": {
+      "int": 1586,
+      "est": 1329,
+      "pag": 5446,
+      "pcd": 302,
+      "fun": 46,
+      "ido": 1289,
+      "out": 7
+     },
+     "v": 40
+    },
+    {
+     "data": "2026-01-26",
+     "passageiros": 39403,
+     "gratuitos": 20964,
+     "km": 19291.6,
+     "c": {
+      "pcd": 1280,
+      "pag": 18439,
+      "fun": 169,
+      "est": 5654,
+      "int": 7502,
+      "ido": 6328,
+      "out": 31
+     },
+     "v": 92
+    },
+    {
+     "data": "2026-01-27",
+     "passageiros": 39775,
+     "gratuitos": 20787,
+     "km": 19433.3,
+     "c": {
+      "int": 7427,
+      "est": 5816,
+      "ido": 6086,
+      "pcd": 1268,
+      "pag": 18988,
+      "fun": 169,
+      "out": 21
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-01-28",
+     "passageiros": 39409,
+     "gratuitos": 20625,
+     "km": 19578.0,
+     "c": {
+      "est": 5660,
+      "int": 7325,
+      "pag": 18784,
+      "ido": 6223,
+      "pcd": 1210,
+      "fun": 184,
+      "out": 23
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-01-29",
+     "passageiros": 37964,
+     "gratuitos": 19740,
+     "km": 19625.4,
+     "c": {
+      "int": 7177,
+      "pcd": 1123,
+      "ido": 5849,
+      "est": 5374,
+      "pag": 18224,
+      "fun": 196,
+      "out": 21
+     },
+     "v": 91
+    },
+    {
+     "data": "2026-01-30",
+     "passageiros": 40032,
+     "gratuitos": 20995,
+     "km": 19321.5,
+     "c": {
+      "ido": 6393,
+      "pcd": 1169,
+      "est": 5734,
+      "pag": 19037,
+      "fun": 184,
+      "int": 7500,
+      "out": 15
+     },
+     "v": 91
+    },
+    {
+     "data": "2026-01-31",
+     "passageiros": 24458,
+     "gratuitos": 11792,
+     "km": 15718.0,
+     "c": {
+      "pag": 12666,
+      "est": 3133,
+      "pcd": 668,
+      "int": 4389,
+      "fun": 100,
+      "ido": 3492,
+      "out": 10
+     },
+     "v": 74
+    }
+   ],
+   "detalhe_v": 3
   },
   {
    "id": "2026-02",
@@ -37587,7 +39764,7 @@ window.DADOS = {
    "km": {
     "total": 549221.0,
     "fonte_total": "prestação de contas publicada",
-    "its_produtiva": null,
+    "its_produtiva": 484441.9,
     "limite": 500000,
     "preco_ate": 10.0928,
     "preco_excedente": 8.911769,
@@ -37647,13 +39824,1089 @@ window.DADOS = {
       "quantidade": 5,
       "idade_media": 11.2
      }
-    ]
+    ],
+    "veiculos_rodaram_max": 98,
+    "veiculos_rodaram_media": 81.5
    },
    "notas": [
     "O ESTARFI deste fechamento se refere a janeiro e fevereiro."
    ],
-   "linhas": [],
-   "dias": []
+   "linhas": [
+    {
+     "codigo": "0010",
+     "nome": "Cidade Nova",
+     "passageiros": 70204,
+     "gratuitos": 37418,
+     "km": 27294.5,
+     "c": {
+      "est": 12274,
+      "pag": 32786,
+      "int": 11757,
+      "ido": 10347,
+      "pcd": 2464,
+      "fun": 543,
+      "out": 33
+     }
+    },
+    {
+     "codigo": "0035",
+     "nome": "Linha 35",
+     "passageiros": 507,
+     "gratuitos": 229,
+     "km": 318.5,
+     "c": {
+      "int": 128,
+      "est": 48,
+      "pag": 278,
+      "ido": 50,
+      "pcd": 2,
+      "fun": 1
+     }
+    },
+    {
+     "codigo": "0040",
+     "nome": "Conjunto C Rodoviária",
+     "passageiros": 23033,
+     "gratuitos": 13989,
+     "km": 16946.9,
+     "c": {
+      "pag": 9044,
+      "int": 3575,
+      "ido": 3663,
+      "est": 5575,
+      "pcd": 1052,
+      "fun": 113,
+      "out": 11
+     }
+    },
+    {
+     "codigo": "0045",
+     "nome": "TTU - Rodoviária",
+     "passageiros": 1485,
+     "gratuitos": 1137,
+     "km": 332.0,
+     "c": {
+      "est": 240,
+      "int": 774,
+      "ido": 78,
+      "pag": 348,
+      "pcd": 43,
+      "fun": 1,
+      "out": 1
+     }
+    },
+    {
+     "codigo": "0050",
+     "nome": "Vila A Via Paraná",
+     "passageiros": 15180,
+     "gratuitos": 9012,
+     "km": 10580.0,
+     "c": {
+      "ido": 1768,
+      "pag": 6168,
+      "int": 2762,
+      "est": 4035,
+      "pcd": 406,
+      "fun": 29,
+      "out": 12
+     }
+    },
+    {
+     "codigo": "0055",
+     "nome": "Vila A via JK",
+     "passageiros": 12485,
+     "gratuitos": 7682,
+     "km": 8577.2,
+     "c": {
+      "int": 2625,
+      "pag": 4803,
+      "est": 3059,
+      "ido": 1639,
+      "pcd": 311,
+      "fun": 44,
+      "out": 4
+     }
+    },
+    {
+     "codigo": "0065",
+     "nome": "Universitária",
+     "passageiros": 20465,
+     "gratuitos": 13507,
+     "km": 13766.5,
+     "c": {
+      "int": 3280,
+      "est": 6441,
+      "ido": 2802,
+      "pag": 6958,
+      "pcd": 909,
+      "fun": 54,
+      "out": 21
+     }
+    },
+    {
+     "codigo": "0070",
+     "nome": "Cidade Nova INSS",
+     "passageiros": 14811,
+     "gratuitos": 9190,
+     "km": 5867.7,
+     "c": {
+      "int": 2687,
+      "est": 3470,
+      "ido": 2256,
+      "pag": 5621,
+      "pcd": 758,
+      "fun": 11,
+      "out": 8
+     }
+    },
+    {
+     "codigo": "0100",
+     "nome": "Alimentador Remanso Grande",
+     "passageiros": 155,
+     "gratuitos": 122,
+     "km": 1062.3,
+     "c": {
+      "pag": 33,
+      "ido": 62,
+      "int": 43,
+      "est": 3,
+      "pcd": 13,
+      "fun": 1
+     }
+    },
+    {
+     "codigo": "0101",
+     "nome": "Vila C Norte",
+     "passageiros": 86076,
+     "gratuitos": 50066,
+     "km": 35044.7,
+     "c": {
+      "est": 16750,
+      "pag": 36010,
+      "int": 18271,
+      "ido": 11811,
+      "fun": 1017,
+      "pcd": 2185,
+      "out": 32
+     }
+    },
+    {
+     "codigo": "0102",
+     "nome": "Vila C Sul",
+     "passageiros": 12281,
+     "gratuitos": 6788,
+     "km": 4642.9,
+     "c": {
+      "int": 2704,
+      "est": 1867,
+      "ido": 1744,
+      "pcd": 354,
+      "pag": 5493,
+      "fun": 115,
+      "out": 4
+     }
+    },
+    {
+     "codigo": "0103",
+     "nome": "Porto Belo",
+     "passageiros": 42703,
+     "gratuitos": 24807,
+     "km": 17196.3,
+     "c": {
+      "fun": 564,
+      "int": 9383,
+      "est": 6448,
+      "pag": 17896,
+      "ido": 7059,
+      "pcd": 1313,
+      "out": 40
+     }
+    },
+    {
+     "codigo": "0105",
+     "nome": "Novo Horizonte",
+     "passageiros": 30478,
+     "gratuitos": 17217,
+     "km": 16525.9,
+     "c": {
+      "pag": 13261,
+      "int": 5693,
+      "est": 5286,
+      "ido": 5172,
+      "pcd": 1028,
+      "out": 7,
+      "fun": 31
+     }
+    },
+    {
+     "codigo": "0110",
+     "nome": "SOHAB - M3",
+     "passageiros": 11443,
+     "gratuitos": 6175,
+     "km": 5121.4,
+     "c": {
+      "int": 2685,
+      "est": 1448,
+      "ido": 1640,
+      "pag": 5268,
+      "pcd": 361,
+      "fun": 39,
+      "out": 2
+     }
+    },
+    {
+     "codigo": "0116",
+     "nome": "Jd. das Flores",
+     "passageiros": 49591,
+     "gratuitos": 28671,
+     "km": 17567.4,
+     "c": {
+      "pag": 20920,
+      "ido": 8143,
+      "est": 9646,
+      "pcd": 1509,
+      "fun": 122,
+      "int": 9226,
+      "out": 25
+     }
+    },
+    {
+     "codigo": "0117",
+     "nome": "Profilurb",
+     "passageiros": 36923,
+     "gratuitos": 21310,
+     "km": 14575.0,
+     "c": {
+      "ido": 5816,
+      "est": 4882,
+      "pag": 15613,
+      "fun": 155,
+      "pcd": 1083,
+      "int": 9368,
+      "out": 6
+     }
+    },
+    {
+     "codigo": "0120",
+     "nome": "Parque Nacional",
+     "passageiros": 110142,
+     "gratuitos": 50253,
+     "km": 46535.2,
+     "c": {
+      "int": 25988,
+      "est": 15757,
+      "pag": 59889,
+      "pcd": 1425,
+      "ido": 7011,
+      "fun": 69,
+      "out": 3
+     }
+    },
+    {
+     "codigo": "0200",
+     "nome": "Gleba Guarani",
+     "passageiros": 50335,
+     "gratuitos": 27116,
+     "km": 26716.4,
+     "c": {
+      "est": 9855,
+      "int": 7841,
+      "pag": 23219,
+      "ido": 7174,
+      "pcd": 2158,
+      "fun": 75,
+      "out": 13
+     }
+    },
+    {
+     "codigo": "0205",
+     "nome": "Santa Rita",
+     "passageiros": 4898,
+     "gratuitos": 1677,
+     "km": 3853.1,
+     "c": {
+      "int": 150,
+      "est": 495,
+      "pag": 3221,
+      "ido": 895,
+      "pcd": 133,
+      "out": 4
+     }
+    },
+    {
+     "codigo": "0210",
+     "nome": "Linha 210",
+     "passageiros": 6339,
+     "gratuitos": 4013,
+     "km": 5753.2,
+     "c": {
+      "int": 1568,
+      "est": 775,
+      "ido": 1269,
+      "pcd": 360,
+      "pag": 2326,
+      "fun": 29,
+      "out": 12
+     }
+    },
+    {
+     "codigo": "0225",
+     "nome": "Três Lagoas - Centro",
+     "passageiros": 46441,
+     "gratuitos": 21433,
+     "km": 23869.4,
+     "c": {
+      "est": 6740,
+      "int": 6568,
+      "ido": 6754,
+      "pag": 25008,
+      "pcd": 1310,
+      "out": 12,
+      "fun": 49
+     }
+    },
+    {
+     "codigo": "0230",
+     "nome": "Três Lagoas - Ponte",
+     "passageiros": 5115,
+     "gratuitos": 1572,
+     "km": 3125.1,
+     "c": {
+      "est": 517,
+      "ido": 755,
+      "pag": 3543,
+      "int": 161,
+      "pcd": 129,
+      "out": 4,
+      "fun": 6
+     }
+    },
+    {
+     "codigo": "0245",
+     "nome": "Três Lagoas - Praia",
+     "passageiros": 50979,
+     "gratuitos": 27974,
+     "km": 23295.2,
+     "c": {
+      "est": 10023,
+      "int": 7233,
+      "ido": 8774,
+      "pag": 23005,
+      "pcd": 1882,
+      "fun": 38,
+      "out": 24
+     }
+    },
+    {
+     "codigo": "0250",
+     "nome": "Três Bandeiras",
+     "passageiros": 22110,
+     "gratuitos": 11604,
+     "km": 18173.4,
+     "c": {
+      "int": 4483,
+      "est": 3353,
+      "ido": 2979,
+      "pag": 10506,
+      "pcd": 668,
+      "fun": 95,
+      "out": 26
+     }
+    },
+    {
+     "codigo": "0310",
+     "nome": "Conjunto Libra",
+     "passageiros": 14142,
+     "gratuitos": 7962,
+     "km": 9999.6,
+     "c": {
+      "int": 2207,
+      "ido": 3011,
+      "pag": 6180,
+      "pcd": 332,
+      "est": 2328,
+      "fun": 83,
+      "out": 1
+     }
+    },
+    {
+     "codigo": "0315",
+     "nome": "Primeiro De Maio",
+     "passageiros": 59389,
+     "gratuitos": 32546,
+     "km": 20216.3,
+     "c": {
+      "int": 8483,
+      "ido": 12323,
+      "pcd": 2037,
+      "est": 9560,
+      "pag": 26843,
+      "fun": 106,
+      "out": 37
+     }
+    },
+    {
+     "codigo": "0320",
+     "nome": "Interbairros",
+     "passageiros": 78389,
+     "gratuitos": 43678,
+     "km": 42182.0,
+     "c": {
+      "est": 18947,
+      "int": 7161,
+      "ido": 14000,
+      "pag": 34711,
+      "pcd": 3028,
+      "fun": 449,
+      "out": 93
+     }
+    },
+    {
+     "codigo": "0325",
+     "nome": "Jardim Guarapuava",
+     "passageiros": 25769,
+     "gratuitos": 15459,
+     "km": 14596.9,
+     "c": {
+      "int": 4921,
+      "ido": 5137,
+      "pcd": 817,
+      "pag": 10310,
+      "fun": 125,
+      "est": 4445,
+      "out": 14
+     }
+    },
+    {
+     "codigo": "0335",
+     "nome": "Morumbi Centro",
+     "passageiros": 45543,
+     "gratuitos": 23689,
+     "km": 16219.3,
+     "c": {
+      "ido": 7186,
+      "pcd": 1442,
+      "est": 6174,
+      "pag": 21854,
+      "int": 8633,
+      "fun": 242,
+      "out": 12
+     }
+    },
+    {
+     "codigo": "0345",
+     "nome": "Lote Grande",
+     "passageiros": 3879,
+     "gratuitos": 1856,
+     "km": 5673.8,
+     "c": {
+      "int": 666,
+      "ido": 575,
+      "pag": 2023,
+      "pcd": 104,
+      "est": 480,
+      "fun": 28,
+      "out": 3
+     }
+    },
+    {
+     "codigo": "0350",
+     "nome": "Linha 350",
+     "passageiros": 5239,
+     "gratuitos": 2035,
+     "km": 2422.5,
+     "c": {
+      "ido": 955,
+      "pcd": 174,
+      "est": 683,
+      "pag": 3204,
+      "int": 221,
+      "fun": 2
+     }
+    },
+    {
+     "codigo": "0360",
+     "nome": "Portal da Foz",
+     "passageiros": 3232,
+     "gratuitos": 1441,
+     "km": 3388.0,
+     "c": {
+      "pag": 1791,
+      "est": 458,
+      "ido": 270,
+      "pcd": 59,
+      "int": 652,
+      "fun": 2
+     }
+    },
+    {
+     "codigo": "0380",
+     "nome": "Jardim São Roque",
+     "passageiros": 24591,
+     "gratuitos": 15981,
+     "km": 11580.6,
+     "c": {
+      "est": 5167,
+      "int": 5702,
+      "ido": 4392,
+      "pcd": 650,
+      "pag": 8610,
+      "fun": 62,
+      "out": 8
+     }
+    },
+    {
+     "codigo": "070B",
+     "nome": "CIDADE NOVA",
+     "passageiros": 2805,
+     "gratuitos": 2678,
+     "km": 641.5,
+     "c": {
+      "fun": 13,
+      "pag": 127,
+      "est": 2614,
+      "int": 21,
+      "pcd": 30
+     }
+    },
+    {
+     "codigo": "105B",
+     "nome": "NOVO HORIZONTE",
+     "passageiros": 6656,
+     "gratuitos": 6406,
+     "km": 1527.1,
+     "c": {
+      "pag": 250,
+      "est": 6323,
+      "pcd": 78,
+      "int": 3,
+      "fun": 1,
+      "ido": 1
+     }
+    },
+    {
+     "codigo": "107B",
+     "nome": "JD. ITAIPU",
+     "passageiros": 4597,
+     "gratuitos": 4440,
+     "km": 319.8,
+     "c": {
+      "pcd": 27,
+      "est": 4354,
+      "pag": 157,
+      "int": 59
+     }
+    },
+    {
+     "codigo": "200B",
+     "nome": "GLEBA GUARANI",
+     "passageiros": 5817,
+     "gratuitos": 5590,
+     "km": 988.0,
+     "c": {
+      "pag": 227,
+      "int": 41,
+      "est": 5520,
+      "ido": 3,
+      "pcd": 25,
+      "fun": 1
+     }
+    },
+    {
+     "codigo": "225A",
+     "nome": "Alimentadora Três Lagoas",
+     "passageiros": 2753,
+     "gratuitos": 1966,
+     "km": 5990.4,
+     "c": {
+      "int": 646,
+      "est": 491,
+      "ido": 693,
+      "pag": 787,
+      "pcd": 113,
+      "out": 13,
+      "fun": 10
+     }
+    },
+    {
+     "codigo": "245B",
+     "nome": "TRÊS LAGOAS",
+     "passageiros": 2928,
+     "gratuitos": 2782,
+     "km": 1356.6,
+     "c": {
+      "est": 2757,
+      "pag": 146,
+      "ido": 9,
+      "fun": 2,
+      "int": 10,
+      "pcd": 4
+     }
+    },
+    {
+     "codigo": "380B",
+     "nome": "JD. SÃO ROQUE",
+     "passageiros": 1960,
+     "gratuitos": 1812,
+     "km": 599.3,
+     "c": {
+      "est": 1804,
+      "pag": 148,
+      "int": 8
+     }
+    }
+   ],
+   "dias": [
+    {
+     "data": "2026-02-01",
+     "passageiros": 9675,
+     "gratuitos": 3926,
+     "km": 7897.0,
+     "c": {
+      "est": 900,
+      "pag": 5749,
+      "int": 1397,
+      "ido": 1250,
+      "pcd": 323,
+      "fun": 53,
+      "out": 3
+     },
+     "v": 42
+    },
+    {
+     "data": "2026-02-02",
+     "passageiros": 40998,
+     "gratuitos": 20936,
+     "km": 19615.4,
+     "c": {
+      "int": 7436,
+      "est": 5005,
+      "ido": 6939,
+      "pcd": 1345,
+      "pag": 20062,
+      "fun": 189,
+      "out": 22
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-02-03",
+     "passageiros": 40336,
+     "gratuitos": 20559,
+     "km": 19620.1,
+     "c": {
+      "int": 7398,
+      "est": 5075,
+      "ido": 6618,
+      "pag": 19777,
+      "pcd": 1252,
+      "fun": 185,
+      "out": 31
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-02-04",
+     "passageiros": 43390,
+     "gratuitos": 22898,
+     "km": 19718.6,
+     "c": {
+      "int": 7865,
+      "pag": 20492,
+      "est": 6283,
+      "ido": 7157,
+      "pcd": 1392,
+      "fun": 179,
+      "out": 22
+     },
+     "v": 92
+    },
+    {
+     "data": "2026-02-05",
+     "passageiros": 46478,
+     "gratuitos": 26592,
+     "km": 19732.4,
+     "c": {
+      "est": 9656,
+      "int": 8174,
+      "ido": 7060,
+      "pag": 19886,
+      "pcd": 1486,
+      "fun": 181,
+      "out": 35
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-02-06",
+     "passageiros": 47332,
+     "gratuitos": 27406,
+     "km": 19789.3,
+     "c": {
+      "int": 8261,
+      "est": 9833,
+      "ido": 7627,
+      "pcd": 1475,
+      "pag": 19926,
+      "fun": 179,
+      "out": 31
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-02-07",
+     "passageiros": 24348,
+     "gratuitos": 11764,
+     "km": 15764.1,
+     "c": {
+      "int": 4398,
+      "ido": 3629,
+      "pcd": 659,
+      "pag": 12584,
+      "est": 2964,
+      "fun": 99,
+      "out": 15
+     },
+     "v": 74
+    },
+    {
+     "data": "2026-02-08",
+     "passageiros": 10083,
+     "gratuitos": 4551,
+     "km": 8034.7,
+     "c": {
+      "est": 1260,
+      "int": 1546,
+      "ido": 1363,
+      "pcd": 338,
+      "pag": 5532,
+      "out": 5,
+      "fun": 39
+     },
+     "v": 40
+    },
+    {
+     "data": "2026-02-09",
+     "passageiros": 49295,
+     "gratuitos": 29086,
+     "km": 19689.2,
+     "c": {
+      "est": 10974,
+      "int": 8631,
+      "pag": 20209,
+      "pcd": 1487,
+      "fun": 187,
+      "ido": 7784,
+      "out": 23
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-02-10",
+     "passageiros": 49261,
+     "gratuitos": 28995,
+     "km": 20315.5,
+     "c": {
+      "int": 8631,
+      "est": 11428,
+      "ido": 7171,
+      "pcd": 1532,
+      "pag": 20266,
+      "fun": 200,
+      "out": 33
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-02-11",
+     "passageiros": 47968,
+     "gratuitos": 28244,
+     "km": 20149.2,
+     "c": {
+      "int": 8322,
+      "est": 11711,
+      "ido": 6634,
+      "pag": 19724,
+      "pcd": 1358,
+      "fun": 193,
+      "out": 26
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-02-12",
+     "passageiros": 47547,
+     "gratuitos": 27949,
+     "km": 20335.6,
+     "c": {
+      "int": 8351,
+      "est": 11748,
+      "ido": 6241,
+      "pcd": 1399,
+      "pag": 19598,
+      "fun": 193,
+      "out": 17
+     },
+     "v": 98
+    },
+    {
+     "data": "2026-02-13",
+     "passageiros": 44308,
+     "gratuitos": 25747,
+     "km": 20365.3,
+     "c": {
+      "est": 10161,
+      "pag": 18561,
+      "pcd": 1339,
+      "out": 20,
+      "fun": 173,
+      "int": 7862,
+      "ido": 6192
+     },
+     "v": 98
+    },
+    {
+     "data": "2026-02-14",
+     "passageiros": 23352,
+     "gratuitos": 11201,
+     "km": 15204.6,
+     "c": {
+      "est": 2972,
+      "int": 4122,
+      "pcd": 631,
+      "pag": 12151,
+      "ido": 3351,
+      "fun": 113,
+      "out": 12
+     },
+     "v": 71
+    },
+    {
+     "data": "2026-02-15",
+     "passageiros": 10286,
+     "gratuitos": 4728,
+     "km": 7762.4,
+     "c": {
+      "int": 1595,
+      "est": 1412,
+      "ido": 1348,
+      "pcd": 325,
+      "pag": 5558,
+      "fun": 45,
+      "out": 3
+     },
+     "v": 39
+    },
+    {
+     "data": "2026-02-16",
+     "passageiros": 29658,
+     "gratuitos": 14822,
+     "km": 17886.8,
+     "c": {
+      "ido": 4534,
+      "est": 3721,
+      "pag": 14836,
+      "pcd": 852,
+      "int": 5531,
+      "fun": 168,
+      "out": 16
+     },
+     "v": 70
+    },
+    {
+     "data": "2026-02-17",
+     "passageiros": 19696,
+     "gratuitos": 9601,
+     "km": 14566.1,
+     "c": {
+      "int": 3619,
+      "est": 2493,
+      "pag": 10095,
+      "pcd": 536,
+      "ido": 2801,
+      "fun": 148,
+      "out": 4
+     },
+     "v": 58
+    },
+    {
+     "data": "2026-02-18",
+     "passageiros": 33945,
+     "gratuitos": 17204,
+     "km": 19711.0,
+     "c": {
+      "int": 6281,
+      "est": 4574,
+      "pag": 16741,
+      "ido": 5200,
+      "pcd": 931,
+      "fun": 204,
+      "out": 14
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-02-19",
+     "passageiros": 47340,
+     "gratuitos": 27564,
+     "km": 20353.8,
+     "c": {
+      "est": 10883,
+      "int": 8442,
+      "ido": 6579,
+      "pag": 19776,
+      "pcd": 1440,
+      "fun": 204,
+      "out": 16
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-02-20",
+     "passageiros": 44875,
+     "gratuitos": 25612,
+     "km": 20343.1,
+     "c": {
+      "est": 10061,
+      "int": 7838,
+      "ido": 6219,
+      "pag": 19263,
+      "fun": 209,
+      "pcd": 1266,
+      "out": 19
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-02-21",
+     "passageiros": 24345,
+     "gratuitos": 12011,
+     "km": 15328.3,
+     "c": {
+      "ido": 3547,
+      "pcd": 713,
+      "est": 3327,
+      "pag": 12334,
+      "int": 4305,
+      "fun": 113,
+      "out": 6
+     },
+     "v": 72
+    },
+    {
+     "data": "2026-02-22",
+     "passageiros": 9643,
+     "gratuitos": 4553,
+     "km": 7580.2,
+     "c": {
+      "est": 1333,
+      "int": 1546,
+      "ido": 1302,
+      "pag": 5090,
+      "pcd": 330,
+      "fun": 39,
+      "out": 3
+     },
+     "v": 38
+    },
+    {
+     "data": "2026-02-23",
+     "passageiros": 48008,
+     "gratuitos": 28624,
+     "km": 19990.2,
+     "c": {
+      "int": 8364,
+      "est": 11766,
+      "pcd": 1433,
+      "ido": 6862,
+      "pag": 19384,
+      "fun": 182,
+      "out": 17
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-02-24",
+     "passageiros": 48516,
+     "gratuitos": 28905,
+     "km": 19310.3,
+     "c": {
+      "est": 11969,
+      "pag": 19611,
+      "int": 8512,
+      "pcd": 1542,
+      "fun": 191,
+      "ido": 6670,
+      "out": 21
+     },
+     "v": 92
+    },
+    {
+     "data": "2026-02-25",
+     "passageiros": 49638,
+     "gratuitos": 29664,
+     "km": 19585.8,
+     "c": {
+      "int": 8671,
+      "ido": 6842,
+      "pcd": 1541,
+      "est": 12391,
+      "pag": 19974,
+      "fun": 195,
+      "out": 24
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-02-26",
+     "passageiros": 48682,
+     "gratuitos": 29111,
+     "km": 20341.5,
+     "c": {
+      "est": 12299,
+      "pag": 19571,
+      "pcd": 1494,
+      "ido": 6551,
+      "fun": 189,
+      "int": 8556,
+      "out": 22
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-02-27",
+     "passageiros": 48271,
+     "gratuitos": 28733,
+     "km": 20125.9,
+     "c": {
+      "int": 8381,
+      "ido": 7065,
+      "pcd": 1610,
+      "est": 11490,
+      "pag": 19538,
+      "fun": 167,
+      "out": 20
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-02-28",
+     "passageiros": 24594,
+     "gratuitos": 12297,
+     "km": 15325.4,
+     "c": {
+      "int": 4352,
+      "est": 3403,
+      "ido": 3680,
+      "pcd": 747,
+      "pag": 12297,
+      "fun": 110,
+      "out": 5
+     },
+     "v": 77
+    }
+   ],
+   "detalhe_v": 3
   },
   {
    "id": "2026-03",
@@ -37674,7 +40927,7 @@ window.DADOS = {
    "km": {
     "total": 616278.8,
     "fonte_total": "prestação de contas publicada",
-    "its_produtiva": null,
+    "its_produtiva": 548687.1,
     "limite": 500000,
     "preco_ate": 10.813732,
     "preco_excedente": 9.14311,
@@ -37734,11 +40987,1149 @@ window.DADOS = {
       "quantidade": 5,
       "idade_media": 11.2
      }
-    ]
+    ],
+    "veiculos_rodaram_max": 99,
+    "veiculos_rodaram_media": 84.1
    },
    "notas": [],
-   "linhas": [],
-   "dias": []
+   "linhas": [
+    {
+     "codigo": "0010",
+     "nome": "Cidade Nova",
+     "passageiros": 93129,
+     "gratuitos": 54814,
+     "km": 29773.4,
+     "c": {
+      "pcd": 2845,
+      "pag": 38315,
+      "fun": 670,
+      "est": 23979,
+      "int": 15657,
+      "ido": 11609,
+      "out": 54
+     }
+    },
+    {
+     "codigo": "0035",
+     "nome": "Linha 35",
+     "passageiros": 350,
+     "gratuitos": 162,
+     "km": 273.1,
+     "c": {
+      "est": 37,
+      "int": 100,
+      "pag": 188,
+      "ido": 19,
+      "fun": 4,
+      "pcd": 2
+     }
+    },
+    {
+     "codigo": "0040",
+     "nome": "Conjunto C Rodoviária",
+     "passageiros": 30944,
+     "gratuitos": 20695,
+     "km": 18490.8,
+     "c": {
+      "pag": 10249,
+      "ido": 4006,
+      "est": 10575,
+      "pcd": 1249,
+      "int": 4717,
+      "fun": 126,
+      "out": 22
+     }
+    },
+    {
+     "codigo": "0045",
+     "nome": "TTU - Rodoviária",
+     "passageiros": 1722,
+     "gratuitos": 1356,
+     "km": 400.0,
+     "c": {
+      "pag": 366,
+      "est": 385,
+      "int": 801,
+      "ido": 125,
+      "pcd": 43,
+      "out": 1,
+      "fun": 1
+     }
+    },
+    {
+     "codigo": "0050",
+     "nome": "Vila A Via Paraná",
+     "passageiros": 19652,
+     "gratuitos": 12738,
+     "km": 11779.8,
+     "c": {
+      "est": 6784,
+      "pag": 6914,
+      "int": 3437,
+      "ido": 2003,
+      "pcd": 469,
+      "out": 8,
+      "fun": 37
+     }
+    },
+    {
+     "codigo": "0055",
+     "nome": "Vila A via JK",
+     "passageiros": 15449,
+     "gratuitos": 10320,
+     "km": 9229.6,
+     "c": {
+      "int": 3132,
+      "pag": 5129,
+      "ido": 2006,
+      "pcd": 434,
+      "est": 4698,
+      "fun": 45,
+      "out": 5
+     }
+    },
+    {
+     "codigo": "0065",
+     "nome": "Universitária",
+     "passageiros": 29230,
+     "gratuitos": 21166,
+     "km": 16107.5,
+     "c": {
+      "pcd": 1052,
+      "ido": 3409,
+      "est": 12561,
+      "int": 4101,
+      "pag": 8064,
+      "fun": 33,
+      "out": 10
+     }
+    },
+    {
+     "codigo": "0070",
+     "nome": "Cidade Nova INSS",
+     "passageiros": 18115,
+     "gratuitos": 12288,
+     "km": 6325.7,
+     "c": {
+      "int": 3559,
+      "est": 5152,
+      "ido": 2629,
+      "pcd": 928,
+      "pag": 5827,
+      "out": 14,
+      "fun": 6
+     }
+    },
+    {
+     "codigo": "0100",
+     "nome": "Alimentador Remanso Grande",
+     "passageiros": 197,
+     "gratuitos": 143,
+     "km": 1242.0,
+     "c": {
+      "ido": 60,
+      "pag": 54,
+      "pcd": 27,
+      "int": 53,
+      "est": 3
+     }
+    },
+    {
+     "codigo": "0101",
+     "nome": "Vila C Norte",
+     "passageiros": 130431,
+     "gratuitos": 82007,
+     "km": 49920.8,
+     "c": {
+      "int": 25720,
+      "pcd": 3173,
+      "ido": 16475,
+      "est": 35194,
+      "pag": 48424,
+      "fun": 1392,
+      "out": 53
+     }
+    },
+    {
+     "codigo": "0102",
+     "nome": "Vila C Sul",
+     "passageiros": 633,
+     "gratuitos": 298,
+     "km": 93.0,
+     "c": {
+      "ido": 106,
+      "pcd": 15,
+      "pag": 335,
+      "est": 129,
+      "int": 44,
+      "fun": 4
+     }
+    },
+    {
+     "codigo": "0103",
+     "nome": "Porto Belo",
+     "passageiros": 52277,
+     "gratuitos": 32228,
+     "km": 18673.9,
+     "c": {
+      "ido": 7887,
+      "pag": 20049,
+      "est": 10516,
+      "pcd": 1691,
+      "int": 11494,
+      "fun": 591,
+      "out": 49
+     }
+    },
+    {
+     "codigo": "0105",
+     "nome": "Novo Horizonte",
+     "passageiros": 36588,
+     "gratuitos": 22183,
+     "km": 18531.7,
+     "c": {
+      "int": 6654,
+      "est": 8570,
+      "pag": 14405,
+      "ido": 5846,
+      "pcd": 1061,
+      "fun": 42,
+      "out": 10
+     }
+    },
+    {
+     "codigo": "0107",
+     "nome": "Jd. Itaipu",
+     "passageiros": 2049,
+     "gratuitos": 1985,
+     "km": 0.0,
+     "c": {
+      "est": 1962,
+      "pcd": 11,
+      "pag": 64,
+      "int": 12
+     }
+    },
+    {
+     "codigo": "0110",
+     "nome": "SOHAB - M3",
+     "passageiros": 14504,
+     "gratuitos": 8529,
+     "km": 5563.1,
+     "c": {
+      "int": 3433,
+      "pag": 5975,
+      "ido": 2188,
+      "est": 2270,
+      "out": 5,
+      "pcd": 558,
+      "fun": 75
+     }
+    },
+    {
+     "codigo": "0116",
+     "nome": "Jd. das Flores",
+     "passageiros": 61506,
+     "gratuitos": 38111,
+     "km": 19438.5,
+     "c": {
+      "int": 11138,
+      "ido": 9347,
+      "pcd": 1760,
+      "pag": 23395,
+      "est": 15715,
+      "fun": 125,
+      "out": 26
+     }
+    },
+    {
+     "codigo": "0117",
+     "nome": "Profilurb",
+     "passageiros": 44600,
+     "gratuitos": 27506,
+     "km": 15890.5,
+     "c": {
+      "int": 11731,
+      "ido": 7077,
+      "pag": 17094,
+      "fun": 240,
+      "est": 7067,
+      "pcd": 1380,
+      "out": 11
+     }
+    },
+    {
+     "codigo": "0120",
+     "nome": "Parque Nacional",
+     "passageiros": 123876,
+     "gratuitos": 60258,
+     "km": 52617.4,
+     "c": {
+      "int": 30432,
+      "est": 20409,
+      "ido": 7704,
+      "pcd": 1607,
+      "pag": 63618,
+      "fun": 88,
+      "out": 18
+     }
+    },
+    {
+     "codigo": "0200",
+     "nome": "Gleba Guarani",
+     "passageiros": 59859,
+     "gratuitos": 33354,
+     "km": 30267.9,
+     "c": {
+      "int": 9687,
+      "est": 12666,
+      "pag": 26505,
+      "ido": 8289,
+      "pcd": 2601,
+      "fun": 88,
+      "out": 23
+     }
+    },
+    {
+     "codigo": "0205",
+     "nome": "Santa Rita",
+     "passageiros": 5794,
+     "gratuitos": 2133,
+     "km": 3894.7,
+     "c": {
+      "est": 741,
+      "pag": 3661,
+      "int": 171,
+      "ido": 1021,
+      "pcd": 194,
+      "out": 4,
+      "fun": 2
+     }
+    },
+    {
+     "codigo": "0210",
+     "nome": "Linha 210",
+     "passageiros": 7611,
+     "gratuitos": 4966,
+     "km": 6156.0,
+     "c": {
+      "int": 1907,
+      "est": 1049,
+      "ido": 1486,
+      "pcd": 478,
+      "pag": 2645,
+      "fun": 35,
+      "out": 11
+     }
+    },
+    {
+     "codigo": "0225",
+     "nome": "Três Lagoas - Centro",
+     "passageiros": 55181,
+     "gratuitos": 26755,
+     "km": 27521.2,
+     "c": {
+      "est": 8886,
+      "int": 7896,
+      "pcd": 1932,
+      "pag": 28426,
+      "ido": 7959,
+      "fun": 53,
+      "out": 29
+     }
+    },
+    {
+     "codigo": "0230",
+     "nome": "Três Lagoas - Ponte",
+     "passageiros": 5976,
+     "gratuitos": 1758,
+     "km": 3352.6,
+     "c": {
+      "est": 592,
+      "int": 180,
+      "ido": 834,
+      "pcd": 141,
+      "pag": 4218,
+      "out": 5,
+      "fun": 6
+     }
+    },
+    {
+     "codigo": "0245",
+     "nome": "Três Lagoas - Praia",
+     "passageiros": 61813,
+     "gratuitos": 36225,
+     "km": 25900.7,
+     "c": {
+      "est": 14413,
+      "int": 8933,
+      "ido": 10173,
+      "pag": 25588,
+      "pcd": 2609,
+      "out": 40,
+      "fun": 57
+     }
+    },
+    {
+     "codigo": "0250",
+     "nome": "Três Bandeiras",
+     "passageiros": 25618,
+     "gratuitos": 13892,
+     "km": 19994.8,
+     "c": {
+      "int": 5148,
+      "ido": 3309,
+      "est": 4497,
+      "pag": 11726,
+      "pcd": 775,
+      "out": 29,
+      "fun": 134
+     }
+    },
+    {
+     "codigo": "0310",
+     "nome": "Conjunto Libra",
+     "passageiros": 17254,
+     "gratuitos": 10171,
+     "km": 11269.5,
+     "c": {
+      "int": 2775,
+      "ido": 3590,
+      "pag": 7083,
+      "fun": 56,
+      "est": 3262,
+      "pcd": 486,
+      "out": 2
+     }
+    },
+    {
+     "codigo": "0315",
+     "nome": "Primeiro De Maio",
+     "passageiros": 69682,
+     "gratuitos": 39919,
+     "km": 22378.4,
+     "c": {
+      "ido": 14169,
+      "pcd": 2518,
+      "pag": 29763,
+      "int": 10271,
+      "est": 12772,
+      "fun": 154,
+      "out": 35
+     }
+    },
+    {
+     "codigo": "0320",
+     "nome": "Interbairros",
+     "passageiros": 105695,
+     "gratuitos": 64830,
+     "km": 48273.0,
+     "c": {
+      "est": 35982,
+      "ido": 15969,
+      "int": 8861,
+      "pcd": 3533,
+      "pag": 40865,
+      "fun": 431,
+      "out": 54
+     }
+    },
+    {
+     "codigo": "0325",
+     "nome": "Jardim Guarapuava",
+     "passageiros": 30627,
+     "gratuitos": 19579,
+     "km": 16027.1,
+     "c": {
+      "int": 5893,
+      "ido": 6191,
+      "pag": 11048,
+      "est": 6261,
+      "pcd": 1076,
+      "fun": 112,
+      "out": 46
+     }
+    },
+    {
+     "codigo": "0335",
+     "nome": "Morumbi Centro",
+     "passageiros": 54578,
+     "gratuitos": 30065,
+     "km": 18132.3,
+     "c": {
+      "ido": 8844,
+      "pcd": 1882,
+      "pag": 24513,
+      "est": 8319,
+      "int": 10675,
+      "fun": 333,
+      "out": 12
+     }
+    },
+    {
+     "codigo": "0345",
+     "nome": "Lote Grande",
+     "passageiros": 4421,
+     "gratuitos": 2303,
+     "km": 6702.8,
+     "c": {
+      "ido": 716,
+      "pag": 2118,
+      "est": 575,
+      "int": 838,
+      "fun": 25,
+      "pcd": 146,
+      "out": 3
+     }
+    },
+    {
+     "codigo": "0350",
+     "nome": "Linha 350",
+     "passageiros": 6377,
+     "gratuitos": 2707,
+     "km": 2549.7,
+     "c": {
+      "est": 1020,
+      "pag": 3670,
+      "ido": 1192,
+      "pcd": 263,
+      "int": 229,
+      "out": 2,
+      "fun": 1
+     }
+    },
+    {
+     "codigo": "0360",
+     "nome": "Portal da Foz",
+     "passageiros": 3948,
+     "gratuitos": 1799,
+     "km": 4297.1,
+     "c": {
+      "est": 643,
+      "int": 749,
+      "ido": 321,
+      "pcd": 84,
+      "pag": 2149,
+      "fun": 2
+     }
+    },
+    {
+     "codigo": "0380",
+     "nome": "Jardim São Roque",
+     "passageiros": 30240,
+     "gratuitos": 20671,
+     "km": 12890.8,
+     "c": {
+      "ido": 5284,
+      "pag": 9569,
+      "pcd": 843,
+      "est": 7503,
+      "int": 6950,
+      "fun": 83,
+      "out": 8
+     }
+    },
+    {
+     "codigo": "070B",
+     "nome": "CIDADE NOVA",
+     "passageiros": 4715,
+     "gratuitos": 4514,
+     "km": 1013.4,
+     "c": {
+      "pcd": 45,
+      "pag": 201,
+      "est": 4401,
+      "int": 52,
+      "fun": 15,
+      "ido": 1
+     }
+    },
+    {
+     "codigo": "105B",
+     "nome": "NOVO HORIZONTE",
+     "passageiros": 9065,
+     "gratuitos": 8730,
+     "km": 1850.9,
+     "c": {
+      "pcd": 123,
+      "pag": 335,
+      "int": 12,
+      "est": 8592,
+      "fun": 1,
+      "ido": 2
+     }
+    },
+    {
+     "codigo": "107B",
+     "nome": "JD. ITAIPU",
+     "passageiros": 5367,
+     "gratuitos": 5212,
+     "km": 361.4,
+     "c": {
+      "est": 5098,
+      "pag": 155,
+      "int": 98,
+      "pcd": 16
+     }
+    },
+    {
+     "codigo": "200B",
+     "nome": "GLEBA GUARANI",
+     "passageiros": 9928,
+     "gratuitos": 9525,
+     "km": 1568.6,
+     "c": {
+      "pag": 403,
+      "int": 51,
+      "est": 9433,
+      "pcd": 32,
+      "fun": 7,
+      "ido": 2
+     }
+    },
+    {
+     "codigo": "225A",
+     "nome": "Alimentadora Três Lagoas",
+     "passageiros": 3420,
+     "gratuitos": 2358,
+     "km": 7029.7,
+     "c": {
+      "est": 570,
+      "pag": 1062,
+      "pcd": 98,
+      "fun": 5,
+      "ido": 873,
+      "int": 806,
+      "out": 6
+     }
+    },
+    {
+     "codigo": "245B",
+     "nome": "TRÊS LAGOAS",
+     "passageiros": 3798,
+     "gratuitos": 3528,
+     "km": 1993.5,
+     "c": {
+      "pag": 270,
+      "est": 3486,
+      "int": 21,
+      "ido": 8,
+      "pcd": 13
+     }
+    },
+    {
+     "codigo": "380B",
+     "nome": "JD. SÃO ROQUE",
+     "passageiros": 2949,
+     "gratuitos": 2764,
+     "km": 910.2,
+     "c": {
+      "est": 2759,
+      "pag": 185,
+      "int": 1,
+      "ido": 4
+     }
+    }
+   ],
+   "dias": [
+    {
+     "data": "2026-03-01",
+     "passageiros": 9391,
+     "gratuitos": 4352,
+     "km": 7744.9,
+     "c": {
+      "pcd": 299,
+      "pag": 5039,
+      "fun": 41,
+      "est": 1222,
+      "int": 1520,
+      "ido": 1267,
+      "out": 3
+     },
+     "v": 40
+    },
+    {
+     "data": "2026-03-02",
+     "passageiros": 48588,
+     "gratuitos": 28339,
+     "km": 20177.9,
+     "c": {
+      "est": 10612,
+      "int": 8622,
+      "ido": 7273,
+      "pcd": 1656,
+      "pag": 20249,
+      "fun": 157,
+      "out": 19
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-03-03",
+     "passageiros": 50161,
+     "gratuitos": 29526,
+     "km": 20403.4,
+     "c": {
+      "est": 11462,
+      "int": 8790,
+      "ido": 7475,
+      "pag": 20635,
+      "pcd": 1589,
+      "fun": 185,
+      "out": 25
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-03-04",
+     "passageiros": 49833,
+     "gratuitos": 29480,
+     "km": 20337.5,
+     "c": {
+      "int": 8740,
+      "ido": 7077,
+      "est": 11883,
+      "pag": 20353,
+      "pcd": 1585,
+      "fun": 175,
+      "out": 20
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-03-05",
+     "passageiros": 48742,
+     "gratuitos": 29054,
+     "km": 20191.8,
+     "c": {
+      "ido": 7082,
+      "pcd": 1561,
+      "est": 11726,
+      "pag": 19688,
+      "fun": 169,
+      "int": 8486,
+      "out": 30
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-03-06",
+     "passageiros": 48363,
+     "gratuitos": 28398,
+     "km": 20290.8,
+     "c": {
+      "est": 10807,
+      "int": 8347,
+      "ido": 7471,
+      "pcd": 1555,
+      "pag": 19965,
+      "fun": 190,
+      "out": 28
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-03-07",
+     "passageiros": 25191,
+     "gratuitos": 12649,
+     "km": 15916.8,
+     "c": {
+      "pcd": 790,
+      "pag": 12542,
+      "ido": 3931,
+      "est": 3487,
+      "fun": 113,
+      "int": 4317,
+      "out": 11
+     },
+     "v": 73
+    },
+    {
+     "data": "2026-03-08",
+     "passageiros": 9923,
+     "gratuitos": 4756,
+     "km": 7941.9,
+     "c": {
+      "est": 1411,
+      "int": 1636,
+      "ido": 1342,
+      "pag": 5167,
+      "pcd": 325,
+      "fun": 38,
+      "out": 4
+     },
+     "v": 39
+    },
+    {
+     "data": "2026-03-09",
+     "passageiros": 49866,
+     "gratuitos": 30119,
+     "km": 19935.4,
+     "c": {
+      "int": 8557,
+      "est": 12149,
+      "ido": 7578,
+      "pag": 19747,
+      "pcd": 1616,
+      "fun": 194,
+      "out": 25
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-03-10",
+     "passageiros": 50010,
+     "gratuitos": 30192,
+     "km": 20371.5,
+     "c": {
+      "int": 8626,
+      "est": 12586,
+      "ido": 7234,
+      "pag": 19818,
+      "pcd": 1534,
+      "fun": 190,
+      "out": 22
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-03-11",
+     "passageiros": 49376,
+     "gratuitos": 29915,
+     "km": 20336.6,
+     "c": {
+      "est": 12624,
+      "int": 8640,
+      "ido": 7002,
+      "pag": 19461,
+      "pcd": 1443,
+      "fun": 183,
+      "out": 23
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-03-12",
+     "passageiros": 48741,
+     "gratuitos": 29406,
+     "km": 20447.2,
+     "c": {
+      "ido": 6334,
+      "est": 12825,
+      "pag": 19335,
+      "pcd": 1542,
+      "fun": 192,
+      "int": 8488,
+      "out": 25
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-03-13",
+     "passageiros": 48032,
+     "gratuitos": 28714,
+     "km": 20330.7,
+     "c": {
+      "est": 12291,
+      "int": 8313,
+      "ido": 6397,
+      "pcd": 1472,
+      "pag": 19318,
+      "fun": 212,
+      "out": 29
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-03-14",
+     "passageiros": 25024,
+     "gratuitos": 12777,
+     "km": 15669.1,
+     "c": {
+      "ido": 3574,
+      "int": 4421,
+      "pcd": 770,
+      "est": 3869,
+      "pag": 12247,
+      "fun": 123,
+      "out": 20
+     },
+     "v": 77
+    },
+    {
+     "data": "2026-03-15",
+     "passageiros": 10154,
+     "gratuitos": 4966,
+     "km": 7813.1,
+     "c": {
+      "pag": 5188,
+      "int": 1688,
+      "ido": 1320,
+      "est": 1593,
+      "pcd": 312,
+      "fun": 47,
+      "out": 6
+     },
+     "v": 37
+    },
+    {
+     "data": "2026-03-16",
+     "passageiros": 49644,
+     "gratuitos": 30534,
+     "km": 19845.8,
+     "c": {
+      "int": 8696,
+      "est": 13562,
+      "ido": 6639,
+      "pag": 19110,
+      "pcd": 1419,
+      "fun": 197,
+      "out": 21
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-03-17",
+     "passageiros": 50915,
+     "gratuitos": 31158,
+     "km": 19946.8,
+     "c": {
+      "int": 8730,
+      "est": 14283,
+      "ido": 6455,
+      "pag": 19757,
+      "pcd": 1445,
+      "out": 21,
+      "fun": 224
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-03-18",
+     "passageiros": 52183,
+     "gratuitos": 32437,
+     "km": 20437.7,
+     "c": {
+      "est": 14944,
+      "int": 9037,
+      "ido": 6738,
+      "pag": 19746,
+      "pcd": 1477,
+      "fun": 211,
+      "out": 30
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-03-19",
+     "passageiros": 51206,
+     "gratuitos": 32011,
+     "km": 20433.1,
+     "c": {
+      "int": 8930,
+      "ido": 6561,
+      "pcd": 1551,
+      "est": 14722,
+      "pag": 19195,
+      "fun": 225,
+      "out": 22
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-03-20",
+     "passageiros": 49349,
+     "gratuitos": 30175,
+     "km": 20307.2,
+     "c": {
+      "pag": 19174,
+      "ido": 6273,
+      "est": 13802,
+      "pcd": 1452,
+      "fun": 197,
+      "int": 8438,
+      "out": 13
+     },
+     "v": 98
+    },
+    {
+     "data": "2026-03-21",
+     "passageiros": 24314,
+     "gratuitos": 12492,
+     "km": 15873.5,
+     "c": {
+      "int": 4261,
+      "ido": 3407,
+      "pag": 11822,
+      "pcd": 678,
+      "est": 3991,
+      "fun": 144,
+      "out": 11
+     },
+     "v": 78
+    },
+    {
+     "data": "2026-03-22",
+     "passageiros": 9924,
+     "gratuitos": 4942,
+     "km": 7953.1,
+     "c": {
+      "ido": 1252,
+      "est": 1585,
+      "pag": 4982,
+      "pcd": 349,
+      "fun": 50,
+      "int": 1701,
+      "out": 5
+     },
+     "v": 40
+    },
+    {
+     "data": "2026-03-23",
+     "passageiros": 51200,
+     "gratuitos": 31972,
+     "km": 20170.0,
+     "c": {
+      "int": 8959,
+      "est": 14793,
+      "ido": 6512,
+      "pcd": 1480,
+      "pag": 19228,
+      "fun": 199,
+      "out": 29
+     },
+     "v": 99
+    },
+    {
+     "data": "2026-03-24",
+     "passageiros": 52733,
+     "gratuitos": 33116,
+     "km": 20099.3,
+     "c": {
+      "int": 9069,
+      "ido": 6870,
+      "pcd": 1485,
+      "est": 15465,
+      "pag": 19617,
+      "fun": 207,
+      "out": 20
+     },
+     "v": 99
+    },
+    {
+     "data": "2026-03-25",
+     "passageiros": 52701,
+     "gratuitos": 33169,
+     "km": 20339.0,
+     "c": {
+      "est": 15416,
+      "int": 9153,
+      "ido": 6863,
+      "pcd": 1517,
+      "pag": 19532,
+      "fun": 198,
+      "out": 22
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-03-26",
+     "passageiros": 52235,
+     "gratuitos": 32760,
+     "km": 20432.4,
+     "c": {
+      "int": 9168,
+      "est": 15292,
+      "ido": 6586,
+      "pag": 19475,
+      "pcd": 1488,
+      "fun": 211,
+      "out": 15
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-03-27",
+     "passageiros": 50393,
+     "gratuitos": 31430,
+     "km": 20472.0,
+     "c": {
+      "int": 8657,
+      "pcd": 1561,
+      "pag": 18963,
+      "est": 14152,
+      "fun": 217,
+      "ido": 6824,
+      "out": 19
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-03-28",
+     "passageiros": 25512,
+     "gratuitos": 13607,
+     "km": 15885.6,
+     "c": {
+      "est": 4556,
+      "fun": 122,
+      "int": 4506,
+      "pcd": 770,
+      "pag": 11905,
+      "ido": 3638,
+      "out": 15
+     },
+     "v": 77
+    },
+    {
+     "data": "2026-03-29",
+     "passageiros": 10293,
+     "gratuitos": 5307,
+     "km": 7891.9,
+     "c": {
+      "int": 1765,
+      "ido": 1420,
+      "pcd": 328,
+      "pag": 4986,
+      "est": 1739,
+      "fun": 49,
+      "out": 6
+     },
+     "v": 37
+    },
+    {
+     "data": "2026-03-30",
+     "passageiros": 52497,
+     "gratuitos": 33406,
+     "km": 20289.2,
+     "c": {
+      "int": 9034,
+      "est": 15322,
+      "ido": 7197,
+      "pcd": 1620,
+      "pag": 19091,
+      "fun": 209,
+      "out": 24
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-03-31",
+     "passageiros": 52674,
+     "gratuitos": 33386,
+     "km": 20402.1,
+     "c": {
+      "int": 9124,
+      "ido": 7141,
+      "est": 15355,
+      "pag": 19288,
+      "pcd": 1524,
+      "fun": 210,
+      "out": 32
+     },
+     "v": 95
+    }
+   ],
+   "detalhe_v": 3
   },
   {
    "id": "2026-04",
@@ -37759,7 +42150,7 @@ window.DADOS = {
    "km": {
     "total": 570770.73,
     "fonte_total": "prestação de contas publicada",
-    "its_produtiva": null,
+    "its_produtiva": 498975.9,
     "limite": 500000,
     "preco_ate": 10.996736,
     "preco_excedente": 9.737972,
@@ -37819,11 +42210,1120 @@ window.DADOS = {
       "quantidade": 5,
       "idade_media": 11.2
      }
-    ]
+    ],
+    "veiculos_rodaram_max": 98,
+    "veiculos_rodaram_media": 81.5
    },
    "notas": [],
-   "linhas": [],
-   "dias": []
+   "linhas": [
+    {
+     "codigo": "0010",
+     "nome": "Cidade Nova",
+     "passageiros": 86618,
+     "gratuitos": 53282,
+     "km": 26178.2,
+     "c": {
+      "est": 25772,
+      "pcd": 2578,
+      "pag": 33336,
+      "ido": 10053,
+      "fun": 641,
+      "out": 46,
+      "int": 14192
+     }
+    },
+    {
+     "codigo": "0035",
+     "nome": "Linha 35",
+     "passageiros": 349,
+     "gratuitos": 204,
+     "km": 300.6,
+     "c": {
+      "int": 132,
+      "pag": 145,
+      "fun": 9,
+      "ido": 23,
+      "est": 39,
+      "pcd": 1
+     }
+    },
+    {
+     "codigo": "0040",
+     "nome": "Conjunto C Rodoviária",
+     "passageiros": 27814,
+     "gratuitos": 19333,
+     "km": 16473.8,
+     "c": {
+      "pag": 8481,
+      "est": 10862,
+      "int": 3960,
+      "pcd": 949,
+      "ido": 3414,
+      "fun": 138,
+      "out": 10
+     }
+    },
+    {
+     "codigo": "0045",
+     "nome": "TTU - Rodoviária",
+     "passageiros": 1427,
+     "gratuitos": 1151,
+     "km": 357.5,
+     "c": {
+      "int": 757,
+      "pcd": 51,
+      "ido": 92,
+      "est": 249,
+      "pag": 276,
+      "fun": 2
+     }
+    },
+    {
+     "codigo": "0050",
+     "nome": "Vila A Via Paraná",
+     "passageiros": 16165,
+     "gratuitos": 10546,
+     "km": 11077.2,
+     "c": {
+      "ido": 1733,
+      "pag": 5619,
+      "est": 5331,
+      "int": 3024,
+      "pcd": 406,
+      "fun": 30,
+      "out": 22
+     }
+    },
+    {
+     "codigo": "0055",
+     "nome": "Vila A via JK",
+     "passageiros": 13183,
+     "gratuitos": 8608,
+     "km": 8196.2,
+     "c": {
+      "pag": 4575,
+      "int": 2635,
+      "est": 3787,
+      "ido": 1804,
+      "fun": 32,
+      "pcd": 340,
+      "out": 10
+     }
+    },
+    {
+     "codigo": "0065",
+     "nome": "Universitária",
+     "passageiros": 25039,
+     "gratuitos": 19168,
+     "km": 13612.6,
+     "c": {
+      "int": 3341,
+      "pag": 5871,
+      "pcd": 909,
+      "est": 12035,
+      "out": 5,
+      "ido": 2830,
+      "fun": 48
+     }
+    },
+    {
+     "codigo": "0070",
+     "nome": "Cidade Nova INSS",
+     "passageiros": 14950,
+     "gratuitos": 9989,
+     "km": 5631.0,
+     "c": {
+      "int": 2667,
+      "pag": 4961,
+      "pcd": 703,
+      "est": 4295,
+      "out": 7,
+      "ido": 2307,
+      "fun": 10
+     }
+    },
+    {
+     "codigo": "0100",
+     "nome": "Alimentador Remanso Grande",
+     "passageiros": 170,
+     "gratuitos": 121,
+     "km": 1023.0,
+     "c": {
+      "pag": 49,
+      "int": 49,
+      "pcd": 19,
+      "est": 5,
+      "ido": 48
+     }
+    },
+    {
+     "codigo": "0101",
+     "nome": "Vila C Norte",
+     "passageiros": 118854,
+     "gratuitos": 77964,
+     "km": 45038.3,
+     "c": {
+      "int": 23062,
+      "est": 36013,
+      "fun": 1366,
+      "pag": 40890,
+      "ido": 14695,
+      "pcd": 2776,
+      "out": 52
+     }
+    },
+    {
+     "codigo": "0102",
+     "nome": "Vila C Sul",
+     "passageiros": 0,
+     "gratuitos": 0,
+     "km": 0.0,
+     "c": {}
+    },
+    {
+     "codigo": "0103",
+     "nome": "Porto Belo",
+     "passageiros": 47797,
+     "gratuitos": 29958,
+     "km": 17218.6,
+     "c": {
+      "int": 10541,
+      "est": 9975,
+      "ido": 7300,
+      "pcd": 1527,
+      "pag": 17839,
+      "fun": 598,
+      "out": 17
+     }
+    },
+    {
+     "codigo": "0105",
+     "nome": "Novo Horizonte",
+     "passageiros": 31367,
+     "gratuitos": 18565,
+     "km": 16265.3,
+     "c": {
+      "int": 5835,
+      "est": 6548,
+      "ido": 5170,
+      "pcd": 954,
+      "pag": 12802,
+      "out": 10,
+      "fun": 48
+     }
+    },
+    {
+     "codigo": "0107",
+     "nome": "Jd. Itaipu",
+     "passageiros": 208,
+     "gratuitos": 203,
+     "km": 0.0,
+     "c": {
+      "est": 202,
+      "int": 1,
+      "pag": 5
+     }
+    },
+    {
+     "codigo": "0110",
+     "nome": "SOHAB - M3",
+     "passageiros": 12674,
+     "gratuitos": 7319,
+     "km": 4896.2,
+     "c": {
+      "int": 3046,
+      "pag": 5355,
+      "est": 1910,
+      "ido": 1882,
+      "pcd": 406,
+      "fun": 69,
+      "out": 6
+     }
+    },
+    {
+     "codigo": "0116",
+     "nome": "Jd. das Flores",
+     "passageiros": 51900,
+     "gratuitos": 32196,
+     "km": 17771.4,
+     "c": {
+      "pag": 19704,
+      "int": 9277,
+      "fun": 92,
+      "est": 13363,
+      "ido": 7989,
+      "pcd": 1467,
+      "out": 8
+     }
+    },
+    {
+     "codigo": "0117",
+     "nome": "Profilurb",
+     "passageiros": 39006,
+     "gratuitos": 23596,
+     "km": 14409.4,
+     "c": {
+      "int": 10050,
+      "pag": 15410,
+      "est": 6065,
+      "pcd": 1046,
+      "fun": 145,
+      "ido": 6285,
+      "out": 5
+     }
+    },
+    {
+     "codigo": "0120",
+     "nome": "Parque Nacional",
+     "passageiros": 106066,
+     "gratuitos": 51911,
+     "km": 48925.0,
+     "c": {
+      "int": 25807,
+      "est": 17663,
+      "ido": 6973,
+      "pag": 54155,
+      "pcd": 1355,
+      "fun": 90,
+      "out": 23
+     }
+    },
+    {
+     "codigo": "0200",
+     "nome": "Gleba Guarani",
+     "passageiros": 52055,
+     "gratuitos": 29311,
+     "km": 27476.4,
+     "c": {
+      "int": 8356,
+      "est": 11652,
+      "ido": 7148,
+      "pcd": 2039,
+      "pag": 22744,
+      "out": 25,
+      "fun": 91
+     }
+    },
+    {
+     "codigo": "0205",
+     "nome": "Santa Rita",
+     "passageiros": 5365,
+     "gratuitos": 1945,
+     "km": 3681.3,
+     "c": {
+      "est": 601,
+      "int": 158,
+      "ido": 984,
+      "pag": 3420,
+      "pcd": 193,
+      "out": 9
+     }
+    },
+    {
+     "codigo": "0210",
+     "nome": "Linha 210",
+     "passageiros": 6082,
+     "gratuitos": 3948,
+     "km": 5473.0,
+     "c": {
+      "est": 846,
+      "int": 1472,
+      "ido": 1189,
+      "pcd": 396,
+      "pag": 2134,
+      "fun": 35,
+      "out": 10
+     }
+    },
+    {
+     "codigo": "0225",
+     "nome": "Três Lagoas - Centro",
+     "passageiros": 47676,
+     "gratuitos": 23168,
+     "km": 24257.2,
+     "c": {
+      "int": 6529,
+      "est": 7730,
+      "ido": 7287,
+      "pcd": 1535,
+      "pag": 24508,
+      "fun": 63,
+      "out": 24
+     }
+    },
+    {
+     "codigo": "0230",
+     "nome": "Três Lagoas - Ponte",
+     "passageiros": 5130,
+     "gratuitos": 1553,
+     "km": 3101.4,
+     "c": {
+      "int": 148,
+      "est": 546,
+      "pag": 3577,
+      "ido": 744,
+      "pcd": 111,
+      "out": 2,
+      "fun": 2
+     }
+    },
+    {
+     "codigo": "0245",
+     "nome": "Três Lagoas - Praia",
+     "passageiros": 51751,
+     "gratuitos": 29967,
+     "km": 23440.1,
+     "c": {
+      "est": 12097,
+      "int": 7276,
+      "ido": 8563,
+      "pcd": 1919,
+      "pag": 21784,
+      "out": 41,
+      "fun": 71
+     }
+    },
+    {
+     "codigo": "0250",
+     "nome": "Três Bandeiras",
+     "passageiros": 22932,
+     "gratuitos": 12405,
+     "km": 18414.5,
+     "c": {
+      "est": 4012,
+      "int": 4419,
+      "ido": 3127,
+      "pag": 10527,
+      "pcd": 680,
+      "fun": 135,
+      "out": 32
+     }
+    },
+    {
+     "codigo": "0310",
+     "nome": "Conjunto Libra",
+     "passageiros": 15110,
+     "gratuitos": 8820,
+     "km": 10551.3,
+     "c": {
+      "est": 2877,
+      "int": 2336,
+      "ido": 3056,
+      "pag": 6290,
+      "pcd": 471,
+      "fun": 77,
+      "out": 3
+     }
+    },
+    {
+     "codigo": "0315",
+     "nome": "Primeiro De Maio",
+     "passageiros": 60710,
+     "gratuitos": 35031,
+     "km": 20300.2,
+     "c": {
+      "est": 11387,
+      "int": 8986,
+      "ido": 12422,
+      "pag": 25679,
+      "pcd": 2003,
+      "out": 39,
+      "fun": 194
+     }
+    },
+    {
+     "codigo": "0320",
+     "nome": "Interbairros",
+     "passageiros": 102538,
+     "gratuitos": 64713,
+     "km": 46476.5,
+     "c": {
+      "int": 7898,
+      "est": 38697,
+      "ido": 14491,
+      "pag": 37825,
+      "pcd": 3106,
+      "fun": 448,
+      "out": 73
+     }
+    },
+    {
+     "codigo": "0325",
+     "nome": "Jardim Guarapuava",
+     "passageiros": 25564,
+     "gratuitos": 16606,
+     "km": 14761.9,
+     "c": {
+      "est": 5247,
+      "int": 4998,
+      "ido": 5360,
+      "pag": 8958,
+      "pcd": 856,
+      "fun": 114,
+      "out": 31
+     }
+    },
+    {
+     "codigo": "0335",
+     "nome": "Morumbi Centro",
+     "passageiros": 46938,
+     "gratuitos": 25831,
+     "km": 16395.5,
+     "c": {
+      "ido": 7622,
+      "int": 9305,
+      "pcd": 1506,
+      "est": 7105,
+      "pag": 21107,
+      "fun": 282,
+      "out": 11
+     }
+    },
+    {
+     "codigo": "0345",
+     "nome": "Lote Grande",
+     "passageiros": 4195,
+     "gratuitos": 2238,
+     "km": 6365.4,
+     "c": {
+      "int": 813,
+      "ido": 716,
+      "pcd": 158,
+      "pag": 1957,
+      "est": 519,
+      "fun": 29,
+      "out": 3
+     }
+    },
+    {
+     "codigo": "0350",
+     "nome": "Linha 350",
+     "passageiros": 5510,
+     "gratuitos": 2483,
+     "km": 2395.7,
+     "c": {
+      "ido": 1160,
+      "est": 813,
+      "pcd": 236,
+      "pag": 3027,
+      "int": 273,
+      "fun": 1
+     }
+    },
+    {
+     "codigo": "0360",
+     "nome": "Portal da Foz",
+     "passageiros": 3341,
+     "gratuitos": 1544,
+     "km": 3669.7,
+     "c": {
+      "ido": 306,
+      "pcd": 56,
+      "pag": 1797,
+      "est": 590,
+      "int": 590,
+      "fun": 2
+     }
+    },
+    {
+     "codigo": "0380",
+     "nome": "Jardim São Roque",
+     "passageiros": 25316,
+     "gratuitos": 17203,
+     "km": 11825.9,
+     "c": {
+      "ido": 4539,
+      "est": 6199,
+      "pcd": 654,
+      "pag": 8113,
+      "out": 8,
+      "fun": 86,
+      "int": 5717
+     }
+    },
+    {
+     "codigo": "070B",
+     "nome": "CIDADE NOVA",
+     "passageiros": 3913,
+     "gratuitos": 3821,
+     "km": 946.9,
+     "c": {
+      "int": 27,
+      "est": 3745,
+      "pcd": 37,
+      "pag": 92,
+      "fun": 12
+     }
+    },
+    {
+     "codigo": "105B",
+     "nome": "NOVO HORIZONTE",
+     "passageiros": 8080,
+     "gratuitos": 7897,
+     "km": 1619.9,
+     "c": {
+      "pcd": 103,
+      "est": 7767,
+      "pag": 183,
+      "int": 24,
+      "ido": 3
+     }
+    },
+    {
+     "codigo": "107B",
+     "nome": "JD. ITAIPU",
+     "passageiros": 5820,
+     "gratuitos": 5716,
+     "km": 446.5,
+     "c": {
+      "int": 87,
+      "est": 5601,
+      "pag": 104,
+      "pcd": 28
+     }
+    },
+    {
+     "codigo": "200B",
+     "nome": "GLEBA GUARANI",
+     "passageiros": 7452,
+     "gratuitos": 7247,
+     "km": 1267.8,
+     "c": {
+      "est": 7177,
+      "pag": 205,
+      "pcd": 11,
+      "fun": 12,
+      "int": 45,
+      "ido": 2
+     }
+    },
+    {
+     "codigo": "225A",
+     "nome": "Alimentadora Três Lagoas",
+     "passageiros": 2992,
+     "gratuitos": 1959,
+     "km": 6359.8,
+     "c": {
+      "int": 643,
+      "ido": 808,
+      "pag": 1033,
+      "est": 404,
+      "pcd": 89,
+      "out": 4,
+      "fun": 11
+     }
+    },
+    {
+     "codigo": "245B",
+     "nome": "TRÊS LAGOAS",
+     "passageiros": 3168,
+     "gratuitos": 3022,
+     "km": 1631.2,
+     "c": {
+      "est": 2975,
+      "pcd": 17,
+      "int": 18,
+      "pag": 146,
+      "fun": 9,
+      "ido": 3
+     }
+    },
+    {
+     "codigo": "380B",
+     "nome": "JD. SÃO ROQUE",
+     "passageiros": 2480,
+     "gratuitos": 2365,
+     "km": 743.5,
+     "c": {
+      "est": 2363,
+      "pag": 115,
+      "int": 2
+     }
+    }
+   ],
+   "dias": [
+    {
+     "data": "2026-04-01",
+     "passageiros": 52732,
+     "gratuitos": 33567,
+     "km": 20324.4,
+     "c": {
+      "est": 15258,
+      "pcd": 1442,
+      "pag": 19165,
+      "ido": 7444,
+      "fun": 237,
+      "out": 26,
+      "int": 9160
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-04-02",
+     "passageiros": 42279,
+     "gratuitos": 24697,
+     "km": 20373.7,
+     "c": {
+      "int": 7598,
+      "est": 9228,
+      "ido": 6345,
+      "pcd": 1295,
+      "pag": 17582,
+      "fun": 211,
+      "out": 20
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-04-03",
+     "passageiros": 11660,
+     "gratuitos": 5604,
+     "km": 7080.1,
+     "c": {
+      "pag": 6056,
+      "pcd": 322,
+      "fun": 52,
+      "est": 1935,
+      "int": 1852,
+      "ido": 1437,
+      "out": 6
+     },
+     "v": 41
+    },
+    {
+     "data": "2026-04-04",
+     "passageiros": 22989,
+     "gratuitos": 11832,
+     "km": 15010.4,
+     "c": {
+      "pcd": 668,
+      "pag": 11157,
+      "fun": 111,
+      "ido": 3491,
+      "est": 3556,
+      "int": 3993,
+      "out": 13
+     },
+     "v": 69
+    },
+    {
+     "data": "2026-04-05",
+     "passageiros": 9790,
+     "gratuitos": 4949,
+     "km": 7515.1,
+     "c": {
+      "est": 1664,
+      "int": 1605,
+      "pag": 4841,
+      "ido": 1293,
+      "pcd": 341,
+      "fun": 44,
+      "out": 2
+     },
+     "v": 40
+    },
+    {
+     "data": "2026-04-06",
+     "passageiros": 53345,
+     "gratuitos": 34275,
+     "km": 20434.6,
+     "c": {
+      "int": 9342,
+      "ido": 8109,
+      "pcd": 1645,
+      "est": 14913,
+      "pag": 19070,
+      "fun": 238,
+      "out": 28
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-04-07",
+     "passageiros": 51308,
+     "gratuitos": 32645,
+     "km": 20350.9,
+     "c": {
+      "int": 8905,
+      "est": 14544,
+      "ido": 7383,
+      "pag": 18663,
+      "pcd": 1546,
+      "fun": 237,
+      "out": 30
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-04-08",
+     "passageiros": 54458,
+     "gratuitos": 34769,
+     "km": 20359.6,
+     "c": {
+      "ido": 8066,
+      "int": 9288,
+      "pag": 19689,
+      "pcd": 1643,
+      "est": 15533,
+      "fun": 202,
+      "out": 37
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-04-09",
+     "passageiros": 53188,
+     "gratuitos": 33788,
+     "km": 20349.2,
+     "c": {
+      "pag": 19400,
+      "est": 15362,
+      "fun": 221,
+      "int": 9195,
+      "pcd": 1570,
+      "ido": 7422,
+      "out": 18
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-04-10",
+     "passageiros": 50822,
+     "gratuitos": 31643,
+     "km": 20404.4,
+     "c": {
+      "est": 14049,
+      "int": 8725,
+      "pag": 19179,
+      "ido": 7191,
+      "pcd": 1431,
+      "fun": 226,
+      "out": 21
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-04-11",
+     "passageiros": 25906,
+     "gratuitos": 13639,
+     "km": 15923.9,
+     "c": {
+      "int": 4385,
+      "ido": 3744,
+      "pag": 12267,
+      "pcd": 723,
+      "est": 4651,
+      "fun": 120,
+      "out": 16
+     },
+     "v": 73
+    },
+    {
+     "data": "2026-04-12",
+     "passageiros": 7920,
+     "gratuitos": 3807,
+     "km": 8029.4,
+     "c": {
+      "est": 1273,
+      "int": 1415,
+      "ido": 851,
+      "pag": 4113,
+      "fun": 43,
+      "pcd": 220,
+      "out": 5
+     },
+     "v": 39
+    },
+    {
+     "data": "2026-04-13",
+     "passageiros": 52159,
+     "gratuitos": 33113,
+     "km": 20195.0,
+     "c": {
+      "int": 8975,
+      "est": 15203,
+      "ido": 7123,
+      "pag": 19046,
+      "pcd": 1557,
+      "fun": 232,
+      "out": 23
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-04-14",
+     "passageiros": 53703,
+     "gratuitos": 34055,
+     "km": 20447.8,
+     "c": {
+      "pag": 19648,
+      "pcd": 1600,
+      "est": 15698,
+      "ido": 7130,
+      "out": 21,
+      "fun": 230,
+      "int": 9376
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-04-15",
+     "passageiros": 51499,
+     "gratuitos": 32524,
+     "km": 20413.0,
+     "c": {
+      "est": 15263,
+      "int": 8861,
+      "ido": 6773,
+      "pcd": 1369,
+      "pag": 18975,
+      "fun": 217,
+      "out": 41
+     },
+     "v": 98
+    },
+    {
+     "data": "2026-04-16",
+     "passageiros": 50983,
+     "gratuitos": 32160,
+     "km": 20195.3,
+     "c": {
+      "pcd": 1445,
+      "pag": 18823,
+      "fun": 208,
+      "est": 15335,
+      "ido": 6445,
+      "int": 8703,
+      "out": 24
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-04-17",
+     "passageiros": 50118,
+     "gratuitos": 31207,
+     "km": 20523.5,
+     "c": {
+      "est": 14485,
+      "pag": 18911,
+      "pcd": 1370,
+      "fun": 202,
+      "int": 8627,
+      "ido": 6498,
+      "out": 25
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-04-18",
+     "passageiros": 26035,
+     "gratuitos": 13667,
+     "km": 16049.3,
+     "c": {
+      "est": 4708,
+      "int": 4502,
+      "ido": 3594,
+      "pcd": 723,
+      "pag": 12368,
+      "fun": 124,
+      "out": 16
+     },
+     "v": 78
+    },
+    {
+     "data": "2026-04-19",
+     "passageiros": 10339,
+     "gratuitos": 5153,
+     "km": 7979.3,
+     "c": {
+      "est": 1887,
+      "int": 1591,
+      "ido": 1298,
+      "pcd": 323,
+      "pag": 5186,
+      "fun": 45,
+      "out": 9
+     },
+     "v": 42
+    },
+    {
+     "data": "2026-04-20",
+     "passageiros": 35501,
+     "gratuitos": 18850,
+     "km": 19728.6,
+     "c": {
+      "ido": 5609,
+      "pcd": 1016,
+      "est": 5564,
+      "pag": 16651,
+      "fun": 212,
+      "out": 16,
+      "int": 6433
+     },
+     "v": 98
+    },
+    {
+     "data": "2026-04-21",
+     "passageiros": 17034,
+     "gratuitos": 8684,
+     "km": 7184.5,
+     "c": {
+      "ido": 2408,
+      "pag": 8350,
+      "est": 2662,
+      "pcd": 498,
+      "out": 8,
+      "fun": 113,
+      "int": 2995
+     },
+     "v": 39
+    },
+    {
+     "data": "2026-04-22",
+     "passageiros": 51194,
+     "gratuitos": 32377,
+     "km": 19886.7,
+     "c": {
+      "int": 8570,
+      "ido": 6996,
+      "pag": 18817,
+      "pcd": 1427,
+      "est": 15140,
+      "fun": 222,
+      "out": 22
+     },
+     "v": 98
+    },
+    {
+     "data": "2026-04-23",
+     "passageiros": 50879,
+     "gratuitos": 32010,
+     "km": 20456.3,
+     "c": {
+      "est": 15170,
+      "int": 8699,
+      "pcd": 1437,
+      "pag": 18869,
+      "ido": 6486,
+      "fun": 206,
+      "out": 12
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-04-24",
+     "passageiros": 49302,
+     "gratuitos": 30816,
+     "km": 20493.4,
+     "c": {
+      "int": 8493,
+      "ido": 6843,
+      "pag": 18486,
+      "pcd": 1451,
+      "fun": 216,
+      "est": 13793,
+      "out": 20
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-04-25",
+     "passageiros": 25233,
+     "gratuitos": 13270,
+     "km": 15739.8,
+     "c": {
+      "int": 4343,
+      "est": 4411,
+      "ido": 3598,
+      "pag": 11963,
+      "pcd": 759,
+      "fun": 145,
+      "out": 14
+     },
+     "v": 72
+    },
+    {
+     "data": "2026-04-26",
+     "passageiros": 8522,
+     "gratuitos": 4168,
+     "km": 8071.6,
+     "c": {
+      "est": 1430,
+      "int": 1493,
+      "ido": 964,
+      "pag": 4354,
+      "fun": 32,
+      "pcd": 245,
+      "out": 4
+     },
+     "v": 37
+    },
+    {
+     "data": "2026-04-27",
+     "passageiros": 18083,
+     "gratuitos": 10396,
+     "km": 11301.9,
+     "c": {
+      "ido": 1982,
+      "int": 1734,
+      "pcd": 427,
+      "pag": 7687,
+      "est": 6154,
+      "fun": 91,
+      "out": 8
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-04-28",
+     "passageiros": 25389,
+     "gratuitos": 14929,
+     "km": 13855.8,
+     "c": {
+      "ido": 2535,
+      "est": 8642,
+      "pag": 10460,
+      "pcd": 524,
+      "fun": 135,
+      "int": 3081,
+      "out": 12
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-04-29",
+     "passageiros": 43989,
+     "gratuitos": 27365,
+     "km": 20197.2,
+     "c": {
+      "est": 13157,
+      "pag": 16624,
+      "int": 7677,
+      "pcd": 1079,
+      "ido": 5215,
+      "fun": 222,
+      "out": 15
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-04-30",
+     "passageiros": 51346,
+     "gratuitos": 32948,
+     "km": 20101.2,
+     "c": {
+      "est": 14396,
+      "pag": 18398,
+      "int": 8880,
+      "pcd": 1595,
+      "ido": 7855,
+      "fun": 198,
+      "out": 24
+     },
+     "v": 94
+    }
+   ],
+   "detalhe_v": 3
   },
   {
    "id": "2026-05",
@@ -37844,7 +43344,7 @@ window.DADOS = {
    "km": {
     "total": 596620.655,
     "fonte_total": "prestação de contas publicada",
-    "its_produtiva": null,
+    "its_produtiva": 523275.2,
     "limite": 500000,
     "preco_ate": 10.914046,
     "preco_excedente": 9.380796,
@@ -37904,11 +43404,1144 @@ window.DADOS = {
       "quantidade": 5,
       "idade_media": 11.2
      }
-    ]
+    ],
+    "veiculos_rodaram_max": 98,
+    "veiculos_rodaram_media": 80.0
    },
    "notas": [],
-   "linhas": [],
-   "dias": []
+   "linhas": [
+    {
+     "codigo": "0010",
+     "nome": "Cidade Nova",
+     "passageiros": 92632,
+     "gratuitos": 57495,
+     "km": 27342.7,
+     "c": {
+      "pcd": 2867,
+      "pag": 35137,
+      "fun": 564,
+      "est": 27948,
+      "int": 14815,
+      "ido": 10972,
+      "out": 329
+     }
+    },
+    {
+     "codigo": "0035",
+     "nome": "Linha 35",
+     "passageiros": 97,
+     "gratuitos": 60,
+     "km": 85.9,
+     "c": {
+      "pag": 37,
+      "fun": 3,
+      "int": 38,
+      "est": 14,
+      "pcd": 1,
+      "ido": 4
+     }
+    },
+    {
+     "codigo": "0040",
+     "nome": "Conjunto C Rodoviária",
+     "passageiros": 29114,
+     "gratuitos": 20243,
+     "km": 17208.8,
+     "c": {
+      "pag": 8871,
+      "est": 11324,
+      "int": 4082,
+      "ido": 3627,
+      "fun": 112,
+      "pcd": 1050,
+      "out": 48
+     }
+    },
+    {
+     "codigo": "0045",
+     "nome": "TTU - Rodoviária",
+     "passageiros": 1507,
+     "gratuitos": 1235,
+     "km": 335.1,
+     "c": {
+      "int": 727,
+      "pag": 272,
+      "est": 345,
+      "pcd": 47,
+      "ido": 115,
+      "fun": 1
+     }
+    },
+    {
+     "codigo": "0050",
+     "nome": "Vila A Via Paraná",
+     "passageiros": 16757,
+     "gratuitos": 10977,
+     "km": 11616.1,
+     "c": {
+      "ido": 1807,
+      "pcd": 448,
+      "est": 5449,
+      "pag": 5780,
+      "out": 56,
+      "int": 3185,
+      "fun": 32
+     }
+    },
+    {
+     "codigo": "0055",
+     "nome": "Vila A via JK",
+     "passageiros": 13669,
+     "gratuitos": 9146,
+     "km": 8908.7,
+     "c": {
+      "int": 2810,
+      "pag": 4523,
+      "est": 4148,
+      "ido": 1818,
+      "pcd": 327,
+      "out": 31,
+      "fun": 12
+     }
+    },
+    {
+     "codigo": "0065",
+     "nome": "Universitária",
+     "passageiros": 26718,
+     "gratuitos": 20625,
+     "km": 14721.0,
+     "c": {
+      "pag": 6093,
+      "est": 12897,
+      "ido": 3105,
+      "pcd": 964,
+      "int": 3590,
+      "fun": 62,
+      "out": 7
+     }
+    },
+    {
+     "codigo": "0070",
+     "nome": "Cidade Nova INSS",
+     "passageiros": 16198,
+     "gratuitos": 10903,
+     "km": 6128.3,
+     "c": {
+      "est": 4588,
+      "int": 2921,
+      "pag": 5295,
+      "ido": 2446,
+      "pcd": 904,
+      "fun": 10,
+      "out": 34
+     }
+    },
+    {
+     "codigo": "0100",
+     "nome": "Alimentador Remanso Grande",
+     "passageiros": 179,
+     "gratuitos": 121,
+     "km": 958.1,
+     "c": {
+      "ido": 50,
+      "pcd": 18,
+      "pag": 58,
+      "int": 49,
+      "est": 3,
+      "fun": 1
+     }
+    },
+    {
+     "codigo": "0101",
+     "nome": "Vila C Norte",
+     "passageiros": 128217,
+     "gratuitos": 84319,
+     "km": 46686.8,
+     "c": {
+      "int": 24808,
+      "est": 38731,
+      "pag": 43898,
+      "fun": 1152,
+      "ido": 16154,
+      "pcd": 2992,
+      "out": 482
+     }
+    },
+    {
+     "codigo": "0102",
+     "nome": "Vila C Sul",
+     "passageiros": 65,
+     "gratuitos": 21,
+     "km": 0.0,
+     "c": {
+      "ido": 9,
+      "est": 10,
+      "pag": 44,
+      "pcd": 1,
+      "int": 1
+     }
+    },
+    {
+     "codigo": "0103",
+     "nome": "Porto Belo",
+     "passageiros": 49872,
+     "gratuitos": 31463,
+     "km": 17228.0,
+     "c": {
+      "int": 10848,
+      "est": 10809,
+      "fun": 581,
+      "ido": 7412,
+      "pag": 18409,
+      "pcd": 1611,
+      "out": 202
+     }
+    },
+    {
+     "codigo": "0105",
+     "nome": "Novo Horizonte",
+     "passageiros": 31832,
+     "gratuitos": 18802,
+     "km": 17681.1,
+     "c": {
+      "est": 6529,
+      "int": 5827,
+      "pag": 13030,
+      "ido": 5302,
+      "pcd": 955,
+      "fun": 49,
+      "out": 140
+     }
+    },
+    {
+     "codigo": "0107",
+     "nome": "Jd. Itaipu",
+     "passageiros": 81,
+     "gratuitos": 81,
+     "km": 0.0,
+     "c": {
+      "est": 81
+     }
+    },
+    {
+     "codigo": "0110",
+     "nome": "SOHAB - M3",
+     "passageiros": 13243,
+     "gratuitos": 7725,
+     "km": 4937.7,
+     "c": {
+      "int": 3149,
+      "pag": 5518,
+      "est": 2062,
+      "ido": 1987,
+      "pcd": 451,
+      "out": 29,
+      "fun": 47
+     }
+    },
+    {
+     "codigo": "0116",
+     "nome": "Jd. das Flores",
+     "passageiros": 55016,
+     "gratuitos": 34071,
+     "km": 18478.5,
+     "c": {
+      "est": 13913,
+      "pag": 20945,
+      "ido": 8250,
+      "pcd": 1544,
+      "fun": 89,
+      "int": 10151,
+      "out": 124
+     }
+    },
+    {
+     "codigo": "0117",
+     "nome": "Profilurb",
+     "passageiros": 40956,
+     "gratuitos": 24597,
+     "km": 15196.2,
+     "c": {
+      "int": 9913,
+      "est": 6641,
+      "pag": 16359,
+      "ido": 6696,
+      "pcd": 1037,
+      "fun": 176,
+      "out": 134
+     }
+    },
+    {
+     "codigo": "0120",
+     "nome": "Parque Nacional",
+     "passageiros": 108171,
+     "gratuitos": 54543,
+     "km": 52508.3,
+     "c": {
+      "int": 26666,
+      "est": 18223,
+      "pag": 53628,
+      "ido": 7087,
+      "pcd": 1496,
+      "out": 947,
+      "fun": 124
+     }
+    },
+    {
+     "codigo": "0200",
+     "nome": "Gleba Guarani",
+     "passageiros": 54493,
+     "gratuitos": 30534,
+     "km": 28945.6,
+     "c": {
+      "int": 8570,
+      "est": 11673,
+      "pag": 23959,
+      "ido": 7644,
+      "pcd": 2352,
+      "fun": 112,
+      "out": 183
+     }
+    },
+    {
+     "codigo": "0205",
+     "nome": "Santa Rita",
+     "passageiros": 6098,
+     "gratuitos": 2221,
+     "km": 3793.5,
+     "c": {
+      "ido": 991,
+      "out": 49,
+      "pcd": 257,
+      "pag": 3877,
+      "est": 752,
+      "int": 167,
+      "fun": 5
+     }
+    },
+    {
+     "codigo": "0210",
+     "nome": "Linha 210",
+     "passageiros": 6457,
+     "gratuitos": 4208,
+     "km": 5954.1,
+     "c": {
+      "ido": 1280,
+      "pcd": 348,
+      "pag": 2249,
+      "int": 1642,
+      "fun": 28,
+      "est": 885,
+      "out": 25
+     }
+    },
+    {
+     "codigo": "0225",
+     "nome": "Três Lagoas - Centro",
+     "passageiros": 49216,
+     "gratuitos": 24146,
+     "km": 26147.1,
+     "c": {
+      "int": 7150,
+      "est": 7847,
+      "ido": 7377,
+      "pag": 25070,
+      "pcd": 1521,
+      "out": 162,
+      "fun": 89
+     }
+    },
+    {
+     "codigo": "0230",
+     "nome": "Três Lagoas - Ponte",
+     "passageiros": 4943,
+     "gratuitos": 1511,
+     "km": 3285.1,
+     "c": {
+      "est": 539,
+      "ido": 744,
+      "int": 112,
+      "pcd": 109,
+      "pag": 3432,
+      "fun": 5,
+      "out": 2
+     }
+    },
+    {
+     "codigo": "0245",
+     "nome": "Três Lagoas - Praia",
+     "passageiros": 55199,
+     "gratuitos": 32722,
+     "km": 24490.5,
+     "c": {
+      "int": 7773,
+      "est": 13281,
+      "ido": 9375,
+      "pag": 22477,
+      "pcd": 2019,
+      "out": 161,
+      "fun": 113
+     }
+    },
+    {
+     "codigo": "0250",
+     "nome": "Três Bandeiras",
+     "passageiros": 23552,
+     "gratuitos": 13013,
+     "km": 19812.6,
+     "c": {
+      "int": 4501,
+      "est": 4316,
+      "ido": 3222,
+      "pag": 10539,
+      "pcd": 719,
+      "fun": 118,
+      "out": 137
+     }
+    },
+    {
+     "codigo": "0310",
+     "nome": "Conjunto Libra",
+     "passageiros": 15683,
+     "gratuitos": 9216,
+     "km": 11230.0,
+     "c": {
+      "int": 2458,
+      "ido": 3194,
+      "pag": 6467,
+      "est": 3025,
+      "pcd": 441,
+      "fun": 65,
+      "out": 33
+     }
+    },
+    {
+     "codigo": "0315",
+     "nome": "Primeiro De Maio",
+     "passageiros": 65114,
+     "gratuitos": 37640,
+     "km": 21525.0,
+     "c": {
+      "est": 12417,
+      "int": 9211,
+      "ido": 13375,
+      "pcd": 2198,
+      "pag": 27474,
+      "fun": 222,
+      "out": 217
+     }
+    },
+    {
+     "codigo": "0320",
+     "nome": "Interbairros",
+     "passageiros": 103187,
+     "gratuitos": 65276,
+     "km": 45803.8,
+     "c": {
+      "ido": 14086,
+      "est": 39161,
+      "pcd": 3020,
+      "pag": 37911,
+      "int": 8110,
+      "fun": 601,
+      "out": 298
+     }
+    },
+    {
+     "codigo": "0325",
+     "nome": "Jardim Guarapuava",
+     "passageiros": 27728,
+     "gratuitos": 18091,
+     "km": 15854.6,
+     "c": {
+      "ido": 5700,
+      "pag": 9637,
+      "pcd": 974,
+      "est": 5825,
+      "int": 5361,
+      "fun": 131,
+      "out": 100
+     }
+    },
+    {
+     "codigo": "0335",
+     "nome": "Morumbi Centro",
+     "passageiros": 50279,
+     "gratuitos": 27929,
+     "km": 17669.5,
+     "c": {
+      "ido": 8115,
+      "pag": 22350,
+      "pcd": 1590,
+      "est": 7881,
+      "int": 9896,
+      "fun": 291,
+      "out": 156
+     }
+    },
+    {
+     "codigo": "0345",
+     "nome": "Lote Grande",
+     "passageiros": 4736,
+     "gratuitos": 2432,
+     "km": 6949.9,
+     "c": {
+      "int": 827,
+      "pag": 2304,
+      "ido": 741,
+      "pcd": 199,
+      "est": 605,
+      "out": 23,
+      "fun": 37
+     }
+    },
+    {
+     "codigo": "0350",
+     "nome": "Linha 350",
+     "passageiros": 6106,
+     "gratuitos": 2835,
+     "km": 2321.9,
+     "c": {
+      "int": 320,
+      "est": 1032,
+      "ido": 1228,
+      "pcd": 248,
+      "pag": 3271,
+      "fun": 6,
+      "out": 1
+     }
+    },
+    {
+     "codigo": "0360",
+     "nome": "Portal da Foz",
+     "passageiros": 3316,
+     "gratuitos": 1651,
+     "km": 3693.7,
+     "c": {
+      "int": 648,
+      "est": 653,
+      "ido": 294,
+      "pag": 1665,
+      "pcd": 53,
+      "fun": 3
+     }
+    },
+    {
+     "codigo": "0380",
+     "nome": "Jardim São Roque",
+     "passageiros": 27351,
+     "gratuitos": 18674,
+     "km": 12589.1,
+     "c": {
+      "ido": 4893,
+      "pcd": 762,
+      "pag": 8677,
+      "fun": 97,
+      "int": 6169,
+      "est": 6657,
+      "out": 96
+     }
+    },
+    {
+     "codigo": "070B",
+     "nome": "CIDADE NOVA",
+     "passageiros": 3787,
+     "gratuitos": 3723,
+     "km": 961.3,
+     "c": {
+      "est": 3600,
+      "int": 69,
+      "pcd": 38,
+      "pag": 64,
+      "fun": 16
+     }
+    },
+    {
+     "codigo": "105B",
+     "nome": "NOVO HORIZONTE",
+     "passageiros": 8814,
+     "gratuitos": 8664,
+     "km": 1701.3,
+     "c": {
+      "est": 8537,
+      "pcd": 98,
+      "pag": 150,
+      "int": 28,
+      "ido": 1
+     }
+    },
+    {
+     "codigo": "107B",
+     "nome": "JD. ITAIPU",
+     "passageiros": 6146,
+     "gratuitos": 6039,
+     "km": 569.5,
+     "c": {
+      "est": 5920,
+      "int": 95,
+      "pag": 107,
+      "pcd": 23,
+      "fun": 1
+     }
+    },
+    {
+     "codigo": "200B",
+     "nome": "GLEBA GUARANI",
+     "passageiros": 7893,
+     "gratuitos": 7646,
+     "km": 1303.2,
+     "c": {
+      "est": 7522,
+      "pcd": 25,
+      "int": 44,
+      "pag": 247,
+      "fun": 21,
+      "ido": 34
+     }
+    },
+    {
+     "codigo": "225A",
+     "nome": "Alimentadora Três Lagoas",
+     "passageiros": 2714,
+     "gratuitos": 1921,
+     "km": 6364.4,
+     "c": {
+      "int": 653,
+      "est": 437,
+      "ido": 735,
+      "pcd": 88,
+      "pag": 793,
+      "fun": 6,
+      "out": 2
+     }
+    },
+    {
+     "codigo": "245B",
+     "nome": "TRÊS LAGOAS",
+     "passageiros": 3393,
+     "gratuitos": 3230,
+     "km": 1482.1,
+     "c": {
+      "fun": 11,
+      "est": 3189,
+      "int": 21,
+      "pag": 163,
+      "ido": 6,
+      "pcd": 3
+     }
+    },
+    {
+     "codigo": "380B",
+     "nome": "JD. SÃO ROQUE",
+     "passageiros": 2673,
+     "gratuitos": 2576,
+     "km": 806.1,
+     "c": {
+      "est": 2575,
+      "pag": 97,
+      "int": 1
+     }
+    }
+   ],
+   "dias": [
+    {
+     "data": "2026-05-01",
+     "passageiros": 10295,
+     "gratuitos": 5190,
+     "km": 7556.9,
+     "c": {
+      "pcd": 278,
+      "pag": 5105,
+      "fun": 55,
+      "est": 1848,
+      "int": 1638,
+      "ido": 1366,
+      "out": 5
+     },
+     "v": 41
+    },
+    {
+     "data": "2026-05-02",
+     "passageiros": 21395,
+     "gratuitos": 12520,
+     "km": 15302.2,
+     "c": {
+      "int": 2784,
+      "est": 3302,
+      "pag": 8875,
+      "ido": 3188,
+      "pcd": 614,
+      "fun": 141,
+      "out": 2491
+     },
+     "v": 68
+    },
+    {
+     "data": "2026-05-03",
+     "passageiros": 9491,
+     "gratuitos": 5601,
+     "km": 7831.2,
+     "c": {
+      "int": 1186,
+      "pag": 3890,
+      "est": 1577,
+      "ido": 1262,
+      "pcd": 306,
+      "fun": 50,
+      "out": 1220
+     },
+     "v": 40
+    },
+    {
+     "data": "2026-05-04",
+     "passageiros": 52906,
+     "gratuitos": 34065,
+     "km": 19703.0,
+     "c": {
+      "ido": 7997,
+      "int": 9133,
+      "pcd": 1560,
+      "est": 15158,
+      "pag": 18841,
+      "fun": 197,
+      "out": 20
+     },
+     "v": 92
+    },
+    {
+     "data": "2026-05-05",
+     "passageiros": 53540,
+     "gratuitos": 34384,
+     "km": 19842.2,
+     "c": {
+      "pcd": 1719,
+      "ido": 8043,
+      "est": 15244,
+      "pag": 19156,
+      "fun": 198,
+      "int": 9159,
+      "out": 21
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-05-06",
+     "passageiros": 53555,
+     "gratuitos": 34435,
+     "km": 20163.9,
+     "c": {
+      "int": 9203,
+      "est": 15447,
+      "pcd": 1609,
+      "pag": 19120,
+      "fun": 222,
+      "ido": 7932,
+      "out": 22
+     },
+     "v": 91
+    },
+    {
+     "data": "2026-05-07",
+     "passageiros": 52138,
+     "gratuitos": 33241,
+     "km": 20213.0,
+     "c": {
+      "pcd": 1625,
+      "pag": 18897,
+      "est": 14726,
+      "ido": 7771,
+      "out": 30,
+      "int": 8885,
+      "fun": 204
+     },
+     "v": 91
+    },
+    {
+     "data": "2026-05-08",
+     "passageiros": 47895,
+     "gratuitos": 29644,
+     "km": 20118.9,
+     "c": {
+      "int": 8108,
+      "ido": 7142,
+      "pcd": 1413,
+      "est": 12760,
+      "pag": 18251,
+      "fun": 197,
+      "out": 24
+     },
+     "v": 91
+    },
+    {
+     "data": "2026-05-09",
+     "passageiros": 25130,
+     "gratuitos": 13048,
+     "km": 15584.3,
+     "c": {
+      "int": 4219,
+      "ido": 3602,
+      "pcd": 684,
+      "pag": 12082,
+      "est": 4403,
+      "fun": 132,
+      "out": 8
+     },
+     "v": 71
+    },
+    {
+     "data": "2026-05-10",
+     "passageiros": 9292,
+     "gratuitos": 4338,
+     "km": 7952.1,
+     "c": {
+      "pcd": 320,
+      "pag": 4954,
+      "ido": 1052,
+      "fun": 45,
+      "est": 1506,
+      "int": 1410,
+      "out": 5
+     },
+     "v": 33
+    },
+    {
+     "data": "2026-05-11",
+     "passageiros": 49241,
+     "gratuitos": 30788,
+     "km": 19799.6,
+     "c": {
+      "pcd": 1365,
+      "pag": 18453,
+      "fun": 200,
+      "est": 13640,
+      "out": 24,
+      "int": 8463,
+      "ido": 7096
+     },
+     "v": 91
+    },
+    {
+     "data": "2026-05-12",
+     "passageiros": 50840,
+     "gratuitos": 31975,
+     "km": 19555.5,
+     "c": {
+      "est": 14573,
+      "int": 8634,
+      "ido": 7034,
+      "pcd": 1489,
+      "pag": 18865,
+      "fun": 220,
+      "out": 25
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-05-13",
+     "passageiros": 50877,
+     "gratuitos": 32035,
+     "km": 19857.5,
+     "c": {
+      "int": 8513,
+      "est": 15002,
+      "ido": 6819,
+      "pag": 18842,
+      "pcd": 1478,
+      "fun": 209,
+      "out": 14
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-05-14",
+     "passageiros": 49430,
+     "gratuitos": 31175,
+     "km": 20064.2,
+     "c": {
+      "pcd": 1449,
+      "est": 14622,
+      "pag": 18255,
+      "ido": 6332,
+      "fun": 225,
+      "out": 21,
+      "int": 8526
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-05-15",
+     "passageiros": 40665,
+     "gratuitos": 23101,
+     "km": 19678.3,
+     "c": {
+      "ido": 5278,
+      "pcd": 1159,
+      "est": 9213,
+      "pag": 17564,
+      "fun": 217,
+      "int": 7222,
+      "out": 12
+     },
+     "v": 90
+    },
+    {
+     "data": "2026-05-16",
+     "passageiros": 24880,
+     "gratuitos": 12954,
+     "km": 15712.0,
+     "c": {
+      "int": 4274,
+      "est": 4372,
+      "pag": 11926,
+      "pcd": 672,
+      "fun": 129,
+      "ido": 3497,
+      "out": 10
+     },
+     "v": 71
+    },
+    {
+     "data": "2026-05-17",
+     "passageiros": 9298,
+     "gratuitos": 4463,
+     "km": 7776.6,
+     "c": {
+      "int": 1463,
+      "est": 1531,
+      "ido": 1147,
+      "pcd": 278,
+      "pag": 4835,
+      "fun": 37,
+      "out": 7
+     },
+     "v": 42
+    },
+    {
+     "data": "2026-05-18",
+     "passageiros": 49533,
+     "gratuitos": 31295,
+     "km": 19772.8,
+     "c": {
+      "est": 14541,
+      "int": 8649,
+      "ido": 6419,
+      "pag": 18238,
+      "pcd": 1462,
+      "fun": 197,
+      "out": 27
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-05-19",
+     "passageiros": 50066,
+     "gratuitos": 31690,
+     "km": 20052.6,
+     "c": {
+      "est": 15059,
+      "int": 8544,
+      "ido": 6434,
+      "pag": 18376,
+      "pcd": 1447,
+      "fun": 182,
+      "out": 24
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-05-20",
+     "passageiros": 50127,
+     "gratuitos": 31712,
+     "km": 19812.0,
+     "c": {
+      "est": 15205,
+      "int": 8336,
+      "pag": 18415,
+      "ido": 6554,
+      "pcd": 1378,
+      "fun": 221,
+      "out": 18
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-05-21",
+     "passageiros": 48725,
+     "gratuitos": 30582,
+     "km": 19773.7,
+     "c": {
+      "est": 14462,
+      "ido": 6199,
+      "int": 8334,
+      "pag": 18143,
+      "pcd": 1375,
+      "fun": 195,
+      "out": 17
+     },
+     "v": 98
+    },
+    {
+     "data": "2026-05-22",
+     "passageiros": 40989,
+     "gratuitos": 24218,
+     "km": 19663.2,
+     "c": {
+      "int": 7168,
+      "est": 10871,
+      "ido": 4923,
+      "pcd": 1044,
+      "pag": 16771,
+      "fun": 191,
+      "out": 21
+     },
+     "v": 98
+    },
+    {
+     "data": "2026-05-23",
+     "passageiros": 23924,
+     "gratuitos": 12444,
+     "km": 15885.9,
+     "c": {
+      "int": 4033,
+      "est": 4391,
+      "pcd": 648,
+      "pag": 11480,
+      "ido": 3232,
+      "fun": 123,
+      "out": 17
+     },
+     "v": 76
+    },
+    {
+     "data": "2026-05-24",
+     "passageiros": 9132,
+     "gratuitos": 4350,
+     "km": 8000.1,
+     "c": {
+      "est": 1453,
+      "int": 1430,
+      "pag": 4782,
+      "ido": 1148,
+      "pcd": 273,
+      "fun": 45,
+      "out": 1
+     },
+     "v": 41
+    },
+    {
+     "data": "2026-05-25",
+     "passageiros": 49703,
+     "gratuitos": 31717,
+     "km": 19904.2,
+     "c": {
+      "int": 8647,
+      "est": 14648,
+      "ido": 6729,
+      "pag": 17986,
+      "pcd": 1482,
+      "fun": 192,
+      "out": 19
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-05-26",
+     "passageiros": 48849,
+     "gratuitos": 30718,
+     "km": 19887.8,
+     "c": {
+      "int": 8346,
+      "est": 14291,
+      "ido": 6444,
+      "pag": 18131,
+      "pcd": 1424,
+      "fun": 189,
+      "out": 24
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-05-27",
+     "passageiros": 50927,
+     "gratuitos": 32508,
+     "km": 19879.1,
+     "c": {
+      "int": 8802,
+      "est": 14918,
+      "pag": 18419,
+      "ido": 7036,
+      "pcd": 1524,
+      "fun": 203,
+      "out": 25
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-05-28",
+     "passageiros": 50073,
+     "gratuitos": 31905,
+     "km": 20048.9,
+     "c": {
+      "int": 8618,
+      "est": 14604,
+      "pag": 18168,
+      "ido": 6961,
+      "pcd": 1508,
+      "fun": 189,
+      "out": 25
+     },
+     "v": 98
+    },
+    {
+     "data": "2026-05-29",
+     "passageiros": 46369,
+     "gratuitos": 28627,
+     "km": 20188.6,
+     "c": {
+      "fun": 195,
+      "est": 12625,
+      "pag": 17742,
+      "int": 7989,
+      "pcd": 1327,
+      "ido": 6474,
+      "out": 17
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-05-30",
+     "passageiros": 24783,
+     "gratuitos": 13017,
+     "km": 15750.6,
+     "c": {
+      "fun": 149,
+      "est": 4467,
+      "pag": 11766,
+      "int": 4176,
+      "pcd": 629,
+      "ido": 3589,
+      "out": 7
+     },
+     "v": 76
+    },
+    {
+     "data": "2026-05-31",
+     "passageiros": 9134,
+     "gratuitos": 4585,
+     "km": 7943.8,
+     "c": {
+      "est": 1585,
+      "pag": 4549,
+      "int": 1514,
+      "pcd": 259,
+      "ido": 1176,
+      "out": 7,
+      "fun": 44
+     },
+     "v": 41
+    }
+   ],
+   "detalhe_v": 3
   },
   {
    "id": "2026-06",
@@ -37929,7 +44562,7 @@ window.DADOS = {
    "km": {
     "total": 592584.97,
     "fonte_total": "prestação de contas publicada",
-    "its_produtiva": null,
+    "its_produtiva": 505818.0,
     "limite": 500000,
     "preco_ate": 10.928046,
     "preco_excedente": 9.436071,
@@ -37989,11 +44622,1131 @@ window.DADOS = {
       "quantidade": 5,
       "idade_media": 11.2
      }
-    ]
+    ],
+    "veiculos_rodaram_max": 100,
+    "veiculos_rodaram_media": 82.0
    },
    "notas": [],
-   "linhas": [],
-   "dias": []
+   "linhas": [
+    {
+     "codigo": "0005",
+     "nome": "Linha Especial",
+     "passageiros": 549,
+     "gratuitos": 483,
+     "km": 668.8,
+     "c": {
+      "est": 89,
+      "pag": 66,
+      "ido": 10,
+      "pcd": 5,
+      "out": 359,
+      "int": 17,
+      "fun": 3
+     }
+    },
+    {
+     "codigo": "0010",
+     "nome": "Cidade Nova",
+     "passageiros": 85945,
+     "gratuitos": 52552,
+     "km": 27413.5,
+     "c": {
+      "est": 24824,
+      "int": 13878,
+      "pag": 33393,
+      "ido": 10632,
+      "pcd": 2536,
+      "fun": 648,
+      "out": 34
+     }
+    },
+    {
+     "codigo": "0040",
+     "nome": "Conjunto C Rodoviária",
+     "passageiros": 25738,
+     "gratuitos": 17684,
+     "km": 16473.7,
+     "c": {
+      "est": 9626,
+      "int": 3705,
+      "ido": 3377,
+      "pcd": 887,
+      "pag": 8054,
+      "fun": 84,
+      "out": 5
+     }
+    },
+    {
+     "codigo": "0045",
+     "nome": "TTU - Rodoviária",
+     "passageiros": 1423,
+     "gratuitos": 1147,
+     "km": 347.1,
+     "c": {
+      "int": 752,
+      "est": 286,
+      "pcd": 30,
+      "pag": 276,
+      "ido": 77,
+      "fun": 2
+     }
+    },
+    {
+     "codigo": "0050",
+     "nome": "Vila A Via Paraná",
+     "passageiros": 15159,
+     "gratuitos": 9819,
+     "km": 11359.0,
+     "c": {
+      "int": 2995,
+      "est": 4668,
+      "ido": 1774,
+      "pag": 5340,
+      "pcd": 340,
+      "out": 27,
+      "fun": 15
+     }
+    },
+    {
+     "codigo": "0055",
+     "nome": "Vila A via JK",
+     "passageiros": 12294,
+     "gratuitos": 8074,
+     "km": 9280.8,
+     "c": {
+      "est": 3493,
+      "int": 2483,
+      "ido": 1667,
+      "pag": 4220,
+      "pcd": 351,
+      "fun": 72,
+      "out": 8
+     }
+    },
+    {
+     "codigo": "0065",
+     "nome": "Universitária",
+     "passageiros": 22043,
+     "gratuitos": 16515,
+     "km": 13718.5,
+     "c": {
+      "int": 2914,
+      "est": 10272,
+      "ido": 2591,
+      "pag": 5528,
+      "pcd": 690,
+      "out": 10,
+      "fun": 38
+     }
+    },
+    {
+     "codigo": "0070",
+     "nome": "Cidade Nova INSS",
+     "passageiros": 14558,
+     "gratuitos": 9554,
+     "km": 5718.8,
+     "c": {
+      "est": 4010,
+      "int": 2657,
+      "ido": 2083,
+      "pcd": 775,
+      "pag": 5004,
+      "fun": 19,
+      "out": 10
+     }
+    },
+    {
+     "codigo": "0100",
+     "nome": "Alimentador Remanso Grande",
+     "passageiros": 177,
+     "gratuitos": 134,
+     "km": 953.0,
+     "c": {
+      "ido": 44,
+      "int": 46,
+      "pcd": 33,
+      "pag": 43,
+      "est": 11
+     }
+    },
+    {
+     "codigo": "0101",
+     "nome": "Vila C Norte",
+     "passageiros": 118624,
+     "gratuitos": 77178,
+     "km": 45812.8,
+     "c": {
+      "int": 22912,
+      "ido": 14814,
+      "pcd": 2735,
+      "est": 35501,
+      "pag": 41446,
+      "out": 46,
+      "fun": 1170
+     }
+    },
+    {
+     "codigo": "0102",
+     "nome": "Vila C Sul",
+     "passageiros": 903,
+     "gratuitos": 645,
+     "km": 0.0,
+     "c": {
+      "int": 214,
+      "ido": 114,
+      "est": 289,
+      "pag": 258,
+      "fun": 13,
+      "pcd": 15
+     }
+    },
+    {
+     "codigo": "0103",
+     "nome": "Porto Belo",
+     "passageiros": 46890,
+     "gratuitos": 29108,
+     "km": 17387.7,
+     "c": {
+      "ido": 6938,
+      "pag": 17782,
+      "pcd": 1356,
+      "est": 9981,
+      "fun": 678,
+      "int": 10136,
+      "out": 19
+     }
+    },
+    {
+     "codigo": "0105",
+     "nome": "Novo Horizonte",
+     "passageiros": 29519,
+     "gratuitos": 17275,
+     "km": 16340.4,
+     "c": {
+      "pcd": 806,
+      "ido": 4850,
+      "est": 5947,
+      "pag": 12244,
+      "int": 5591,
+      "fun": 71,
+      "out": 10
+     }
+    },
+    {
+     "codigo": "0107",
+     "nome": "Jd. Itaipu",
+     "passageiros": 98,
+     "gratuitos": 97,
+     "km": 0.0,
+     "c": {
+      "pcd": 1,
+      "est": 96,
+      "pag": 1
+     }
+    },
+    {
+     "codigo": "0110",
+     "nome": "SOHAB - M3",
+     "passageiros": 12257,
+     "gratuitos": 7168,
+     "km": 5116.6,
+     "c": {
+      "int": 2996,
+      "ido": 1781,
+      "pcd": 381,
+      "pag": 5089,
+      "est": 1955,
+      "fun": 53,
+      "out": 2
+     }
+    },
+    {
+     "codigo": "0116",
+     "nome": "Jd. das Flores",
+     "passageiros": 50098,
+     "gratuitos": 30369,
+     "km": 17851.4,
+     "c": {
+      "pag": 19729,
+      "est": 11912,
+      "ido": 7740,
+      "pcd": 1422,
+      "int": 9179,
+      "fun": 112,
+      "out": 4
+     }
+    },
+    {
+     "codigo": "0117",
+     "nome": "Profilurb",
+     "passageiros": 38283,
+     "gratuitos": 22742,
+     "km": 14271.6,
+     "c": {
+      "ido": 6211,
+      "pcd": 1009,
+      "pag": 15541,
+      "est": 5875,
+      "fun": 158,
+      "int": 9485,
+      "out": 4
+     }
+    },
+    {
+     "codigo": "0120",
+     "nome": "Parque Nacional",
+     "passageiros": 99087,
+     "gratuitos": 49665,
+     "km": 50728.8,
+     "c": {
+      "est": 16687,
+      "int": 24781,
+      "ido": 6695,
+      "pag": 49422,
+      "pcd": 1370,
+      "fun": 109,
+      "out": 23
+     }
+    },
+    {
+     "codigo": "0200",
+     "nome": "Gleba Guarani",
+     "passageiros": 48879,
+     "gratuitos": 26905,
+     "km": 28403.3,
+     "c": {
+      "est": 10153,
+      "int": 7527,
+      "pag": 21974,
+      "ido": 6944,
+      "pcd": 2143,
+      "out": 42,
+      "fun": 96
+     }
+    },
+    {
+     "codigo": "0205",
+     "nome": "Santa Rita",
+     "passageiros": 5531,
+     "gratuitos": 1859,
+     "km": 3623.8,
+     "c": {
+      "int": 94,
+      "est": 634,
+      "ido": 852,
+      "pcd": 266,
+      "pag": 3672,
+      "out": 12,
+      "fun": 1
+     }
+    },
+    {
+     "codigo": "0210",
+     "nome": "Linha 210",
+     "passageiros": 5843,
+     "gratuitos": 3753,
+     "km": 5638.7,
+     "c": {
+      "int": 1413,
+      "est": 802,
+      "ido": 1147,
+      "pag": 2090,
+      "pcd": 322,
+      "fun": 58,
+      "out": 11
+     }
+    },
+    {
+     "codigo": "0225",
+     "nome": "Três Lagoas - Centro",
+     "passageiros": 46569,
+     "gratuitos": 22678,
+     "km": 25566.9,
+     "c": {
+      "int": 6684,
+      "est": 7528,
+      "ido": 6923,
+      "pag": 23891,
+      "pcd": 1412,
+      "fun": 91,
+      "out": 40
+     }
+    },
+    {
+     "codigo": "0230",
+     "nome": "Três Lagoas - Ponte",
+     "passageiros": 4974,
+     "gratuitos": 1466,
+     "km": 3009.0,
+     "c": {
+      "est": 470,
+      "ido": 754,
+      "int": 109,
+      "pag": 3508,
+      "pcd": 119,
+      "out": 5,
+      "fun": 9
+     }
+    },
+    {
+     "codigo": "0245",
+     "nome": "Três Lagoas - Praia",
+     "passageiros": 49518,
+     "gratuitos": 28298,
+     "km": 24696.8,
+     "c": {
+      "int": 7042,
+      "est": 10995,
+      "ido": 8285,
+      "pag": 21220,
+      "pcd": 1818,
+      "fun": 116,
+      "out": 42
+     }
+    },
+    {
+     "codigo": "0250",
+     "nome": "Três Bandeiras",
+     "passageiros": 21068,
+     "gratuitos": 11503,
+     "km": 18279.0,
+     "c": {
+      "int": 3973,
+      "est": 3750,
+      "ido": 2978,
+      "pag": 9565,
+      "pcd": 661,
+      "fun": 111,
+      "out": 30
+     }
+    },
+    {
+     "codigo": "0310",
+     "nome": "Conjunto Libra",
+     "passageiros": 14589,
+     "gratuitos": 8467,
+     "km": 10742.1,
+     "c": {
+      "ido": 2919,
+      "est": 2793,
+      "pcd": 357,
+      "pag": 6122,
+      "int": 2318,
+      "fun": 71,
+      "out": 9
+     }
+    },
+    {
+     "codigo": "0315",
+     "nome": "Primeiro De Maio",
+     "passageiros": 60617,
+     "gratuitos": 34065,
+     "km": 20259.5,
+     "c": {
+      "pag": 26552,
+      "pcd": 1899,
+      "est": 11037,
+      "ido": 12262,
+      "int": 8604,
+      "fun": 233,
+      "out": 30
+     }
+    },
+    {
+     "codigo": "0320",
+     "nome": "Interbairros",
+     "passageiros": 95788,
+     "gratuitos": 58914,
+     "km": 45094.1,
+     "c": {
+      "int": 7441,
+      "est": 35234,
+      "ido": 13040,
+      "pag": 36874,
+      "pcd": 2562,
+      "fun": 568,
+      "out": 69
+     }
+    },
+    {
+     "codigo": "0325",
+     "nome": "Jardim Guarapuava",
+     "passageiros": 25108,
+     "gratuitos": 16164,
+     "km": 14333.6,
+     "c": {
+      "int": 4881,
+      "est": 5211,
+      "ido": 5038,
+      "pag": 8944,
+      "pcd": 797,
+      "fun": 189,
+      "out": 48
+     }
+    },
+    {
+     "codigo": "0335",
+     "nome": "Morumbi Centro",
+     "passageiros": 45580,
+     "gratuitos": 25072,
+     "km": 16170.2,
+     "c": {
+      "est": 7078,
+      "int": 8859,
+      "ido": 7478,
+      "pag": 20508,
+      "pcd": 1356,
+      "out": 14,
+      "fun": 287
+     }
+    },
+    {
+     "codigo": "0345",
+     "nome": "Lote Grande",
+     "passageiros": 4141,
+     "gratuitos": 2229,
+     "km": 6194.8,
+     "c": {
+      "int": 739,
+      "pag": 1912,
+      "pcd": 195,
+      "est": 557,
+      "ido": 712,
+      "fun": 19,
+      "out": 7
+     }
+    },
+    {
+     "codigo": "0350",
+     "nome": "Linha 350",
+     "passageiros": 5129,
+     "gratuitos": 2224,
+     "km": 2267.9,
+     "c": {
+      "est": 809,
+      "pcd": 181,
+      "pag": 2905,
+      "int": 243,
+      "ido": 978,
+      "fun": 12,
+      "out": 1
+     }
+    },
+    {
+     "codigo": "0360",
+     "nome": "Portal da Foz",
+     "passageiros": 2818,
+     "gratuitos": 1352,
+     "km": 3448.8,
+     "c": {
+      "int": 558,
+      "est": 519,
+      "pag": 1466,
+      "ido": 219,
+      "pcd": 52,
+      "fun": 4
+     }
+    },
+    {
+     "codigo": "0380",
+     "nome": "Jardim São Roque",
+     "passageiros": 24653,
+     "gratuitos": 16936,
+     "km": 11882.6,
+     "c": {
+      "int": 5622,
+      "est": 5953,
+      "pag": 7717,
+      "fun": 112,
+      "ido": 4594,
+      "pcd": 644,
+      "out": 11
+     }
+    },
+    {
+     "codigo": "070B",
+     "nome": "CIDADE NOVA",
+     "passageiros": 3473,
+     "gratuitos": 3433,
+     "km": 824.7,
+     "c": {
+      "int": 39,
+      "est": 3320,
+      "pcd": 59,
+      "pag": 40,
+      "fun": 13,
+      "ido": 2
+     }
+    },
+    {
+     "codigo": "105B",
+     "nome": "NOVO HORIZONTE",
+     "passageiros": 7708,
+     "gratuitos": 7618,
+     "km": 1920.0,
+     "c": {
+      "est": 7507,
+      "pag": 90,
+      "pcd": 96,
+      "int": 14,
+      "ido": 1
+     }
+    },
+    {
+     "codigo": "107B",
+     "nome": "JD. ITAIPU",
+     "passageiros": 4883,
+     "gratuitos": 4817,
+     "km": 505.7,
+     "c": {
+      "est": 4719,
+      "pcd": 28,
+      "int": 70,
+      "pag": 66
+     }
+    },
+    {
+     "codigo": "200B",
+     "nome": "GLEBA GUARANI",
+     "passageiros": 8035,
+     "gratuitos": 7649,
+     "km": 1275.2,
+     "c": {
+      "int": 67,
+      "est": 7447,
+      "pag": 386,
+      "fun": 31,
+      "pcd": 30,
+      "ido": 74
+     }
+    },
+    {
+     "codigo": "225A",
+     "nome": "Alimentadora Três Lagoas",
+     "passageiros": 2520,
+     "gratuitos": 1890,
+     "km": 6025.1,
+     "c": {
+      "int": 605,
+      "est": 483,
+      "ido": 683,
+      "pag": 630,
+      "pcd": 108,
+      "fun": 9,
+      "out": 2
+     }
+    },
+    {
+     "codigo": "245B",
+     "nome": "TRÊS LAGOAS",
+     "passageiros": 4073,
+     "gratuitos": 3934,
+     "km": 1459.4,
+     "c": {
+      "est": 3894,
+      "pag": 139,
+      "pcd": 27,
+      "fun": 6,
+      "ido": 5,
+      "int": 2
+     }
+    },
+    {
+     "codigo": "380B",
+     "nome": "JD. SÃO ROQUE",
+     "passageiros": 2494,
+     "gratuitos": 2366,
+     "km": 754.3,
+     "c": {
+      "est": 2365,
+      "pag": 128,
+      "int": 1
+     }
+    }
+   ],
+   "dias": [
+    {
+     "data": "2026-06-01",
+     "passageiros": 50365,
+     "gratuitos": 32128,
+     "km": 19685.3,
+     "c": {
+      "est": 14651,
+      "int": 8524,
+      "pag": 18237,
+      "ido": 7292,
+      "pcd": 1444,
+      "fun": 190,
+      "out": 27
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-06-02",
+     "passageiros": 50676,
+     "gratuitos": 32348,
+     "km": 20080.1,
+     "c": {
+      "int": 8579,
+      "est": 14707,
+      "ido": 7314,
+      "pcd": 1481,
+      "pag": 18328,
+      "fun": 232,
+      "out": 35
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-06-03",
+     "passageiros": 50997,
+     "gratuitos": 32616,
+     "km": 19986.7,
+     "c": {
+      "est": 14411,
+      "int": 8703,
+      "ido": 7738,
+      "pcd": 1517,
+      "pag": 18381,
+      "fun": 225,
+      "out": 22
+     },
+     "v": 100
+    },
+    {
+     "data": "2026-06-04",
+     "passageiros": 16425,
+     "gratuitos": 8567,
+     "km": 14765.5,
+     "c": {
+      "int": 2774,
+      "est": 2785,
+      "ido": 2382,
+      "pag": 7858,
+      "pcd": 481,
+      "fun": 135,
+      "out": 10
+     },
+     "v": 64
+    },
+    {
+     "data": "2026-06-05",
+     "passageiros": 37451,
+     "gratuitos": 20760,
+     "km": 19353.5,
+     "c": {
+      "est": 5968,
+      "pag": 16691,
+      "fun": 198,
+      "int": 6674,
+      "ido": 6791,
+      "pcd": 1099,
+      "out": 30
+     },
+     "v": 99
+    },
+    {
+     "data": "2026-06-06",
+     "passageiros": 25023,
+     "gratuitos": 13016,
+     "km": 15623.0,
+     "c": {
+      "int": 4145,
+      "ido": 3737,
+      "pag": 12007,
+      "pcd": 694,
+      "est": 4272,
+      "fun": 151,
+      "out": 17
+     },
+     "v": 74
+    },
+    {
+     "data": "2026-06-07",
+     "passageiros": 9410,
+     "gratuitos": 4614,
+     "km": 7911.0,
+     "c": {
+      "est": 1513,
+      "int": 1494,
+      "pcd": 314,
+      "pag": 4796,
+      "ido": 1230,
+      "fun": 57,
+      "out": 6
+     },
+     "v": 45
+    },
+    {
+     "data": "2026-06-08",
+     "passageiros": 52200,
+     "gratuitos": 33554,
+     "km": 19619.0,
+     "c": {
+      "int": 8933,
+      "est": 14194,
+      "ido": 8502,
+      "pag": 18646,
+      "pcd": 1675,
+      "fun": 216,
+      "out": 34
+     },
+     "v": 98
+    },
+    {
+     "data": "2026-06-09",
+     "passageiros": 51607,
+     "gratuitos": 32903,
+     "km": 20041.1,
+     "c": {
+      "est": 14691,
+      "int": 8739,
+      "pag": 18704,
+      "ido": 7689,
+      "pcd": 1541,
+      "fun": 216,
+      "out": 27
+     },
+     "v": 98
+    },
+    {
+     "data": "2026-06-10",
+     "passageiros": 13696,
+     "gratuitos": 6587,
+     "km": 8897.6,
+     "c": {
+      "int": 2472,
+      "est": 2024,
+      "ido": 1610,
+      "pcd": 350,
+      "pag": 7109,
+      "fun": 125,
+      "out": 6
+     },
+     "v": 45
+    },
+    {
+     "data": "2026-06-11",
+     "passageiros": 44209,
+     "gratuitos": 26829,
+     "km": 19677.7,
+     "c": {
+      "pcd": 1106,
+      "pag": 17380,
+      "est": 12273,
+      "ido": 5601,
+      "fun": 209,
+      "int": 7568,
+      "out": 72
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-06-12",
+     "passageiros": 46330,
+     "gratuitos": 28438,
+     "km": 20413.5,
+     "c": {
+      "est": 12897,
+      "int": 7827,
+      "ido": 6179,
+      "pag": 17892,
+      "pcd": 1209,
+      "fun": 214,
+      "out": 112
+     },
+     "v": 98
+    },
+    {
+     "data": "2026-06-13",
+     "passageiros": 24709,
+     "gratuitos": 12820,
+     "km": 15968.1,
+     "c": {
+      "pcd": 663,
+      "est": 4379,
+      "pag": 11889,
+      "ido": 3431,
+      "fun": 133,
+      "out": 113,
+      "int": 4101
+     },
+     "v": 77
+    },
+    {
+     "data": "2026-06-14",
+     "passageiros": 9663,
+     "gratuitos": 4813,
+     "km": 8280.2,
+     "c": {
+      "int": 1516,
+      "pag": 4850,
+      "est": 1602,
+      "ido": 1201,
+      "pcd": 318,
+      "fun": 63,
+      "out": 113
+     },
+     "v": 47
+    },
+    {
+     "data": "2026-06-15",
+     "passageiros": 50417,
+     "gratuitos": 31987,
+     "km": 19941.4,
+     "c": {
+      "ido": 7193,
+      "pcd": 1471,
+      "est": 14435,
+      "pag": 18430,
+      "fun": 207,
+      "int": 8637,
+      "out": 44
+     },
+     "v": 98
+    },
+    {
+     "data": "2026-06-16",
+     "passageiros": 49485,
+     "gratuitos": 31047,
+     "km": 19720.3,
+     "c": {
+      "pag": 18438,
+      "pcd": 1439,
+      "fun": 256,
+      "est": 14317,
+      "int": 8427,
+      "ido": 6578,
+      "out": 30
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-06-17",
+     "passageiros": 49791,
+     "gratuitos": 31419,
+     "km": 19923.6,
+     "c": {
+      "est": 14664,
+      "int": 8533,
+      "ido": 6611,
+      "pcd": 1358,
+      "pag": 18372,
+      "fun": 220,
+      "out": 33
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-06-18",
+     "passageiros": 48800,
+     "gratuitos": 30846,
+     "km": 19779.5,
+     "c": {
+      "pcd": 1374,
+      "pag": 17954,
+      "fun": 215,
+      "est": 14484,
+      "ido": 6369,
+      "int": 8377,
+      "out": 27
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-06-19",
+     "passageiros": 35597,
+     "gratuitos": 20384,
+     "km": 19950.0,
+     "c": {
+      "est": 9302,
+      "int": 6184,
+      "ido": 3835,
+      "pag": 15213,
+      "fun": 213,
+      "pcd": 837,
+      "out": 13
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-06-20",
+     "passageiros": 22857,
+     "gratuitos": 11837,
+     "km": 15937.3,
+     "c": {
+      "int": 3876,
+      "est": 4064,
+      "ido": 3114,
+      "pag": 11020,
+      "pcd": 615,
+      "fun": 153,
+      "out": 15
+     },
+     "v": 72
+    },
+    {
+     "data": "2026-06-21",
+     "passageiros": 9391,
+     "gratuitos": 4672,
+     "km": 7772.5,
+     "c": {
+      "est": 1702,
+      "pag": 4719,
+      "int": 1416,
+      "ido": 1224,
+      "pcd": 275,
+      "fun": 51,
+      "out": 4
+     },
+     "v": 41
+    },
+    {
+     "data": "2026-06-22",
+     "passageiros": 41460,
+     "gratuitos": 25295,
+     "km": 19766.0,
+     "c": {
+      "pcd": 961,
+      "pag": 16165,
+      "fun": 210,
+      "est": 12285,
+      "ido": 4633,
+      "int": 7190,
+      "out": 16
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-06-23",
+     "passageiros": 48818,
+     "gratuitos": 30628,
+     "km": 20040.4,
+     "c": {
+      "int": 8205,
+      "ido": 6569,
+      "pag": 18190,
+      "est": 14205,
+      "pcd": 1405,
+      "fun": 227,
+      "out": 17
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-06-24",
+     "passageiros": 20553,
+     "gratuitos": 11836,
+     "km": 9112.1,
+     "c": {
+      "int": 3292,
+      "fun": 147,
+      "est": 5188,
+      "pcd": 557,
+      "pag": 8717,
+      "ido": 2641,
+      "out": 11
+     },
+     "v": 45
+    },
+    {
+     "data": "2026-06-25",
+     "passageiros": 48301,
+     "gratuitos": 30224,
+     "km": 19910.1,
+     "c": {
+      "int": 8229,
+      "ido": 6540,
+      "est": 13774,
+      "pag": 18077,
+      "pcd": 1421,
+      "fun": 232,
+      "out": 28
+     },
+     "v": 98
+    },
+    {
+     "data": "2026-06-26",
+     "passageiros": 47397,
+     "gratuitos": 29168,
+     "km": 20160.7,
+     "c": {
+      "int": 8017,
+      "est": 12949,
+      "pcd": 1317,
+      "pag": 18229,
+      "fun": 202,
+      "ido": 6658,
+      "out": 25
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-06-27",
+     "passageiros": 18883,
+     "gratuitos": 9137,
+     "km": 15830.6,
+     "c": {
+      "pag": 9746,
+      "int": 3375,
+      "est": 2992,
+      "ido": 2191,
+      "pcd": 445,
+      "fun": 130,
+      "out": 4
+     },
+     "v": 71
+    },
+    {
+     "data": "2026-06-28",
+     "passageiros": 7981,
+     "gratuitos": 3615,
+     "km": 7974.9,
+     "c": {
+      "int": 1214,
+      "est": 1209,
+      "ido": 943,
+      "pag": 4366,
+      "pcd": 204,
+      "fun": 42,
+      "out": 3
+     },
+     "v": 41
+    },
+    {
+     "data": "2026-06-29",
+     "passageiros": 37418,
+     "gratuitos": 21943,
+     "km": 19713.7,
+     "c": {
+      "pag": 15475,
+      "pcd": 968,
+      "ido": 4960,
+      "fun": 198,
+      "est": 9334,
+      "int": 6460,
+      "out": 23
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-06-30",
+     "passageiros": 47726,
+     "gratuitos": 29770,
+     "km": 19982.5,
+     "c": {
+      "est": 13509,
+      "pag": 17956,
+      "int": 8165,
+      "pcd": 1335,
+      "ido": 6530,
+      "fun": 214,
+      "out": 17
+     },
+     "v": 96
+    }
+   ],
+   "detalhe_v": 3
   },
   {
    "id": "2026-07",
@@ -38014,7 +45767,7 @@ window.DADOS = {
    "km": {
     "total": 630966.159,
     "fonte_total": "prestação de contas publicada",
-    "its_produtiva": null,
+    "its_produtiva": 549557.9,
     "limite": 500000,
     "preco_ate": 10.908075,
     "preco_excedente": 9.044921,
@@ -38074,13 +45827,1113 @@ window.DADOS = {
       "quantidade": 5,
       "idade_media": 11.2
      }
-    ]
+    ],
+    "veiculos_rodaram_max": 97,
+    "veiculos_rodaram_media": 84.0
    },
    "notas": [
     "No PDF, o Custo Total (R$ 6.638.616,02) não inclui os custos administrativos (R$ 98.184,05), mas o aporte informado já os considera."
    ],
-   "linhas": [],
-   "dias": []
+   "linhas": [
+    {
+     "codigo": "0010",
+     "nome": "Cidade Nova",
+     "passageiros": 88283,
+     "gratuitos": 50742,
+     "km": 29195.8,
+     "c": {
+      "int": 14184,
+      "est": 20982,
+      "ido": 11801,
+      "fun": 654,
+      "pag": 37541,
+      "pcd": 3059,
+      "out": 62
+     }
+    },
+    {
+     "codigo": "0040",
+     "nome": "Conjunto C Rodoviária",
+     "passageiros": 25605,
+     "gratuitos": 16616,
+     "km": 18701.3,
+     "c": {
+      "int": 3985,
+      "est": 7764,
+      "ido": 3734,
+      "pag": 8989,
+      "pcd": 1038,
+      "fun": 82,
+      "out": 13
+     }
+    },
+    {
+     "codigo": "0045",
+     "nome": "TTU - Rodoviária",
+     "passageiros": 1322,
+     "gratuitos": 1095,
+     "km": 387.9,
+     "c": {
+      "est": 202,
+      "int": 774,
+      "ido": 89,
+      "pag": 227,
+      "pcd": 29,
+      "fun": 1
+     }
+    },
+    {
+     "codigo": "0050",
+     "nome": "Vila A Via Paraná",
+     "passageiros": 15663,
+     "gratuitos": 9953,
+     "km": 11821.7,
+     "c": {
+      "int": 3243,
+      "est": 4366,
+      "ido": 1893,
+      "pag": 5710,
+      "pcd": 406,
+      "out": 17,
+      "fun": 28
+     }
+    },
+    {
+     "codigo": "0055",
+     "nome": "Vila A via JK",
+     "passageiros": 12811,
+     "gratuitos": 7847,
+     "km": 9626.6,
+     "c": {
+      "int": 2679,
+      "est": 2969,
+      "ido": 1822,
+      "pag": 4964,
+      "pcd": 326,
+      "fun": 42,
+      "out": 9
+     }
+    },
+    {
+     "codigo": "0065",
+     "nome": "Universitária",
+     "passageiros": 20605,
+     "gratuitos": 14379,
+     "km": 16282.0,
+     "c": {
+      "int": 3104,
+      "est": 7551,
+      "ido": 2913,
+      "pag": 6226,
+      "pcd": 763,
+      "fun": 32,
+      "out": 16
+     }
+    },
+    {
+     "codigo": "0070",
+     "nome": "Cidade Nova INSS",
+     "passageiros": 15501,
+     "gratuitos": 9706,
+     "km": 6549.8,
+     "c": {
+      "int": 2806,
+      "est": 3639,
+      "ido": 2424,
+      "pcd": 811,
+      "pag": 5795,
+      "out": 11,
+      "fun": 15
+     }
+    },
+    {
+     "codigo": "0100",
+     "nome": "Alimentador Remanso Grande",
+     "passageiros": 114,
+     "gratuitos": 82,
+     "km": 639.5,
+     "c": {
+      "ido": 26,
+      "pcd": 21,
+      "pag": 32,
+      "int": 26,
+      "est": 9
+     }
+    },
+    {
+     "codigo": "0101",
+     "nome": "Vila C Norte",
+     "passageiros": 124460,
+     "gratuitos": 77697,
+     "km": 50263.1,
+     "c": {
+      "ido": 16391,
+      "pcd": 3073,
+      "est": 31697,
+      "pag": 46763,
+      "fun": 1323,
+      "int": 25170,
+      "out": 43
+     }
+    },
+    {
+     "codigo": "0102",
+     "nome": "Vila C Sul",
+     "passageiros": 0,
+     "gratuitos": 0,
+     "km": 0.0,
+     "c": {}
+    },
+    {
+     "codigo": "0103",
+     "nome": "Porto Belo",
+     "passageiros": 50194,
+     "gratuitos": 30105,
+     "km": 17897.2,
+     "c": {
+      "ido": 7529,
+      "pcd": 1509,
+      "est": 9148,
+      "pag": 20089,
+      "fun": 671,
+      "int": 11219,
+      "out": 29
+     }
+    },
+    {
+     "codigo": "0105",
+     "nome": "Novo Horizonte",
+     "passageiros": 32112,
+     "gratuitos": 18319,
+     "km": 17833.9,
+     "c": {
+      "ido": 5415,
+      "est": 5997,
+      "pcd": 943,
+      "pag": 13793,
+      "int": 5872,
+      "fun": 72,
+      "out": 20
+     }
+    },
+    {
+     "codigo": "0110",
+     "nome": "SOHAB - M3",
+     "passageiros": 13811,
+     "gratuitos": 8070,
+     "km": 5186.3,
+     "c": {
+      "int": 3449,
+      "est": 1989,
+      "ido": 2148,
+      "pag": 5741,
+      "pcd": 398,
+      "fun": 84,
+      "out": 2
+     }
+    },
+    {
+     "codigo": "0116",
+     "nome": "Jd. das Flores",
+     "passageiros": 52186,
+     "gratuitos": 30063,
+     "km": 18856.3,
+     "c": {
+      "est": 10215,
+      "ido": 8605,
+      "int": 9494,
+      "pag": 22123,
+      "pcd": 1593,
+      "fun": 139,
+      "out": 17
+     }
+    },
+    {
+     "codigo": "0117",
+     "nome": "Profilurb",
+     "passageiros": 41083,
+     "gratuitos": 23625,
+     "km": 16285.0,
+     "c": {
+      "int": 10183,
+      "est": 5795,
+      "pcd": 994,
+      "pag": 17458,
+      "fun": 166,
+      "ido": 6477,
+      "out": 10
+     }
+    },
+    {
+     "codigo": "0120",
+     "nome": "Parque Nacional",
+     "passageiros": 111537,
+     "gratuitos": 54147,
+     "km": 58263.9,
+     "c": {
+      "int": 27712,
+      "est": 17616,
+      "pag": 57390,
+      "ido": 7162,
+      "pcd": 1544,
+      "out": 20,
+      "fun": 93
+     }
+    },
+    {
+     "codigo": "0200",
+     "nome": "Gleba Guarani",
+     "passageiros": 53042,
+     "gratuitos": 27806,
+     "km": 29565.8,
+     "c": {
+      "est": 9690,
+      "int": 7884,
+      "ido": 7820,
+      "pcd": 2310,
+      "pag": 25236,
+      "fun": 59,
+      "out": 43
+     }
+    },
+    {
+     "codigo": "0205",
+     "nome": "Santa Rita",
+     "passageiros": 6437,
+     "gratuitos": 2194,
+     "km": 4176.8,
+     "c": {
+      "est": 650,
+      "ido": 1023,
+      "int": 129,
+      "pag": 4243,
+      "pcd": 370,
+      "out": 10,
+      "fun": 12
+     }
+    },
+    {
+     "codigo": "0210",
+     "nome": "Linha 210",
+     "passageiros": 6567,
+     "gratuitos": 4114,
+     "km": 6413.4,
+     "c": {
+      "int": 1587,
+      "est": 770,
+      "ido": 1370,
+      "pag": 2453,
+      "pcd": 349,
+      "out": 6,
+      "fun": 32
+     }
+    },
+    {
+     "codigo": "0225",
+     "nome": "Três Lagoas - Centro",
+     "passageiros": 50059,
+     "gratuitos": 23112,
+     "km": 28099.9,
+     "c": {
+      "est": 7406,
+      "int": 6816,
+      "ido": 7311,
+      "pcd": 1474,
+      "pag": 26947,
+      "fun": 80,
+      "out": 25
+     }
+    },
+    {
+     "codigo": "0230",
+     "nome": "Três Lagoas - Ponte",
+     "passageiros": 5659,
+     "gratuitos": 1671,
+     "km": 3390.0,
+     "c": {
+      "est": 566,
+      "ido": 823,
+      "int": 123,
+      "pag": 3988,
+      "pcd": 157,
+      "out": 2
+     }
+    },
+    {
+     "codigo": "0245",
+     "nome": "Três Lagoas - Praia",
+     "passageiros": 52708,
+     "gratuitos": 28791,
+     "km": 26608.6,
+     "c": {
+      "int": 7536,
+      "ido": 9157,
+      "pcd": 1885,
+      "est": 10074,
+      "pag": 23917,
+      "fun": 101,
+      "out": 38
+     }
+    },
+    {
+     "codigo": "0250",
+     "nome": "Três Bandeiras",
+     "passageiros": 21993,
+     "gratuitos": 11926,
+     "km": 20247.1,
+     "c": {
+      "est": 3738,
+      "int": 4293,
+      "ido": 3089,
+      "pag": 10067,
+      "pcd": 685,
+      "out": 49,
+      "fun": 72
+     }
+    },
+    {
+     "codigo": "0310",
+     "nome": "Conjunto Libra",
+     "passageiros": 15815,
+     "gratuitos": 9142,
+     "km": 11239.9,
+     "c": {
+      "ido": 3320,
+      "est": 2799,
+      "pag": 6673,
+      "pcd": 416,
+      "int": 2519,
+      "fun": 78,
+      "out": 10
+     }
+    },
+    {
+     "codigo": "0315",
+     "nome": "Primeiro De Maio",
+     "passageiros": 63740,
+     "gratuitos": 34508,
+     "km": 22712.4,
+     "c": {
+      "ido": 13103,
+      "pcd": 2110,
+      "est": 10438,
+      "pag": 29232,
+      "fun": 257,
+      "int": 8569,
+      "out": 31
+     }
+    },
+    {
+     "codigo": "0320",
+     "nome": "Interbairros",
+     "passageiros": 94741,
+     "gratuitos": 53677,
+     "km": 45589.2,
+     "c": {
+      "ido": 14628,
+      "est": 27369,
+      "pcd": 3027,
+      "pag": 41064,
+      "fun": 647,
+      "int": 7931,
+      "out": 75
+     }
+    },
+    {
+     "codigo": "0325",
+     "nome": "Jardim Guarapuava",
+     "passageiros": 25092,
+     "gratuitos": 15553,
+     "km": 16236.9,
+     "c": {
+      "ido": 5364,
+      "est": 4182,
+      "pag": 9539,
+      "pcd": 726,
+      "fun": 179,
+      "out": 54,
+      "int": 5048
+     }
+    },
+    {
+     "codigo": "0335",
+     "nome": "Morumbi Centro",
+     "passageiros": 50222,
+     "gratuitos": 26383,
+     "km": 18157.6,
+     "c": {
+      "est": 7057,
+      "pag": 23839,
+      "ido": 8137,
+      "pcd": 1429,
+      "fun": 316,
+      "int": 9430,
+      "out": 14
+     }
+    },
+    {
+     "codigo": "0345",
+     "nome": "Lote Grande",
+     "passageiros": 4685,
+     "gratuitos": 2502,
+     "km": 7123.3,
+     "c": {
+      "pag": 2183,
+      "fun": 30,
+      "int": 853,
+      "est": 615,
+      "ido": 815,
+      "pcd": 183,
+      "out": 6
+     }
+    },
+    {
+     "codigo": "0350",
+     "nome": "Linha 350",
+     "passageiros": 5935,
+     "gratuitos": 2424,
+     "km": 2593.1,
+     "c": {
+      "est": 897,
+      "pcd": 171,
+      "pag": 3511,
+      "int": 282,
+      "ido": 1066,
+      "fun": 7,
+      "out": 1
+     }
+    },
+    {
+     "codigo": "0360",
+     "nome": "Portal da Foz",
+     "passageiros": 3163,
+     "gratuitos": 1517,
+     "km": 4039.1,
+     "c": {
+      "est": 516,
+      "pag": 1646,
+      "int": 650,
+      "ido": 271,
+      "pcd": 66,
+      "fun": 14
+     }
+    },
+    {
+     "codigo": "0380",
+     "nome": "Jardim São Roque",
+     "passageiros": 26709,
+     "gratuitos": 17951,
+     "km": 13401.0,
+     "c": {
+      "pag": 8758,
+      "fun": 112,
+      "int": 6086,
+      "est": 6188,
+      "ido": 4845,
+      "pcd": 704,
+      "out": 16
+     }
+    },
+    {
+     "codigo": "070B",
+     "nome": "CIDADE NOVA",
+     "passageiros": 2118,
+     "gratuitos": 2088,
+     "km": 683.9,
+     "c": {
+      "est": 2036,
+      "int": 4,
+      "pcd": 32,
+      "ido": 9,
+      "pag": 30,
+      "fun": 7
+     }
+    },
+    {
+     "codigo": "105B",
+     "nome": "NOVO HORIZONTE",
+     "passageiros": 5494,
+     "gratuitos": 5397,
+     "km": 1265.0,
+     "c": {
+      "int": 16,
+      "est": 5306,
+      "pag": 97,
+      "pcd": 75
+     }
+    },
+    {
+     "codigo": "107B",
+     "nome": "JD. ITAIPU",
+     "passageiros": 3786,
+     "gratuitos": 3731,
+     "km": 392.4,
+     "c": {
+      "est": 3671,
+      "int": 46,
+      "pag": 55,
+      "pcd": 14
+     }
+    },
+    {
+     "codigo": "200B",
+     "nome": "GLEBA GUARANI",
+     "passageiros": 5334,
+     "gratuitos": 5090,
+     "km": 826.8,
+     "c": {
+      "est": 4988,
+      "pag": 244,
+      "int": 43,
+      "fun": 19,
+      "pcd": 13,
+      "ido": 27
+     }
+    },
+    {
+     "codigo": "225A",
+     "nome": "Alimentadora Três Lagoas",
+     "passageiros": 3747,
+     "gratuitos": 2432,
+     "km": 7353.9,
+     "c": {
+      "est": 493,
+      "int": 875,
+      "ido": 910,
+      "pag": 1315,
+      "pcd": 135,
+      "fun": 18,
+      "out": 1
+     }
+    },
+    {
+     "codigo": "245B",
+     "nome": "TRÊS LAGOAS",
+     "passageiros": 2894,
+     "gratuitos": 2794,
+     "km": 1154.0,
+     "c": {
+      "est": 2753,
+      "pcd": 22,
+      "ido": 7,
+      "fun": 3,
+      "pag": 100,
+      "int": 9
+     }
+    },
+    {
+     "codigo": "380B",
+     "nome": "JD. SÃO ROQUE",
+     "passageiros": 1688,
+     "gratuitos": 1594,
+     "km": 497.5,
+     "c": {
+      "est": 1586,
+      "pag": 94,
+      "int": 4,
+      "fun": 4
+     }
+    }
+   ],
+   "dias": [
+    {
+     "data": "2026-07-01",
+     "passageiros": 48953,
+     "gratuitos": 30667,
+     "km": 19916.0,
+     "c": {
+      "int": 8217,
+      "est": 13931,
+      "ido": 6879,
+      "fun": 213,
+      "pag": 18286,
+      "pcd": 1400,
+      "out": 27
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-07-02",
+     "passageiros": 45811,
+     "gratuitos": 28031,
+     "km": 20025.7,
+     "c": {
+      "int": 7634,
+      "est": 12867,
+      "pag": 17780,
+      "ido": 5934,
+      "pcd": 1319,
+      "fun": 251,
+      "out": 26
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-07-03",
+     "passageiros": 46038,
+     "gratuitos": 28088,
+     "km": 20027.1,
+     "c": {
+      "pag": 17950,
+      "ido": 6488,
+      "fun": 228,
+      "est": 12293,
+      "pcd": 1317,
+      "int": 7739,
+      "out": 23
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-07-04",
+     "passageiros": 24482,
+     "gratuitos": 12579,
+     "km": 15872.3,
+     "c": {
+      "int": 4055,
+      "est": 4233,
+      "ido": 3424,
+      "pag": 11903,
+      "fun": 122,
+      "pcd": 724,
+      "out": 21
+     },
+     "v": 71
+    },
+    {
+     "data": "2026-07-05",
+     "passageiros": 9454,
+     "gratuitos": 4611,
+     "km": 8088.6,
+     "c": {
+      "int": 1374,
+      "est": 1816,
+      "pag": 4843,
+      "ido": 1089,
+      "pcd": 282,
+      "out": 7,
+      "fun": 43
+     },
+     "v": 42
+    },
+    {
+     "data": "2026-07-06",
+     "passageiros": 44007,
+     "gratuitos": 26750,
+     "km": 19660.7,
+     "c": {
+      "int": 7635,
+      "est": 11511,
+      "ido": 6243,
+      "pcd": 1132,
+      "pag": 17257,
+      "fun": 201,
+      "out": 28
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-07-07",
+     "passageiros": 47679,
+     "gratuitos": 29151,
+     "km": 19821.3,
+     "c": {
+      "int": 8080,
+      "est": 12283,
+      "ido": 7067,
+      "pcd": 1468,
+      "pag": 18528,
+      "fun": 224,
+      "out": 29
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-07-08",
+     "passageiros": 46950,
+     "gratuitos": 28660,
+     "km": 19588.5,
+     "c": {
+      "est": 12013,
+      "int": 7967,
+      "ido": 7094,
+      "pcd": 1332,
+      "pag": 18290,
+      "fun": 228,
+      "out": 26
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-07-09",
+     "passageiros": 46173,
+     "gratuitos": 27679,
+     "km": 19848.5,
+     "c": {
+      "est": 11277,
+      "int": 7950,
+      "ido": 6719,
+      "pcd": 1469,
+      "pag": 18494,
+      "out": 29,
+      "fun": 235
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-07-10",
+     "passageiros": 39545,
+     "gratuitos": 22480,
+     "km": 19562.5,
+     "c": {
+      "est": 8492,
+      "int": 7025,
+      "ido": 5635,
+      "pag": 17065,
+      "pcd": 1107,
+      "fun": 199,
+      "out": 22
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-07-11",
+     "passageiros": 22999,
+     "gratuitos": 11569,
+     "km": 15620.8,
+     "c": {
+      "est": 3773,
+      "int": 3973,
+      "ido": 3044,
+      "pag": 11430,
+      "pcd": 619,
+      "fun": 145,
+      "out": 15
+     },
+     "v": 76
+    },
+    {
+     "data": "2026-07-12",
+     "passageiros": 9738,
+     "gratuitos": 4621,
+     "km": 8072.9,
+     "c": {
+      "int": 1412,
+      "est": 1638,
+      "ido": 1207,
+      "pag": 5117,
+      "pcd": 313,
+      "fun": 48,
+      "out": 3
+     },
+     "v": 40
+    },
+    {
+     "data": "2026-07-13",
+     "passageiros": 40275,
+     "gratuitos": 22136,
+     "km": 19318.5,
+     "c": {
+      "int": 7434,
+      "ido": 6486,
+      "pcd": 1277,
+      "est": 6730,
+      "pag": 18139,
+      "fun": 182,
+      "out": 27
+     },
+     "v": 92
+    },
+    {
+     "data": "2026-07-14",
+     "passageiros": 40152,
+     "gratuitos": 21895,
+     "km": 19627.2,
+     "c": {
+      "int": 7298,
+      "est": 6818,
+      "pag": 18257,
+      "ido": 6371,
+      "pcd": 1173,
+      "out": 26,
+      "fun": 209
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-07-15",
+     "passageiros": 39573,
+     "gratuitos": 21334,
+     "km": 19205.3,
+     "c": {
+      "int": 7117,
+      "ido": 6096,
+      "est": 6756,
+      "pag": 18239,
+      "pcd": 1161,
+      "fun": 180,
+      "out": 24
+     },
+     "v": 91
+    },
+    {
+     "data": "2026-07-16",
+     "passageiros": 39237,
+     "gratuitos": 21166,
+     "km": 19821.5,
+     "c": {
+      "int": 7145,
+      "est": 6760,
+      "ido": 5921,
+      "pag": 18071,
+      "fun": 198,
+      "pcd": 1129,
+      "out": 13
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-07-17",
+     "passageiros": 38649,
+     "gratuitos": 20927,
+     "km": 19906.5,
+     "c": {
+      "est": 6666,
+      "int": 7081,
+      "ido": 5911,
+      "pag": 17722,
+      "pcd": 1086,
+      "fun": 164,
+      "out": 19
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-07-18",
+     "passageiros": 23940,
+     "gratuitos": 12069,
+     "km": 15731.3,
+     "c": {
+      "int": 4187,
+      "est": 3734,
+      "ido": 3334,
+      "pag": 11871,
+      "pcd": 663,
+      "fun": 137,
+      "out": 14
+     },
+     "v": 72
+    },
+    {
+     "data": "2026-07-19",
+     "passageiros": 9380,
+     "gratuitos": 4569,
+     "km": 8062.5,
+     "c": {
+      "est": 1659,
+      "int": 1520,
+      "ido": 1088,
+      "pag": 4811,
+      "pcd": 260,
+      "fun": 41,
+      "out": 1
+     },
+     "v": 39
+    },
+    {
+     "data": "2026-07-20",
+     "passageiros": 38399,
+     "gratuitos": 20900,
+     "km": 19676.5,
+     "c": {
+      "int": 7042,
+      "est": 6481,
+      "ido": 6110,
+      "pag": 17499,
+      "pcd": 1066,
+      "fun": 181,
+      "out": 20
+     },
+     "v": 92
+    },
+    {
+     "data": "2026-07-21",
+     "passageiros": 38652,
+     "gratuitos": 21078,
+     "km": 20013.3,
+     "c": {
+      "pcd": 1144,
+      "pag": 17574,
+      "fun": 204,
+      "est": 6630,
+      "int": 7100,
+      "ido": 5980,
+      "out": 20
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-07-22",
+     "passageiros": 32183,
+     "gratuitos": 16904,
+     "km": 19998.9,
+     "c": {
+      "int": 5954,
+      "pag": 15279,
+      "est": 5986,
+      "fun": 201,
+      "ido": 3928,
+      "pcd": 818,
+      "out": 17
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-07-23",
+     "passageiros": 40151,
+     "gratuitos": 21892,
+     "km": 19589.2,
+     "c": {
+      "ido": 6213,
+      "pcd": 1223,
+      "pag": 18259,
+      "fun": 201,
+      "est": 6973,
+      "int": 7255,
+      "out": 27
+     },
+     "v": 91
+    },
+    {
+     "data": "2026-07-24",
+     "passageiros": 37310,
+     "gratuitos": 19681,
+     "km": 19658.9,
+     "c": {
+      "est": 6225,
+      "int": 6758,
+      "pag": 17629,
+      "ido": 5377,
+      "pcd": 1095,
+      "out": 18,
+      "fun": 208
+     },
+     "v": 90
+    },
+    {
+     "data": "2026-07-25",
+     "passageiros": 23544,
+     "gratuitos": 11866,
+     "km": 15478.7,
+     "c": {
+      "est": 3749,
+      "int": 4036,
+      "ido": 3282,
+      "pag": 11678,
+      "pcd": 650,
+      "fun": 136,
+      "out": 13
+     },
+     "v": 71
+    },
+    {
+     "data": "2026-07-26",
+     "passageiros": 9900,
+     "gratuitos": 4944,
+     "km": 8094.5,
+     "c": {
+      "est": 1735,
+      "int": 1559,
+      "ido": 1301,
+      "pcd": 309,
+      "pag": 4956,
+      "fun": 35,
+      "out": 5
+     },
+     "v": 41
+    },
+    {
+     "data": "2026-07-27",
+     "passageiros": 45818,
+     "gratuitos": 27801,
+     "km": 19835.6,
+     "c": {
+      "est": 11375,
+      "pag": 18017,
+      "pcd": 1490,
+      "fun": 197,
+      "int": 7956,
+      "ido": 6753,
+      "out": 30
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-07-28",
+     "passageiros": 48280,
+     "gratuitos": 29427,
+     "km": 19835.7,
+     "c": {
+      "est": 12428,
+      "int": 8255,
+      "ido": 6983,
+      "pag": 18853,
+      "pcd": 1523,
+      "fun": 205,
+      "out": 33
+     },
+     "v": 93
+    },
+    {
+     "data": "2026-07-29",
+     "passageiros": 46669,
+     "gratuitos": 28692,
+     "km": 19880.7,
+     "c": {
+      "est": 12524,
+      "pag": 17977,
+      "int": 8009,
+      "out": 31,
+      "pcd": 1424,
+      "ido": 6496,
+      "fun": 208
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-07-30",
+     "passageiros": 46982,
+     "gratuitos": 28834,
+     "km": 19677.3,
+     "c": {
+      "est": 12594,
+      "pag": 18148,
+      "int": 8093,
+      "out": 22,
+      "pcd": 1476,
+      "ido": 6443,
+      "fun": 206
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-07-31",
+     "passageiros": 45992,
+     "gratuitos": 27842,
+     "km": 20040.8,
+     "c": {
+      "est": 11777,
+      "pag": 18150,
+      "int": 7773,
+      "pcd": 1411,
+      "ido": 6628,
+      "fun": 219,
+      "out": 34
+     },
+     "v": 93
+    }
+   ],
+   "detalhe_v": 3
   },
   {
    "id": "2026-08",
@@ -38101,7 +46954,7 @@ window.DADOS = {
    "km": {
     "total": 618471.04,
     "fonte_total": "prestação de contas publicada",
-    "its_produtiva": null,
+    "its_produtiva": 540506.1,
     "limite": 500000,
     "preco_ate": 10.882223,
     "preco_excedente": 9.10691,
@@ -38161,11 +47014,1103 @@ window.DADOS = {
       "quantidade": 5,
       "idade_media": 11.2
      }
-    ]
+    ],
+    "veiculos_rodaram_max": 99,
+    "veiculos_rodaram_media": 82.8
    },
    "notas": [],
-   "linhas": [],
-   "dias": []
+   "linhas": [
+    {
+     "codigo": "0010",
+     "nome": "Cidade Nova",
+     "passageiros": 89480,
+     "gratuitos": 54652,
+     "km": 28316.6,
+     "c": {
+      "est": 24500,
+      "pag": 34828,
+      "pcd": 2881,
+      "fun": 543,
+      "int": 14832,
+      "ido": 11834,
+      "out": 62
+     }
+    },
+    {
+     "codigo": "0040",
+     "nome": "Conjunto C Rodoviária",
+     "passageiros": 29270,
+     "gratuitos": 20051,
+     "km": 17761.0,
+     "c": {
+      "pag": 9219,
+      "int": 4281,
+      "est": 10757,
+      "fun": 105,
+      "ido": 3824,
+      "pcd": 1077,
+      "out": 7
+     }
+    },
+    {
+     "codigo": "0045",
+     "nome": "TTU - Rodoviária",
+     "passageiros": 1323,
+     "gratuitos": 1178,
+     "km": 340.2,
+     "c": {
+      "int": 921,
+      "pag": 145,
+      "ido": 35,
+      "est": 181,
+      "fun": 5,
+      "pcd": 36
+     }
+    },
+    {
+     "codigo": "0050",
+     "nome": "Vila A Via Paraná",
+     "passageiros": 17056,
+     "gratuitos": 11302,
+     "km": 11794.7,
+     "c": {
+      "ido": 1837,
+      "est": 5784,
+      "pag": 5754,
+      "int": 3172,
+      "fun": 31,
+      "pcd": 449,
+      "out": 29
+     }
+    },
+    {
+     "codigo": "0055",
+     "nome": "Vila A via JK",
+     "passageiros": 13645,
+     "gratuitos": 9274,
+     "km": 9244.8,
+     "c": {
+      "int": 2757,
+      "pag": 4371,
+      "est": 4296,
+      "ido": 1829,
+      "pcd": 321,
+      "fun": 60,
+      "out": 11
+     }
+    },
+    {
+     "codigo": "0065",
+     "nome": "Universitária",
+     "passageiros": 25166,
+     "gratuitos": 18709,
+     "km": 15271.6,
+     "c": {
+      "pag": 6457,
+      "est": 11214,
+      "int": 3650,
+      "ido": 2857,
+      "out": 4,
+      "pcd": 967,
+      "fun": 17
+     }
+    },
+    {
+     "codigo": "0070",
+     "nome": "Cidade Nova INSS",
+     "passageiros": 17197,
+     "gratuitos": 11657,
+     "km": 6209.9,
+     "c": {
+      "int": 3416,
+      "est": 4894,
+      "ido": 2471,
+      "pcd": 851,
+      "pag": 5540,
+      "fun": 13,
+      "out": 12
+     }
+    },
+    {
+     "codigo": "0101",
+     "nome": "Vila C Norte",
+     "passageiros": 126635,
+     "gratuitos": 83193,
+     "km": 48078.8,
+     "c": {
+      "int": 25576,
+      "est": 37534,
+      "ido": 15695,
+      "pcd": 3179,
+      "pag": 43442,
+      "fun": 1166,
+      "out": 43
+     }
+    },
+    {
+     "codigo": "0102",
+     "nome": "Vila C Sul",
+     "passageiros": 702,
+     "gratuitos": 436,
+     "km": 84.9,
+     "c": {
+      "int": 112,
+      "est": 215,
+      "ido": 84,
+      "fun": 5,
+      "pcd": 20,
+      "pag": 266
+     }
+    },
+    {
+     "codigo": "0103",
+     "nome": "Porto Belo",
+     "passageiros": 49566,
+     "gratuitos": 31003,
+     "km": 17989.4,
+     "c": {
+      "int": 10536,
+      "est": 10899,
+      "ido": 7463,
+      "pag": 18563,
+      "pcd": 1437,
+      "fun": 654,
+      "out": 14
+     }
+    },
+    {
+     "codigo": "0105",
+     "nome": "Novo Horizonte",
+     "passageiros": 33425,
+     "gratuitos": 20491,
+     "km": 17341.1,
+     "c": {
+      "int": 6332,
+      "est": 7768,
+      "ido": 5367,
+      "pag": 12934,
+      "pcd": 943,
+      "fun": 74,
+      "out": 7
+     }
+    },
+    {
+     "codigo": "0110",
+     "nome": "SOHAB - M3",
+     "passageiros": 13606,
+     "gratuitos": 8135,
+     "km": 5539.6,
+     "c": {
+      "int": 3336,
+      "ido": 2074,
+      "pag": 5471,
+      "est": 2260,
+      "pcd": 404,
+      "fun": 60,
+      "out": 1
+     }
+    },
+    {
+     "codigo": "0116",
+     "nome": "Jd. das Flores",
+     "passageiros": 55572,
+     "gratuitos": 34039,
+     "km": 16546.6,
+     "c": {
+      "pag": 21533,
+      "int": 10205,
+      "est": 13788,
+      "ido": 8309,
+      "pcd": 1567,
+      "fun": 147,
+      "out": 23
+     }
+    },
+    {
+     "codigo": "0117",
+     "nome": "Profilurb",
+     "passageiros": 41135,
+     "gratuitos": 24627,
+     "km": 16014.5,
+     "c": {
+      "int": 10163,
+      "est": 6944,
+      "ido": 6322,
+      "pag": 16508,
+      "pcd": 1008,
+      "fun": 180,
+      "out": 10
+     }
+    },
+    {
+     "codigo": "0120",
+     "nome": "Parque Nacional",
+     "passageiros": 110308,
+     "gratuitos": 56090,
+     "km": 61415.1,
+     "c": {
+      "int": 27858,
+      "est": 19331,
+      "ido": 7232,
+      "pcd": 1568,
+      "pag": 54218,
+      "fun": 77,
+      "out": 24
+     }
+    },
+    {
+     "codigo": "0200",
+     "nome": "Gleba Guarani",
+     "passageiros": 54398,
+     "gratuitos": 30522,
+     "km": 29778.9,
+     "c": {
+      "int": 8475,
+      "est": 11886,
+      "ido": 7590,
+      "pcd": 2474,
+      "pag": 23876,
+      "out": 41,
+      "fun": 56
+     }
+    },
+    {
+     "codigo": "0205",
+     "nome": "Santa Rita",
+     "passageiros": 6001,
+     "gratuitos": 2341,
+     "km": 4012.4,
+     "c": {
+      "int": 189,
+      "ido": 1043,
+      "pcd": 373,
+      "pag": 3660,
+      "est": 728,
+      "out": 4,
+      "fun": 4
+     }
+    },
+    {
+     "codigo": "0210",
+     "nome": "Linha 210",
+     "passageiros": 6820,
+     "gratuitos": 4666,
+     "km": 6106.3,
+     "c": {
+      "int": 1629,
+      "est": 1349,
+      "pag": 2154,
+      "ido": 1244,
+      "pcd": 378,
+      "fun": 60,
+      "out": 6
+     }
+    },
+    {
+     "codigo": "0225",
+     "nome": "Três Lagoas - Centro",
+     "passageiros": 50422,
+     "gratuitos": 24532,
+     "km": 26724.2,
+     "c": {
+      "int": 6996,
+      "est": 8202,
+      "ido": 7551,
+      "pag": 25890,
+      "pcd": 1681,
+      "fun": 63,
+      "out": 39
+     }
+    },
+    {
+     "codigo": "0230",
+     "nome": "Três Lagoas - Ponte",
+     "passageiros": 4884,
+     "gratuitos": 1661,
+     "km": 3254.1,
+     "c": {
+      "int": 128,
+      "est": 612,
+      "ido": 777,
+      "pag": 3223,
+      "pcd": 138,
+      "out": 4,
+      "fun": 2
+     }
+    },
+    {
+     "codigo": "0245",
+     "nome": "Três Lagoas - Praia",
+     "passageiros": 54044,
+     "gratuitos": 32257,
+     "km": 25660.0,
+     "c": {
+      "int": 7608,
+      "est": 13443,
+      "ido": 8903,
+      "pag": 21787,
+      "pcd": 2188,
+      "out": 33,
+      "fun": 82
+     }
+    },
+    {
+     "codigo": "0250",
+     "nome": "Três Bandeiras",
+     "passageiros": 22868,
+     "gratuitos": 12863,
+     "km": 19931.2,
+     "c": {
+      "int": 4389,
+      "est": 4270,
+      "ido": 3259,
+      "pcd": 853,
+      "pag": 10005,
+      "fun": 62,
+      "out": 30
+     }
+    },
+    {
+     "codigo": "0310",
+     "nome": "Conjunto Libra",
+     "passageiros": 16208,
+     "gratuitos": 9696,
+     "km": 10970.3,
+     "c": {
+      "int": 2617,
+      "ido": 3256,
+      "pag": 6512,
+      "est": 3289,
+      "pcd": 443,
+      "fun": 80,
+      "out": 11
+     }
+    },
+    {
+     "codigo": "0315",
+     "nome": "Primeiro De Maio",
+     "passageiros": 65493,
+     "gratuitos": 37205,
+     "km": 21993.4,
+     "c": {
+      "est": 12787,
+      "int": 8989,
+      "ido": 13049,
+      "pcd": 2098,
+      "pag": 28288,
+      "fun": 246,
+      "out": 36
+     }
+    },
+    {
+     "codigo": "0320",
+     "nome": "Interbairros",
+     "passageiros": 105481,
+     "gratuitos": 64824,
+     "km": 45765.0,
+     "c": {
+      "int": 8125,
+      "est": 36750,
+      "ido": 15815,
+      "pcd": 3378,
+      "pag": 40657,
+      "fun": 677,
+      "out": 79
+     }
+    },
+    {
+     "codigo": "0325",
+     "nome": "Jardim Guarapuava",
+     "passageiros": 26807,
+     "gratuitos": 17548,
+     "km": 15909.6,
+     "c": {
+      "est": 5553,
+      "int": 5594,
+      "ido": 5445,
+      "pcd": 727,
+      "pag": 9259,
+      "fun": 179,
+      "out": 50
+     }
+    },
+    {
+     "codigo": "0335",
+     "nome": "Morumbi Centro",
+     "passageiros": 50269,
+     "gratuitos": 27392,
+     "km": 17835.3,
+     "c": {
+      "int": 9595,
+      "est": 8003,
+      "ido": 8046,
+      "pag": 22877,
+      "pcd": 1440,
+      "fun": 288,
+      "out": 20
+     }
+    },
+    {
+     "codigo": "0345",
+     "nome": "Lote Grande",
+     "passageiros": 4639,
+     "gratuitos": 2665,
+     "km": 6999.2,
+     "c": {
+      "pag": 1974,
+      "ido": 771,
+      "pcd": 209,
+      "est": 775,
+      "fun": 41,
+      "int": 851,
+      "out": 18
+     }
+    },
+    {
+     "codigo": "0350",
+     "nome": "Linha 350",
+     "passageiros": 5777,
+     "gratuitos": 2605,
+     "km": 2364.3,
+     "c": {
+      "int": 250,
+      "ido": 1027,
+      "pag": 3172,
+      "est": 1082,
+      "pcd": 240,
+      "fun": 6
+     }
+    },
+    {
+     "codigo": "0360",
+     "nome": "Portal da Foz",
+     "passageiros": 3462,
+     "gratuitos": 1720,
+     "km": 3843.2,
+     "c": {
+      "ido": 284,
+      "pag": 1742,
+      "est": 636,
+      "int": 696,
+      "pcd": 88,
+      "fun": 14,
+      "out": 2
+     }
+    },
+    {
+     "codigo": "0380",
+     "nome": "Jardim São Roque",
+     "passageiros": 27611,
+     "gratuitos": 19426,
+     "km": 13042.1,
+     "c": {
+      "ido": 4838,
+      "pcd": 777,
+      "pag": 8185,
+      "est": 7581,
+      "fun": 155,
+      "int": 6060,
+      "out": 15
+     }
+    },
+    {
+     "codigo": "070B",
+     "nome": "CIDADE NOVA",
+     "passageiros": 4413,
+     "gratuitos": 4262,
+     "km": 1047.4,
+     "c": {
+      "int": 53,
+      "pcd": 52,
+      "est": 4127,
+      "pag": 151,
+      "fun": 7,
+      "ido": 23
+     }
+    },
+    {
+     "codigo": "105B",
+     "nome": "NOVO HORIZONTE",
+     "passageiros": 8933,
+     "gratuitos": 8761,
+     "km": 1648.4,
+     "c": {
+      "pcd": 136,
+      "est": 8537,
+      "int": 88,
+      "pag": 172
+     }
+    },
+    {
+     "codigo": "107B",
+     "nome": "JD. ITAIPU",
+     "passageiros": 6027,
+     "gratuitos": 5935,
+     "km": 583.8,
+     "c": {
+      "int": 97,
+      "est": 5803,
+      "pcd": 35,
+      "pag": 92
+     }
+    },
+    {
+     "codigo": "200B",
+     "nome": "GLEBA GUARANI",
+     "passageiros": 8561,
+     "gratuitos": 8369,
+     "km": 1539.5,
+     "c": {
+      "est": 8284,
+      "pag": 192,
+      "ido": 2,
+      "int": 47,
+      "pcd": 17,
+      "fun": 19
+     }
+    },
+    {
+     "codigo": "225A",
+     "nome": "Alimentadora Três Lagoas",
+     "passageiros": 3021,
+     "gratuitos": 2191,
+     "km": 6797.8,
+     "c": {
+      "int": 767,
+      "ido": 748,
+      "pag": 830,
+      "pcd": 118,
+      "est": 531,
+      "fun": 23,
+      "out": 4
+     }
+    },
+    {
+     "codigo": "245B",
+     "nome": "TRÊS LAGOAS",
+     "passageiros": 5225,
+     "gratuitos": 5065,
+     "km": 1779.2,
+     "c": {
+      "est": 5010,
+      "pcd": 23,
+      "pag": 160,
+      "ido": 5,
+      "int": 27
+     }
+    },
+    {
+     "codigo": "380B",
+     "nome": "JD. SÃO ROQUE",
+     "passageiros": 2728,
+     "gratuitos": 2584,
+     "km": 971.7,
+     "c": {
+      "pag": 144,
+      "est": 2583,
+      "fun": 1
+     }
+    }
+   ],
+   "dias": [
+    {
+     "data": "2026-08-01",
+     "passageiros": 23915,
+     "gratuitos": 12338,
+     "km": 15853.2,
+     "c": {
+      "est": 3830,
+      "pag": 11577,
+      "pcd": 711,
+      "fun": 137,
+      "int": 4212,
+      "ido": 3442,
+      "out": 6
+     },
+     "v": 76
+    },
+    {
+     "data": "2026-08-02",
+     "passageiros": 9435,
+     "gratuitos": 4732,
+     "km": 8151.8,
+     "c": {
+      "int": 1501,
+      "est": 1695,
+      "pag": 4703,
+      "ido": 1204,
+      "pcd": 286,
+      "fun": 42,
+      "out": 4
+     },
+     "v": 42
+    },
+    {
+     "data": "2026-08-03",
+     "passageiros": 47965,
+     "gratuitos": 29618,
+     "km": 20207.5,
+     "c": {
+      "int": 8371,
+      "est": 12632,
+      "ido": 6978,
+      "pcd": 1407,
+      "pag": 18347,
+      "out": 30,
+      "fun": 200
+     },
+     "v": 92
+    },
+    {
+     "data": "2026-08-04",
+     "passageiros": 49929,
+     "gratuitos": 31392,
+     "km": 19995.5,
+     "c": {
+      "int": 8653,
+      "est": 13618,
+      "ido": 7240,
+      "pag": 18537,
+      "pcd": 1628,
+      "fun": 218,
+      "out": 35
+     },
+     "v": 91
+    },
+    {
+     "data": "2026-08-05",
+     "passageiros": 49316,
+     "gratuitos": 30940,
+     "km": 19959.9,
+     "c": {
+      "est": 13461,
+      "int": 8499,
+      "ido": 7234,
+      "pag": 18376,
+      "pcd": 1513,
+      "out": 25,
+      "fun": 208
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-08-06",
+     "passageiros": 44916,
+     "gratuitos": 27315,
+     "km": 20170.0,
+     "c": {
+      "pag": 17601,
+      "pcd": 1367,
+      "fun": 199,
+      "est": 11902,
+      "int": 7922,
+      "ido": 5896,
+      "out": 29
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-08-07",
+     "passageiros": 47268,
+     "gratuitos": 29090,
+     "km": 20175.0,
+     "c": {
+      "int": 8023,
+      "est": 11948,
+      "pag": 18178,
+      "fun": 211,
+      "pcd": 1499,
+      "ido": 7378,
+      "out": 31
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-08-08",
+     "passageiros": 23513,
+     "gratuitos": 12039,
+     "km": 15835.4,
+     "c": {
+      "est": 3818,
+      "int": 4047,
+      "ido": 3406,
+      "pag": 11474,
+      "pcd": 608,
+      "fun": 145,
+      "out": 15
+     },
+     "v": 74
+    },
+    {
+     "data": "2026-08-09",
+     "passageiros": 9171,
+     "gratuitos": 4399,
+     "km": 8251.6,
+     "c": {
+      "pag": 4772,
+      "pcd": 284,
+      "est": 1467,
+      "int": 1396,
+      "ido": 1209,
+      "fun": 37,
+      "out": 6
+     },
+     "v": 38
+    },
+    {
+     "data": "2026-08-10",
+     "passageiros": 48361,
+     "gratuitos": 30146,
+     "km": 19897.6,
+     "c": {
+      "ido": 7373,
+      "int": 8328,
+      "pag": 18215,
+      "pcd": 1422,
+      "est": 12789,
+      "fun": 202,
+      "out": 32
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-08-11",
+     "passageiros": 48297,
+     "gratuitos": 30076,
+     "km": 20064.2,
+     "c": {
+      "int": 8319,
+      "est": 13138,
+      "ido": 6871,
+      "pcd": 1501,
+      "pag": 18221,
+      "fun": 220,
+      "out": 27
+     },
+     "v": 99
+    },
+    {
+     "data": "2026-08-12",
+     "passageiros": 49278,
+     "gratuitos": 30757,
+     "km": 19941.6,
+     "c": {
+      "int": 8489,
+      "est": 13794,
+      "ido": 6783,
+      "pcd": 1462,
+      "pag": 18521,
+      "fun": 208,
+      "out": 21
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-08-13",
+     "passageiros": 46962,
+     "gratuitos": 29236,
+     "km": 20106.3,
+     "c": {
+      "pcd": 1466,
+      "ido": 6104,
+      "est": 13273,
+      "pag": 17726,
+      "int": 8137,
+      "fun": 224,
+      "out": 32
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-08-14",
+     "passageiros": 45592,
+     "gratuitos": 27834,
+     "km": 19711.0,
+     "c": {
+      "int": 7811,
+      "pag": 17758,
+      "ido": 6243,
+      "pcd": 1328,
+      "est": 12231,
+      "fun": 197,
+      "out": 24
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-08-15",
+     "passageiros": 24229,
+     "gratuitos": 12548,
+     "km": 15493.5,
+     "c": {
+      "est": 3999,
+      "pag": 11681,
+      "int": 4145,
+      "ido": 3572,
+      "pcd": 683,
+      "fun": 138,
+      "out": 11
+     },
+     "v": 78
+    },
+    {
+     "data": "2026-08-16",
+     "passageiros": 9572,
+     "gratuitos": 4674,
+     "km": 8205.8,
+     "c": {
+      "int": 1487,
+      "est": 1584,
+      "pag": 4898,
+      "ido": 1300,
+      "pcd": 261,
+      "fun": 40,
+      "out": 2
+     },
+     "v": 41
+    },
+    {
+     "data": "2026-08-17",
+     "passageiros": 49134,
+     "gratuitos": 31411,
+     "km": 19681.5,
+     "c": {
+      "est": 14571,
+      "pag": 17723,
+      "ido": 6671,
+      "fun": 199,
+      "pcd": 1452,
+      "int": 8494,
+      "out": 24
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-08-18",
+     "passageiros": 49682,
+     "gratuitos": 31569,
+     "km": 19761.8,
+     "c": {
+      "est": 14622,
+      "int": 8524,
+      "ido": 6703,
+      "pag": 18113,
+      "pcd": 1486,
+      "fun": 209,
+      "out": 25
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-08-19",
+     "passageiros": 48914,
+     "gratuitos": 30999,
+     "km": 20172.9,
+     "c": {
+      "int": 8338,
+      "est": 14616,
+      "pag": 17915,
+      "ido": 6388,
+      "pcd": 1442,
+      "fun": 197,
+      "out": 18
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-08-20",
+     "passageiros": 45198,
+     "gratuitos": 28215,
+     "km": 20044.6,
+     "c": {
+      "est": 13648,
+      "int": 7771,
+      "ido": 5383,
+      "pcd": 1166,
+      "pag": 16983,
+      "fun": 224,
+      "out": 23
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-08-21",
+     "passageiros": 46340,
+     "gratuitos": 28753,
+     "km": 20023.8,
+     "c": {
+      "int": 7752,
+      "est": 13294,
+      "pag": 17587,
+      "fun": 218,
+      "out": 17,
+      "pcd": 1330,
+      "ido": 6142
+     },
+     "v": 98
+    },
+    {
+     "data": "2026-08-22",
+     "passageiros": 23718,
+     "gratuitos": 12695,
+     "km": 15355.8,
+     "c": {
+      "int": 4082,
+      "est": 4502,
+      "ido": 3361,
+      "pcd": 621,
+      "pag": 11023,
+      "out": 11,
+      "fun": 118
+     },
+     "v": 70
+    },
+    {
+     "data": "2026-08-23",
+     "passageiros": 8900,
+     "gratuitos": 4540,
+     "km": 7523.7,
+     "c": {
+      "est": 1552,
+      "int": 1382,
+      "ido": 1270,
+      "pcd": 283,
+      "pag": 4360,
+      "fun": 46,
+      "out": 7
+     },
+     "v": 42
+    },
+    {
+     "data": "2026-08-24",
+     "passageiros": 48351,
+     "gratuitos": 30728,
+     "km": 20010.2,
+     "c": {
+      "int": 8267,
+      "est": 14459,
+      "ido": 6396,
+      "pcd": 1372,
+      "pag": 17623,
+      "fun": 204,
+      "out": 30
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-08-25",
+     "passageiros": 49955,
+     "gratuitos": 32037,
+     "km": 20086.4,
+     "c": {
+      "ido": 6655,
+      "pcd": 1541,
+      "est": 14979,
+      "pag": 17918,
+      "fun": 211,
+      "int": 8628,
+      "out": 23
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-08-26",
+     "passageiros": 49763,
+     "gratuitos": 31800,
+     "km": 20140.4,
+     "c": {
+      "int": 8378,
+      "ido": 6711,
+      "pag": 17963,
+      "pcd": 1449,
+      "est": 15027,
+      "fun": 210,
+      "out": 25
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-08-27",
+     "passageiros": 49541,
+     "gratuitos": 31704,
+     "km": 20312.2,
+     "c": {
+      "int": 8604,
+      "est": 14846,
+      "pag": 17837,
+      "ido": 6531,
+      "fun": 185,
+      "pcd": 1503,
+      "out": 35
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-08-28",
+     "passageiros": 47210,
+     "gratuitos": 29742,
+     "km": 20608.4,
+     "c": {
+      "est": 13546,
+      "int": 8117,
+      "ido": 6483,
+      "pcd": 1370,
+      "pag": 17468,
+      "fun": 200,
+      "out": 26
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-08-29",
+     "passageiros": 23711,
+     "gratuitos": 12674,
+     "km": 16095.1,
+     "c": {
+      "fun": 120,
+      "est": 4307,
+      "pag": 11037,
+      "int": 4053,
+      "out": 15,
+      "pcd": 710,
+      "ido": 3469
+     },
+     "v": 76
+    },
+    {
+     "data": "2026-08-30",
+     "passageiros": 9497,
+     "gratuitos": 4964,
+     "km": 8294.4,
+     "c": {
+      "est": 1774,
+      "pag": 4533,
+      "int": 1535,
+      "pcd": 297,
+      "ido": 1301,
+      "fun": 48,
+      "out": 9
+     },
+     "v": 40
+    },
+    {
+     "data": "2026-08-31",
+     "passageiros": 40545,
+     "gratuitos": 24962,
+     "km": 20374.8,
+     "c": {
+      "pcd": 1126,
+      "ido": 5212,
+      "est": 11264,
+      "pag": 15583,
+      "int": 7152,
+      "fun": 187,
+      "out": 21
+     },
+     "v": 93
+    }
+   ],
+   "detalhe_v": 3
   },
   {
    "id": "2026-09",
@@ -38186,7 +48131,7 @@ window.DADOS = {
    "km": {
     "total": 610384.85,
     "fonte_total": "medição do contrato",
-    "its_produtiva": null,
+    "its_produtiva": 538993.2,
     "limite": 500000,
     "preco_ate": 11.0870953,
     "preco_excedente": 9.369481,
@@ -38241,10 +48186,1086 @@ window.DADOS = {
       "quantidade": 5,
       "idade_media": 11.2
      }
-    ]
+    ],
+    "veiculos_rodaram_max": 99,
+    "veiculos_rodaram_media": 83.6
    },
-   "linhas": [],
-   "dias": []
+   "linhas": [
+    {
+     "codigo": "0010",
+     "nome": "Cidade Nova",
+     "passageiros": 88656,
+     "gratuitos": 55714,
+     "km": 28296.5,
+     "c": {
+      "est": 25690,
+      "int": 14771,
+      "ido": 11724,
+      "pag": 32942,
+      "pcd": 2903,
+      "fun": 562,
+      "out": 64
+     }
+    },
+    {
+     "codigo": "0040",
+     "nome": "Conjunto C Rodoviária",
+     "passageiros": 29283,
+     "gratuitos": 20514,
+     "km": 17832.9,
+     "c": {
+      "int": 4269,
+      "est": 11430,
+      "ido": 3751,
+      "pcd": 962,
+      "pag": 8769,
+      "fun": 92,
+      "out": 10
+     }
+    },
+    {
+     "codigo": "0045",
+     "nome": "TTU - Rodoviária",
+     "passageiros": 2009,
+     "gratuitos": 1698,
+     "km": 341.2,
+     "c": {
+      "pcd": 41,
+      "pag": 311,
+      "int": 978,
+      "est": 598,
+      "ido": 76,
+      "fun": 5
+     }
+    },
+    {
+     "codigo": "0050",
+     "nome": "Vila A Via Paraná",
+     "passageiros": 16431,
+     "gratuitos": 10854,
+     "km": 11317.0,
+     "c": {
+      "est": 5374,
+      "int": 3231,
+      "ido": 1782,
+      "pcd": 424,
+      "pag": 5577,
+      "fun": 28,
+      "out": 15
+     }
+    },
+    {
+     "codigo": "0055",
+     "nome": "Vila A via JK",
+     "passageiros": 13055,
+     "gratuitos": 8871,
+     "km": 9185.5,
+     "c": {
+      "est": 4184,
+      "int": 2566,
+      "ido": 1716,
+      "pag": 4184,
+      "pcd": 353,
+      "out": 5,
+      "fun": 47
+     }
+    },
+    {
+     "codigo": "0065",
+     "nome": "Universitária",
+     "passageiros": 25809,
+     "gratuitos": 19501,
+     "km": 15770.2,
+     "c": {
+      "est": 12038,
+      "int": 3575,
+      "ido": 2946,
+      "pcd": 917,
+      "pag": 6308,
+      "out": 10,
+      "fun": 15
+     }
+    },
+    {
+     "codigo": "0070",
+     "nome": "Cidade Nova INSS",
+     "passageiros": 15653,
+     "gratuitos": 10384,
+     "km": 6138.0,
+     "c": {
+      "est": 4283,
+      "int": 2923,
+      "ido": 2334,
+      "pcd": 819,
+      "pag": 5269,
+      "fun": 9,
+      "out": 16
+     }
+    },
+    {
+     "codigo": "0101",
+     "nome": "Vila C Norte",
+     "passageiros": 126455,
+     "gratuitos": 83948,
+     "km": 47795.5,
+     "c": {
+      "ido": 15876,
+      "est": 39068,
+      "pag": 42507,
+      "pcd": 2888,
+      "fun": 1149,
+      "int": 24927,
+      "out": 40
+     }
+    },
+    {
+     "codigo": "0102",
+     "nome": "Vila C Sul",
+     "passageiros": 146,
+     "gratuitos": 107,
+     "km": 55.9,
+     "c": {
+      "int": 56,
+      "est": 32,
+      "ido": 15,
+      "pag": 39,
+      "pcd": 4
+     }
+    },
+    {
+     "codigo": "0103",
+     "nome": "Porto Belo",
+     "passageiros": 48195,
+     "gratuitos": 30429,
+     "km": 18210.1,
+     "c": {
+      "ido": 7116,
+      "est": 10679,
+      "pcd": 1354,
+      "pag": 17766,
+      "fun": 615,
+      "int": 10597,
+      "out": 68
+     }
+    },
+    {
+     "codigo": "0105",
+     "nome": "Novo Horizonte",
+     "passageiros": 30912,
+     "gratuitos": 19023,
+     "km": 17190.2,
+     "c": {
+      "pag": 11889,
+      "ido": 5115,
+      "est": 6655,
+      "pcd": 891,
+      "fun": 69,
+      "int": 6275,
+      "out": 18
+     }
+    },
+    {
+     "codigo": "0110",
+     "nome": "SOHAB - M3",
+     "passageiros": 13248,
+     "gratuitos": 7756,
+     "km": 5207.9,
+     "c": {
+      "ido": 1931,
+      "int": 3260,
+      "est": 2147,
+      "pag": 5492,
+      "pcd": 349,
+      "fun": 68,
+      "out": 1
+     }
+    },
+    {
+     "codigo": "0116",
+     "nome": "Jd. das Flores",
+     "passageiros": 53821,
+     "gratuitos": 33079,
+     "km": 18745.1,
+     "c": {
+      "est": 13258,
+      "int": 10165,
+      "ido": 8034,
+      "pcd": 1451,
+      "pag": 20742,
+      "fun": 149,
+      "out": 22
+     }
+    },
+    {
+     "codigo": "0117",
+     "nome": "Profilurb",
+     "passageiros": 39602,
+     "gratuitos": 23885,
+     "km": 15291.0,
+     "c": {
+      "int": 9794,
+      "ido": 6321,
+      "pag": 15717,
+      "pcd": 905,
+      "fun": 165,
+      "est": 6694,
+      "out": 6
+     }
+    },
+    {
+     "codigo": "0120",
+     "nome": "Parque Nacional",
+     "passageiros": 105494,
+     "gratuitos": 54325,
+     "km": 60463.4,
+     "c": {
+      "pag": 51169,
+      "int": 26845,
+      "ido": 7001,
+      "est": 18776,
+      "pcd": 1607,
+      "fun": 72,
+      "out": 24
+     }
+    },
+    {
+     "codigo": "0200",
+     "nome": "Gleba Guarani",
+     "passageiros": 52888,
+     "gratuitos": 29585,
+     "km": 30017.8,
+     "c": {
+      "int": 8114,
+      "est": 11276,
+      "pag": 23303,
+      "out": 53,
+      "ido": 7586,
+      "pcd": 2467,
+      "fun": 89
+     }
+    },
+    {
+     "codigo": "0205",
+     "nome": "Santa Rita",
+     "passageiros": 6144,
+     "gratuitos": 2279,
+     "km": 4085.6,
+     "c": {
+      "int": 176,
+      "pcd": 336,
+      "pag": 3865,
+      "out": 2,
+      "ido": 993,
+      "est": 767,
+      "fun": 5
+     }
+    },
+    {
+     "codigo": "0210",
+     "nome": "Linha 210",
+     "passageiros": 6690,
+     "gratuitos": 4519,
+     "km": 5994.0,
+     "c": {
+      "int": 1699,
+      "est": 1086,
+      "pag": 2171,
+      "pcd": 345,
+      "ido": 1356,
+      "out": 3,
+      "fun": 30
+     }
+    },
+    {
+     "codigo": "0225",
+     "nome": "Três Lagoas - Centro",
+     "passageiros": 48210,
+     "gratuitos": 23660,
+     "km": 27252.6,
+     "c": {
+      "int": 6746,
+      "est": 7904,
+      "pcd": 1435,
+      "pag": 24550,
+      "fun": 89,
+      "out": 29,
+      "ido": 7457
+     }
+    },
+    {
+     "codigo": "0230",
+     "nome": "Três Lagoas - Ponte",
+     "passageiros": 4680,
+     "gratuitos": 1655,
+     "km": 3382.9,
+     "c": {
+      "int": 137,
+      "est": 648,
+      "pag": 3025,
+      "ido": 737,
+      "pcd": 129,
+      "out": 3,
+      "fun": 1
+     }
+    },
+    {
+     "codigo": "0245",
+     "nome": "Três Lagoas - Praia",
+     "passageiros": 53683,
+     "gratuitos": 32524,
+     "km": 25589.4,
+     "c": {
+      "int": 7548,
+      "est": 13787,
+      "pag": 21159,
+      "pcd": 2029,
+      "ido": 9050,
+      "fun": 86,
+      "out": 24
+     }
+    },
+    {
+     "codigo": "0250",
+     "nome": "Três Bandeiras",
+     "passageiros": 21889,
+     "gratuitos": 12333,
+     "km": 19085.2,
+     "c": {
+      "int": 4322,
+      "est": 3989,
+      "pag": 9556,
+      "out": 37,
+      "ido": 3168,
+      "pcd": 725,
+      "fun": 92
+     }
+    },
+    {
+     "codigo": "0310",
+     "nome": "Conjunto Libra",
+     "passageiros": 15210,
+     "gratuitos": 9191,
+     "km": 11201.6,
+     "c": {
+      "int": 2437,
+      "est": 2988,
+      "pag": 6019,
+      "ido": 3272,
+      "fun": 92,
+      "pcd": 398,
+      "out": 4
+     }
+    },
+    {
+     "codigo": "0315",
+     "nome": "Primeiro De Maio",
+     "passageiros": 62264,
+     "gratuitos": 35490,
+     "km": 21404.7,
+     "c": {
+      "int": 8509,
+      "est": 11653,
+      "ido": 13060,
+      "pcd": 2012,
+      "pag": 26774,
+      "fun": 230,
+      "out": 26
+     }
+    },
+    {
+     "codigo": "0320",
+     "nome": "Interbairros",
+     "passageiros": 103567,
+     "gratuitos": 66190,
+     "km": 46538.1,
+     "c": {
+      "int": 8447,
+      "est": 38341,
+      "ido": 15389,
+      "pcd": 3345,
+      "pag": 37377,
+      "fun": 590,
+      "out": 78
+     }
+    },
+    {
+     "codigo": "0325",
+     "nome": "Jardim Guarapuava",
+     "passageiros": 25772,
+     "gratuitos": 17100,
+     "km": 15162.7,
+     "c": {
+      "int": 5068,
+      "est": 5507,
+      "ido": 5528,
+      "pag": 8672,
+      "pcd": 748,
+      "fun": 195,
+      "out": 54
+     }
+    },
+    {
+     "codigo": "0335",
+     "nome": "Morumbi Centro",
+     "passageiros": 48993,
+     "gratuitos": 27148,
+     "km": 17697.5,
+     "c": {
+      "int": 9874,
+      "est": 7562,
+      "ido": 7926,
+      "pcd": 1497,
+      "pag": 21845,
+      "fun": 283,
+      "out": 6
+     }
+    },
+    {
+     "codigo": "0345",
+     "nome": "Lote Grande",
+     "passageiros": 4625,
+     "gratuitos": 2559,
+     "km": 6378.0,
+     "c": {
+      "est": 746,
+      "int": 851,
+      "ido": 769,
+      "pag": 2066,
+      "pcd": 151,
+      "fun": 25,
+      "out": 17
+     }
+    },
+    {
+     "codigo": "0350",
+     "nome": "Linha 350",
+     "passageiros": 5719,
+     "gratuitos": 2635,
+     "km": 2827.5,
+     "c": {
+      "est": 1023,
+      "int": 321,
+      "ido": 1042,
+      "pag": 3084,
+      "pcd": 243,
+      "out": 1,
+      "fun": 5
+     }
+    },
+    {
+     "codigo": "0360",
+     "nome": "Portal da Foz",
+     "passageiros": 3486,
+     "gratuitos": 1700,
+     "km": 3752.4,
+     "c": {
+      "int": 686,
+      "pcd": 74,
+      "pag": 1786,
+      "est": 652,
+      "ido": 267,
+      "fun": 21
+     }
+    },
+    {
+     "codigo": "0380",
+     "nome": "Jardim São Roque",
+     "passageiros": 26492,
+     "gratuitos": 18430,
+     "km": 12394.1,
+     "c": {
+      "int": 5904,
+      "est": 6893,
+      "ido": 4746,
+      "pcd": 746,
+      "pag": 8062,
+      "fun": 124,
+      "out": 17
+     }
+    },
+    {
+     "codigo": "070B",
+     "nome": "CIDADE NOVA",
+     "passageiros": 4199,
+     "gratuitos": 4109,
+     "km": 972.1,
+     "c": {
+      "est": 4007,
+      "pag": 90,
+      "fun": 13,
+      "pcd": 46,
+      "int": 43
+     }
+    },
+    {
+     "codigo": "105B",
+     "nome": "NOVO HORIZONTE",
+     "passageiros": 9616,
+     "gratuitos": 9455,
+     "km": 1863.3,
+     "c": {
+      "pcd": 118,
+      "est": 9239,
+      "pag": 161,
+      "int": 98
+     }
+    },
+    {
+     "codigo": "107B",
+     "nome": "JD. ITAIPU",
+     "passageiros": 5969,
+     "gratuitos": 5895,
+     "km": 636.3,
+     "c": {
+      "est": 5811,
+      "pcd": 37,
+      "int": 47,
+      "pag": 74
+     }
+    },
+    {
+     "codigo": "200B",
+     "nome": "GLEBA GUARANI",
+     "passageiros": 8116,
+     "gratuitos": 7962,
+     "km": 1403.1,
+     "c": {
+      "pag": 154,
+      "est": 7909,
+      "pcd": 5,
+      "int": 34,
+      "fun": 14
+     }
+    },
+    {
+     "codigo": "225A",
+     "nome": "Alimentadora Três Lagoas",
+     "passageiros": 3084,
+     "gratuitos": 2181,
+     "km": 6767.2,
+     "c": {
+      "ido": 776,
+      "pcd": 126,
+      "pag": 903,
+      "est": 508,
+      "int": 754,
+      "fun": 10,
+      "out": 7
+     }
+    },
+    {
+     "codigo": "245B",
+     "nome": "TRÊS LAGOAS",
+     "passageiros": 4981,
+     "gratuitos": 4802,
+     "km": 1710.0,
+     "c": {
+      "pcd": 20,
+      "est": 4751,
+      "int": 28,
+      "pag": 179,
+      "fun": 2,
+      "ido": 1
+     }
+    },
+    {
+     "codigo": "380B",
+     "nome": "JD. SÃO ROQUE",
+     "passageiros": 2813,
+     "gratuitos": 2736,
+     "km": 1036.7,
+     "c": {
+      "est": 2732,
+      "pag": 77,
+      "pcd": 1,
+      "int": 2,
+      "ido": 1
+     }
+    }
+   ],
+   "dias": [
+    {
+     "data": "2026-09-01",
+     "passageiros": 50463,
+     "gratuitos": 32502,
+     "km": 20479.5,
+     "c": {
+      "est": 14886,
+      "int": 8606,
+      "ido": 7237,
+      "pag": 17961,
+      "pcd": 1519,
+      "fun": 224,
+      "out": 30
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-09-02",
+     "passageiros": 49756,
+     "gratuitos": 31766,
+     "km": 20696.9,
+     "c": {
+      "int": 8471,
+      "est": 14506,
+      "ido": 7041,
+      "pcd": 1518,
+      "pag": 17990,
+      "fun": 206,
+      "out": 24
+     },
+     "v": 98
+    },
+    {
+     "data": "2026-09-03",
+     "passageiros": 49278,
+     "gratuitos": 31731,
+     "km": 20791.0,
+     "c": {
+      "int": 8537,
+      "est": 14381,
+      "pag": 17547,
+      "ido": 7077,
+      "pcd": 1494,
+      "fun": 212,
+      "out": 30
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-09-04",
+     "passageiros": 45955,
+     "gratuitos": 28637,
+     "km": 20720.3,
+     "c": {
+      "int": 7935,
+      "est": 12304,
+      "ido": 6831,
+      "pag": 17318,
+      "pcd": 1323,
+      "fun": 201,
+      "out": 43
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-09-05",
+     "passageiros": 24081,
+     "gratuitos": 12757,
+     "km": 15891.4,
+     "c": {
+      "pag": 11324,
+      "int": 4124,
+      "ido": 3678,
+      "pcd": 669,
+      "est": 4136,
+      "fun": 134,
+      "out": 16
+     },
+     "v": 74
+    },
+    {
+     "data": "2026-09-06",
+     "passageiros": 9457,
+     "gratuitos": 4781,
+     "km": 8113.8,
+     "c": {
+      "pcd": 280,
+      "pag": 4676,
+      "fun": 49,
+      "est": 1799,
+      "ido": 1308,
+      "int": 1340,
+      "out": 5
+     },
+     "v": 40
+    },
+    {
+     "data": "2026-09-07",
+     "passageiros": 14781,
+     "gratuitos": 7647,
+     "km": 9118.7,
+     "c": {
+      "out": 8,
+      "pag": 7134,
+      "pcd": 441,
+      "est": 2325,
+      "fun": 106,
+      "int": 2495,
+      "ido": 2272
+     },
+     "v": 39
+    },
+    {
+     "data": "2026-09-08",
+     "passageiros": 51259,
+     "gratuitos": 33030,
+     "km": 20504.9,
+     "c": {
+      "est": 13773,
+      "int": 8956,
+      "ido": 8477,
+      "pcd": 1593,
+      "pag": 18229,
+      "fun": 193,
+      "out": 38
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-09-09",
+     "passageiros": 47166,
+     "gratuitos": 29785,
+     "km": 20656.3,
+     "c": {
+      "ido": 6733,
+      "est": 13325,
+      "pag": 17381,
+      "pcd": 1330,
+      "fun": 190,
+      "int": 8185,
+      "out": 22
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-09-10",
+     "passageiros": 42618,
+     "gratuitos": 26233,
+     "km": 20727.8,
+     "c": {
+      "est": 12109,
+      "int": 7495,
+      "ido": 5330,
+      "pcd": 1079,
+      "pag": 16385,
+      "fun": 201,
+      "out": 19
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-09-11",
+     "passageiros": 43547,
+     "gratuitos": 26526,
+     "km": 20593.9,
+     "c": {
+      "int": 7384,
+      "est": 11716,
+      "ido": 5994,
+      "pcd": 1213,
+      "pag": 17021,
+      "out": 28,
+      "fun": 191
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-09-12",
+     "passageiros": 24106,
+     "gratuitos": 12756,
+     "km": 15902.1,
+     "c": {
+      "int": 4184,
+      "est": 4201,
+      "pag": 11350,
+      "pcd": 743,
+      "ido": 3501,
+      "out": 7,
+      "fun": 120
+     },
+     "v": 75
+    },
+    {
+     "data": "2026-09-13",
+     "passageiros": 8993,
+     "gratuitos": 4529,
+     "km": 8174.7,
+     "c": {
+      "est": 1577,
+      "pag": 4464,
+      "int": 1465,
+      "pcd": 263,
+      "fun": 42,
+      "ido": 1177,
+      "out": 5
+     },
+     "v": 43
+    },
+    {
+     "data": "2026-09-14",
+     "passageiros": 48561,
+     "gratuitos": 31072,
+     "km": 20451.1,
+     "c": {
+      "ido": 6879,
+      "int": 8440,
+      "pcd": 1469,
+      "est": 14065,
+      "pag": 17489,
+      "fun": 197,
+      "out": 22
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-09-15",
+     "passageiros": 49522,
+     "gratuitos": 31565,
+     "km": 20593.1,
+     "c": {
+      "int": 8476,
+      "est": 14739,
+      "ido": 6680,
+      "pcd": 1444,
+      "pag": 17957,
+      "fun": 195,
+      "out": 31
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-09-16",
+     "passageiros": 48955,
+     "gratuitos": 31302,
+     "km": 20684.8,
+     "c": {
+      "est": 14498,
+      "pag": 17653,
+      "ido": 6802,
+      "pcd": 1383,
+      "fun": 204,
+      "out": 32,
+      "int": 8383
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-09-17",
+     "passageiros": 47634,
+     "gratuitos": 30118,
+     "km": 20451.7,
+     "c": {
+      "est": 13874,
+      "pag": 17516,
+      "fun": 201,
+      "int": 8261,
+      "ido": 6374,
+      "out": 34,
+      "pcd": 1374
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-09-18",
+     "passageiros": 45800,
+     "gratuitos": 28433,
+     "km": 20679.9,
+     "c": {
+      "est": 12729,
+      "pag": 17367,
+      "fun": 211,
+      "pcd": 1261,
+      "int": 7900,
+      "ido": 6305,
+      "out": 27
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-09-19",
+     "passageiros": 20326,
+     "gratuitos": 10488,
+     "km": 16202.4,
+     "c": {
+      "int": 3623,
+      "ido": 2612,
+      "est": 3601,
+      "pcd": 505,
+      "pag": 9838,
+      "fun": 135,
+      "out": 12
+     },
+     "v": 76
+    },
+    {
+     "data": "2026-09-20",
+     "passageiros": 9027,
+     "gratuitos": 4626,
+     "km": 8119.4,
+     "c": {
+      "est": 1651,
+      "int": 1396,
+      "ido": 1254,
+      "pag": 4401,
+      "pcd": 291,
+      "fun": 32,
+      "out": 2
+     },
+     "v": 38
+    },
+    {
+     "data": "2026-09-21",
+     "passageiros": 45918,
+     "gratuitos": 29152,
+     "km": 20347.3,
+     "c": {
+      "int": 8034,
+      "ido": 6360,
+      "pcd": 1292,
+      "est": 13257,
+      "pag": 16766,
+      "fun": 192,
+      "out": 17
+     },
+     "v": 96
+    },
+    {
+     "data": "2026-09-22",
+     "passageiros": 47290,
+     "gratuitos": 29923,
+     "km": 20664.2,
+     "c": {
+      "est": 13827,
+      "pcd": 1388,
+      "fun": 214,
+      "pag": 17367,
+      "int": 8222,
+      "ido": 6240,
+      "out": 32
+     },
+     "v": 94
+    },
+    {
+     "data": "2026-09-23",
+     "passageiros": 48036,
+     "gratuitos": 30524,
+     "km": 20819.3,
+     "c": {
+      "est": 14206,
+      "int": 8377,
+      "ido": 6367,
+      "pcd": 1343,
+      "pag": 17512,
+      "fun": 203,
+      "out": 28
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-09-24",
+     "passageiros": 47022,
+     "gratuitos": 29707,
+     "km": 20652.0,
+     "c": {
+      "int": 7991,
+      "est": 13782,
+      "pcd": 1345,
+      "ido": 6338,
+      "pag": 17315,
+      "fun": 225,
+      "out": 26
+     },
+     "v": 92
+    },
+    {
+     "data": "2026-09-25",
+     "passageiros": 46552,
+     "gratuitos": 29209,
+     "km": 20722.9,
+     "c": {
+      "pcd": 1371,
+      "ido": 6590,
+      "est": 12960,
+      "pag": 17343,
+      "fun": 199,
+      "int": 8065,
+      "out": 24
+     },
+     "v": 95
+    },
+    {
+     "data": "2026-09-26",
+     "passageiros": 23782,
+     "gratuitos": 12802,
+     "km": 16311.5,
+     "c": {
+      "int": 4204,
+      "est": 4325,
+      "pcd": 718,
+      "pag": 10980,
+      "out": 11,
+      "fun": 113,
+      "ido": 3431
+     },
+     "v": 74
+    },
+    {
+     "data": "2026-09-27",
+     "passageiros": 9259,
+     "gratuitos": 4838,
+     "km": 8165.4,
+     "c": {
+      "pag": 4421,
+      "est": 1710,
+      "int": 1542,
+      "ido": 1233,
+      "pcd": 307,
+      "fun": 42,
+      "out": 4
+     },
+     "v": 39
+    },
+    {
+     "data": "2026-09-28",
+     "passageiros": 47289,
+     "gratuitos": 30220,
+     "km": 20377.5,
+     "c": {
+      "int": 8200,
+      "est": 13790,
+      "ido": 6586,
+      "pcd": 1397,
+      "pag": 17069,
+      "fun": 218,
+      "out": 29
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-09-29",
+     "passageiros": 46161,
+     "gratuitos": 29401,
+     "km": 20703.7,
+     "c": {
+      "est": 13656,
+      "pag": 16760,
+      "int": 8030,
+      "out": 22,
+      "pcd": 1365,
+      "ido": 6128,
+      "fun": 200
+     },
+     "v": 97
+    },
+    {
+     "data": "2026-09-30",
+     "passageiros": 45265,
+     "gratuitos": 28166,
+     "km": 20675.8,
+     "c": {
+      "est": 12977,
+      "pag": 17099,
+      "int": 7756,
+      "out": 32,
+      "pcd": 1183,
+      "ido": 6027,
+      "fun": 191
+     },
+     "v": 99
+    }
+   ],
+   "detalhe_v": 3
   }
  ],
  "pdfs": {
