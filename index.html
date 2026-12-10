@@ -457,7 +457,8 @@ function frota(){
 /* ---------- Evolução ---------- */
 var METR={
   pax:{r:"Passageiros",v:function(f){return f.passageiros.total},fmt:function(v,c){return c?mi(v):ent(v)},eixo:mi},
-  km:{r:"Km rodados",v:function(f){return f.km.total},fmt:function(v,c){return c?mi(v):nf(v,0)+" km"},eixo:mi},
+  km:{r:"Km total (paga)",v:function(f){return f.km.total},fmt:function(v,c){return c?mi(v):nf(v,0)+" km"},eixo:mi},
+  kmexec:{g:"k",cor:"#e9892b",r:"Km rodada (executada)",v:function(f){return f.km.executada},fmt:function(v,c){return c?mi(v):nf(v,0)+" km"},eixo:mi},
   ipk:{g:"i",cor:"#4a90d9",r:"IPK",v:function(f){return deriva(f).ipk},fmt:function(v){return nf(v,2)},eixo:function(v){return nf(v,1)}},
   ipke:{g:"i",cor:"#e9892b",r:"IPKe",v:function(f){return deriva(f).ipke},fmt:function(v){return nf(v,2)},eixo:function(v){return nf(v,1)}},
   grat:{r:"% gratuitos",v:function(f){return deriva(f).pctGrat},fmt:function(v){return pct(v)},eixo:function(v){return nf(v,0)+"%"}},
@@ -468,61 +469,85 @@ var METR={
   custopax:{r:"Custo por passageiro",v:function(f){return deriva(f).custoPax},fmt:function(v){return brl(v)},eixo:function(v){return nf(v,1)}},
   arrec:{g:"r",cor:"#2a9d8f",r:"Arrecadação total",v:function(f){return f.arrecadacao&&f.arrecadacao.total},fmt:function(v,c){return c?brlc(v):brl(v)},eixo:function(v){return v>=1e6?nf(v/1e6,1)+" mi":NF0.format(v)}},
   aporte:{g:"r",cor:"#e9892b",r:"Aporte do Município",v:function(f){return f.aporte},fmt:function(v,c){return c?brlc(v):brl(v)},eixo:function(v){return v>=1e6?nf(v/1e6,1)+" mi":NF0.format(v)}},
+  vkm:{g:"vkm",linha:true,cor:"#4a90d9",r:"Valor pago por km rodado",v:function(f){var m=f.custo&&f.custo.medio_km;return m||null},fmt:function(v){return brl(v)},eixo:function(v){return nf(v,1)}},
+  vkme:{g:"vkm",linha:true,cor:"#e9892b",r:"Valor por km executada",v:function(f){var m=f.custo&&f.custo.medio_km,k=f.km&&f.km.total,e=f.km&&f.km.executada;return(m&&k&&e)?m*k/e:null},fmt:function(v){return brl(v)},eixo:function(v){return nf(v,1)}},
   arrecpax:{g:"rp",cor:"#2a9d8f",r:"Arrecadação por passageiro",v:function(f){return deriva(f).arrecPax},fmt:function(v){return brl(v)},eixo:function(v){return nf(v,1)}},
   aportepax:{g:"rp",cor:"#e9892b",r:"Aporte por passageiro",v:function(f){return deriva(f).aportePax},fmt:function(v){return brl(v)},eixo:function(v){return nf(v,1)}}
 };
 var GRP={pax:"n",veic:"n",linhasn:"n",km:"k",grat:"p",ar:"p",custo:"r",custopax:"rp"};
 Object.keys(METR).forEach(function(k){if(!METR[k].g)METR[k].g=GRP[k]||k});
 var COR_PAD=["#4a90d9","#e9892b","#2a9d8f","#9a7fd0"];
-[["pax","#4a90d9"],["km","#9a7fd0"],["grat","#e9892b"],["ar","#2a9d8f"],["veic","#4a90d9"],["linhasn","#9a7fd0"],["custo","#4a90d9"],["custopax","#4a90d9"]].forEach(function(z){METR[z[0]].cor=z[1]});
-var selEv=["pax"],CMP=["custo","arrec","aporte"];
-var ORD_EV=["pax","km","ipk","ipke","grat","veic","linhasn","ar","custo","arrec","aporte","custopax","arrecpax","aportepax"];
-/* linhas para comparar mais de um indicador da mesma natureza (itens: {l,vals[],extra}; series: [chave,rótulo,cor]) */
-function graficoLinhas(el,itens,series,o){
-  var W=Math.max(300,el.clientWidth||600),H=Math.max(160,el.clientHeight||260),m={l:54,r:12,t:12,b:o.rot?44:24},iw=W-m.l-m.r,ih=H-m.t-m.b,n=itens.length;
-  var todos=[];itens.forEach(function(it){it.vals.forEach(function(v){if(v!=null)todos.push(v)})});
-  var nm=escala(Math.max.apply(null,todos.concat([0]))),st=iw/n,xs=function(i){return m.l+st*i+st/2},ys=function(v){return m.t+ih-ih*v/nm};
+[["pax","#4a90d9"],["km","#4a90d9"],["grat","#e9892b"],["ar","#2a9d8f"],["veic","#4a90d9"],["linhasn","#9a7fd0"],["custo","#4a90d9"],["custopax","#4a90d9"]].forEach(function(z){METR[z[0]].cor=z[1]});
+var selEv=["pax"],tipoEv=null;
+var ORD_EV=["pax","km","kmexec","ipk","ipke","grat","veic","linhasn","ar","custo","arrec","aporte","custopax","arrecpax","aportepax","vkm","vkme"];
+/* barras e/ou linhas no mesmo gráfico; até dois eixos (esquerdo e direito) para indicadores de naturezas diferentes.
+   itens: {l,vals[],sel,extra}; series: {k,r,cor,eixo:"e"|"d",tipo:"barra"|"linha",fmt,ef,livre} */
+function graficoCombo(el,itens,series,o){
+  var W=Math.max(300,el.clientWidth||600),H=Math.max(160,el.clientHeight||260),dual=series.some(function(z){return z.eixo==="d"}),
+      m={l:54,r:dual?56:12,t:12,b:o.rot?44:24},iw=W-m.l-m.r,ih=H-m.t-m.b,n=itens.length,st=iw/n;
+  function eixoDe(e){var vs=[],bar=false,livre=true,f=null;
+    series.forEach(function(z,j){if(z.eixo!==e)return;if(!f)f=z;if(z.tipo==="barra")bar=true;if(!z.livre)livre=false;itens.forEach(function(it){var v=it.vals[j];if(v!=null)vs.push(v)})});
+    if(!f)return null;
+    var lo=0,hi=escala(Math.max.apply(null,vs.concat([0])));
+    if(livre&&!bar&&vs.length){lo=Math.floor(Math.min.apply(null,vs)*0.9);hi=Math.ceil(Math.max.apply(null,vs)*1.05);if(hi<=lo)hi=lo+1}   /* eixo que não parte do zero (só para valores por km) */
+    return {lo:lo,hi:hi,f:f,livre:lo>0}}
+  var AE=eixoDe("e"),AD=eixoDe("d"),sv=function(A,v){return m.t+ih-ih*(v-A.lo)/(A.hi-A.lo)},xs=function(i){return m.l+st*i+st/2};
   var s='<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" role="img" aria-label="'+esc(o.titulo)+'">';
-  for(var t=0;t<=4;t++){var yy=m.t+ih-ih*t/4;s+='<line class="eixo" x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+yy+'" y2="'+yy+'"/><text x="'+(m.l-6)+'" y="'+(yy+3.5)+'" text-anchor="end">'+o.eixo(nm*t/4)+'</text>'}
+  for(var t=0;t<=4;t++){var yy=m.t+ih-ih*t/4;
+    s+='<line class="eixo" x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+yy+'" y2="'+yy+'"/><text x="'+(m.l-6)+'" y="'+(yy+3.5)+'" text-anchor="end">'+AE.f.ef(AE.lo+(AE.hi-AE.lo)*t/4)+'</text>';
+    if(AD)s+='<text x="'+(W-m.r+6)+'" y="'+(yy+3.5)+'" text-anchor="start">'+AD.f.ef(AD.lo+(AD.hi-AD.lo)*t/4)+'</text>'}
   itens.forEach(function(it,i){if(it.sel)s+='<rect x="'+(m.l+st*i)+'" y="'+m.t+'" width="'+st+'" height="'+ih+'" fill="'+(claro()?"#2a6fb5":"#7fb2f5")+'" opacity=".12"/>';
     var cada=o.cada||1;if(i%cada===0||(o.rot&&(n-1-i)%cada===0)){var lx=xs(i),ly=H-m.b+14;s+=o.rot?'<text transform="translate('+lx+' '+ly+') rotate(-40)" text-anchor="end">'+esc(it.l)+'</text>':'<text x="'+lx+'" y="'+ly+'" text-anchor="middle">'+esc(it.l)+'</text>'}});
-  series.forEach(function(se,j){var pts=[],seg=[];
-    itens.forEach(function(it,i){var v=it.vals[j];if(v==null){if(seg.length)pts.push(seg);seg=[]}else seg.push(xs(i).toFixed(1)+","+ys(v).toFixed(1))});if(seg.length)pts.push(seg);
-    pts.forEach(function(sg){s+='<polyline fill="none" stroke="'+se[2]+'" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="'+sg.join(" ")+'"/>'});
-    if(n<=30)itens.forEach(function(it,i){var v=it.vals[j];if(v!=null)s+='<circle cx="'+xs(i).toFixed(1)+'" cy="'+ys(v).toFixed(1)+'" r="'+(it.sel?4:2.4)+'" fill="'+se[2]+'"/>'})});
+  var B=[];series.forEach(function(z,j){if(z.tipo==="barra")B.push(j)});
+  if(B.length){var slot=Math.min(54,st*0.78),bw=slot/B.length;
+    itens.forEach(function(it,i){B.forEach(function(j,b){var z=series[j],v=it.vals[j];if(v==null)return;var A=z.eixo==="d"?AD:AE,y=sv(A,v),h=Math.max(m.t+ih-y,0);
+      s+='<rect x="'+(xs(i)-slot/2+b*bw+(B.length>1?.6:0)).toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+Math.max(bw-(B.length>1?1.2:0),1).toFixed(1)+'" height="'+h.toFixed(1)+'" rx="'+(B.length>1?1:3)+'" fill="'+z.cor+'"/>'})})}
+  series.forEach(function(z,j){if(z.tipo!=="linha")return;var A=z.eixo==="d"?AD:AE,pts=[],seg=[];
+    itens.forEach(function(it,i){var v=it.vals[j];if(v==null){if(seg.length)pts.push(seg);seg=[]}else seg.push(xs(i).toFixed(1)+","+sv(A,v).toFixed(1))});if(seg.length)pts.push(seg);
+    pts.forEach(function(sg){s+='<polyline fill="none" stroke="'+z.cor+'" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="'+sg.join(" ")+'"/>'});
+    if(n<=30)itens.forEach(function(it,i){var v=it.vals[j];if(v!=null)s+='<circle cx="'+xs(i).toFixed(1)+'" cy="'+sv(A,v).toFixed(1)+'" r="'+(it.sel?4:2.4)+'" fill="'+z.cor+'"/>'})});
   itens.forEach(function(it,i){s+='<rect class="b" data-i="'+i+'" x="'+(m.l+st*i)+'" y="'+m.t+'" width="'+st+'" height="'+ih+'" fill="transparent"/>'});
   s+='</svg>';el.innerHTML=s;
   el.querySelectorAll("rect.b").forEach(function(r){var it=itens[+r.getAttribute("data-i")];
-    var html="<b>"+esc(it.l)+"</b>"+(it.extra?" · "+it.extra:"")+series.map(function(se,j){return it.vals[j]!=null?'<br><span style="color:'+se[2]+'">■</span> '+esc(se[1])+": "+o.fmt(it.vals[j]):""}).join("");
+    var html="<b>"+esc(it.l)+"</b>"+(it.extra?" · "+it.extra:"")+series.map(function(z,j){return it.vals[j]!=null?'<br><span style="color:'+z.cor+'">■</span> '+esc(z.r)+": "+z.fmt(it.vals[j]):""}).join("");
     r.addEventListener("mousemove",function(e){mostraTip(e,html)});r.addEventListener("mouseleave",somaTip)});
+  return {baseNaoZero:(AE&&AE.livre)||(AD&&AD.livre)};
 }
 function evolucao(){
-  var seg=$("#segEvo");
+  var seg=$("#segEvo"),G1=METR[selEv[0]].g,G2=null;
+  selEv.forEach(function(k){if(METR[k].g!==G1)G2=METR[k].g});
+  var m0=METR[selEv[0]],tipo=tipoEv||(selEv.length===1?(m0.linha?"linhas":"barras"):(G2?"barras":"linhas"));
   seg.innerHTML=ORD_EV.map(function(k){return '<button type="button" data-k="'+k+'" aria-pressed="'+(selEv.indexOf(k)>=0)+'">'+METR[k].r+'</button>'}).join("")+
-    '<button type="button" data-k="__cmp" aria-pressed="'+(selEv.length===CMP.length&&CMP.every(function(c){return selEv.indexOf(c)>=0}))+'" title="Mostra custo, arrecadação e aporte no mesmo gráfico">Comparar: custo × arrecadação × aporte</button>';
+    [["barras","Barras"],["linhas","Linhas"]].map(function(z,i){return '<button type="button" data-t="'+z[0]+'" aria-pressed="'+(tipo===z[0])+'" title="Tipo de gráfico"'+(i===0?' style="margin-left:10px"':'')+'>'+z[1]+'</button>'}).join("");
   seg.querySelectorAll("button").forEach(function(b){b.onclick=function(){
+    var t=b.getAttribute("data-t");if(t){tipoEv=t;evolucao();return}
     var k=b.getAttribute("data-k");
-    if(k==="__cmp")selEv=CMP.slice();
-    else if(selEv.indexOf(k)>=0){if(selEv.length>1)selEv.splice(selEv.indexOf(k),1)}
-    else if(METR[k].g===METR[selEv[0]].g&&selEv.length<4)selEv.push(k);
-    else selEv=[k];
+    if(selEv.indexOf(k)>=0){if(selEv.length>1)selEv.splice(selEv.indexOf(k),1)}
+    else{var g=METR[k].g,outros=[];selEv.forEach(function(z){if(outros.indexOf(METR[z].g)<0)outros.push(METR[z].g)});
+      if(selEv.length<4&&(outros.indexOf(g)>=0||outros.length<2))selEv.push(k);else selEv=[k]}
     evolucao()}});
   var ids=FECH.map(function(f){return f.id}),falt=[];
   if(ids.length>1){var a=ids[0].split("-"),y=+a[0],mo=+a[1];for(var g=0;g<240&&(y+"-"+(mo<10?"0":"")+mo)<=ids[ids.length-1];g++){var id=y+"-"+(mo<10?"0":"")+mo;if(ids.indexOf(id)<0)falt.push(mesCurto(id));mo++;if(mo>12){mo=1;y++}}}
-  var multi=selEv.length>1,m=METR[selEv[0]],leg=$("#legEvo");
-  $("#notaEvo").textContent=(multi?"Passe o mouse sobre o gráfico para ver os valores de cada fechamento. Faixa clara: fechamento selecionado. ":(FECH.length<2?"O histórico será acumulado a cada novo fechamento. ":"Barra clara: fechamento selecionado. Clique em mais de um indicador da mesma natureza (ou no botão de comparação) para compará-los. "))+(falt.length?"Sem dados divulgados para: "+falt.join(", ")+".":"");
-  if(multi){
-    var series=selEv.map(function(k,j){return [k,METR[k].r,METR[k].cor||COR_PAD[j%4]]});
-    var it2=FECH.map(function(f){return {l:mesCurto(f.id),vals:selEv.map(function(k){var v=METR[k].v(f);return v==null?null:v}),sel:f.id===atual.id,extra:f.numero?"Fechamento "+f.numero:""}}).filter(function(i){return i.vals.some(function(v){return v!=null})});
-    $("#eEvo").textContent=it2.length+" fechamentos";
-    if(!it2.length){$("#grafEvo").innerHTML='<div class="vazio">Sem dados destes indicadores.</div>';leg.innerHTML="";return}
-    graficoLinhas($("#grafEvo"),it2,series,{titulo:series.map(function(z){return z[1]}).join(", ")+" por fechamento",fmt:m.fmt,eixo:m.eixo,rot:it2.length>9,cada:it2.length>26?2:1});
-    legenda(leg,series);return}
-  leg.innerHTML="";
-  var it=FECH.map(function(f){return {l:mesCurto(f.id),v:m.v(f),cor:f.id===atual.id?(claro()?"#2a6fb5":"#7fb2f5"):(claro()?"#a9c4e6":"#34609b"),extra:f.numero?"Fechamento "+f.numero:""}}).filter(function(i){return i.v!=null});
-  $("#eEvo").textContent=it.length+" fechamentos";
-  if(!it.length){$("#grafEvo").innerHTML='<div class="vazio">Sem dados deste indicador.</div>';return}
-  grafico($("#grafEvo"),it,null,{titulo:m.r+" por fechamento",fmt:m.fmt,eixo:m.eixo,valores:it.length<=14,rot:it.length>9,cada:it.length>26?2:1});
+  var leg=$("#legEvo"),dicas=[];
+  function nota(){$("#notaEvo").textContent=(FECH.length<2?"O histórico será acumulado a cada novo fechamento. ":"Faixa/barra clara: fechamento selecionado. ")+dicas.join(" ")+(falt.length?" Sem dados divulgados para: "+falt.join(", ")+".":"")}
+  if(selEv.length===1&&tipo==="barras"){
+    var m=m0,it=FECH.map(function(f){return {l:mesCurto(f.id),v:m.v(f),cor:f.id===atual.id?(claro()?"#2a6fb5":"#7fb2f5"):(claro()?"#a9c4e6":"#34609b"),extra:f.numero?"Fechamento "+f.numero:""}}).filter(function(i){return i.v!=null});
+    $("#eEvo").textContent=it.length+" fechamentos";leg.innerHTML="";
+    dicas.push("Clique em outros indicadores para comparar (até 4, de no máximo duas naturezas, que usam eixos separados) e use Barras/Linhas para trocar o tipo do gráfico.");nota();
+    if(!it.length){$("#grafEvo").innerHTML='<div class="vazio">Sem dados deste indicador.</div>';return}
+    grafico($("#grafEvo"),it,null,{titulo:m.r+" por fechamento",fmt:m.fmt,eixo:m.eixo,valores:it.length<=14,rot:it.length>9,cada:it.length>26?2:1});return}
+  var usadas=[],series=selEv.map(function(k){var M=METR[k],c=M.cor||COR_PAD[0];if(usadas.indexOf(c)>=0)c=COR_PAD.filter(function(x){return usadas.indexOf(x)<0})[0]||c;usadas.push(c);
+    var d=!!G2&&M.g===G2;
+    return {k:k,r:M.r+(G2?(d?" (eixo direito)":" (eixo esquerdo)"):""),cor:c,eixo:d?"d":"e",tipo:(tipo==="linhas"||d)?"linha":"barra",fmt:M.fmt,ef:M.eixo,livre:!!M.linha}});
+  var it2=FECH.map(function(f){return {l:mesCurto(f.id),vals:selEv.map(function(k){var v=METR[k].v(f);return v==null?null:v}),sel:f.id===atual.id,extra:f.numero?"Fechamento "+f.numero:""}}).filter(function(i){return i.vals.some(function(v){return v!=null})});
+  $("#eEvo").textContent=it2.length+" fechamentos";
+  if(!it2.length){$("#grafEvo").innerHTML='<div class="vazio">Sem dados destes indicadores.</div>';leg.innerHTML="";nota();return}
+  var r=graficoCombo($("#grafEvo"),it2,series,{titulo:series.map(function(z){return z.r}).join(", ")+" por fechamento",rot:it2.length>9,cada:it2.length>26?2:1});
+  legenda(leg,series.map(function(z){return [z.k,z.r,z.cor]}));
+  dicas.push("Passe o mouse sobre o gráfico para ver os valores.");
+  if(G2)dicas.push("Indicadores de naturezas diferentes usam escalas separadas: esquerda e direita.");
+  if(r&&r.baseNaoZero)dicas.push("O eixo não parte do zero, para a variação ficar visível.");
+  nota();
 }
 
 /* ---------- Curiosidades ---------- */
@@ -559,6 +584,7 @@ $("#gloss").innerHTML=[
  ["Integração temporal","Troca de linha em até 1h30 sem pagar nova passagem. Cada embarque conta como passageiro transportado."],
  ["IPK — passageiros por quilômetro","Quantos passageiros foram transportados, em média, a cada quilômetro rodado. Quanto maior, mais bem aproveitada a quilometragem."],
  ["IPKe — IPK equivalente","Passageiros pagantes equivalentes (total menos gratuitos) divididos pela quilometragem executada. É o índice que a planilha de medição do contrato chama de IpkE. O IPK do painel usa todos os passageiros sobre a km paga."],
+ ["Valor pago por km rodado","Custo operacional do mês dividido pela quilometragem paga (o \"custo médio do km\" da prestação de contas). \"Valor por km executada\" divide o mesmo custo pela quilometragem que os ônibus de fato rodaram."],
  ["Custo operacional","Quilometragem rodada × valor do quilômetro. Até 500.000 km vale o preço que inclui os custos fixos; acima disso, um preço menor, sem custos fixos."],
  ["Arrecadação","Dinheiro que entra pela venda de créditos nos cartões, passagens pagas em dinheiro e em crédito/débito nos ônibus, entre outras fontes."],
  ["Aporte do Município","Diferença entre o custo total do sistema e a arrecadação: valor que a Prefeitura complementa para manter o serviço."],

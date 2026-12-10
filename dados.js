@@ -13,10 +13,10 @@ window.DADOS = {
     "gratuitos": 375649,
     "estudantes": null,
     "integracao": 195609,
-    "idosos": null,
-    "pcd": null,
-    "funcionarios": null,
-    "outras": 180040
+    "idosos": 133488,
+    "pcd": 40207,
+    "funcionarios": 6345,
+    "outras": null
    },
    "km": {
     "total": 546415.0,
@@ -60,7 +60,8 @@ window.DADOS = {
    },
    "notas": [
     "Passageiros equivalentes publicados: 694.142 (considera meia tarifa)",
-    "Neste fechamento os estudantes são contados entre os pagantes, como na prestação de contas publicada."
+    "Neste fechamento os estudantes são contados entre os pagantes, como na prestação de contas publicada.",
+    "Idosos, PCD e funcionários deste fechamento vêm da planilha de medição do contrato (a prestação publicada somava essas categorias em 'outras gratuidades')."
    ],
    "linhas": [
     {
@@ -1053,10 +1054,10 @@ window.DADOS = {
     "gratuitos": 362729,
     "estudantes": null,
     "integracao": 186573,
-    "idosos": null,
-    "pcd": null,
-    "funcionarios": null,
-    "outras": 176156
+    "idosos": 131069,
+    "pcd": 38615,
+    "funcionarios": 6472,
+    "outras": null
    },
    "km": {
     "total": 539726.0,
@@ -1106,7 +1107,8 @@ window.DADOS = {
    },
    "notas": [
     "Passageiros equivalentes publicados: 659.401 (considera meia tarifa)",
-    "Neste fechamento os estudantes são contados entre os pagantes, como na prestação de contas publicada."
+    "Neste fechamento os estudantes são contados entre os pagantes, como na prestação de contas publicada.",
+    "Idosos, PCD e funcionários deste fechamento vêm da planilha de medição do contrato (a prestação publicada somava essas categorias em 'outras gratuidades')."
    ],
    "linhas": [
     {
@@ -2089,10 +2091,10 @@ window.DADOS = {
     "gratuitos": 394987,
     "estudantes": null,
     "integracao": 177480,
-    "idosos": null,
-    "pcd": null,
-    "funcionarios": null,
-    "outras": 217507
+    "idosos": 127911,
+    "pcd": 37273,
+    "funcionarios": 6176,
+    "outras": 46147
    },
    "km": {
     "total": 547016.0,
@@ -2141,7 +2143,8 @@ window.DADOS = {
     "veiculos_rodaram_media": 68.1
    },
    "notas": [
-    "Neste fechamento os estudantes são contados entre os pagantes, como na prestação de contas publicada."
+    "Neste fechamento os estudantes são contados entre os pagantes, como na prestação de contas publicada.",
+    "Idosos, PCD e funcionários deste fechamento vêm da planilha de medição do contrato (a prestação publicada somava essas categorias em 'outras gratuidades')."
    ],
    "linhas": [
     {
@@ -3158,10 +3161,10 @@ window.DADOS = {
     "gratuitos": 414776,
     "estudantes": null,
     "integracao": 187653,
-    "idosos": null,
-    "pcd": null,
-    "funcionarios": null,
-    "outras": 227123
+    "idosos": 134470,
+    "pcd": 39215,
+    "funcionarios": 6689,
+    "outras": 46749
    },
    "km": {
     "total": 567264.0,
@@ -3211,7 +3214,8 @@ window.DADOS = {
    },
    "notas": [
     "Neste fechamento os estudantes são contados entre os pagantes, como na prestação de contas publicada.",
-    "As categorias de gratuidade deste fechamento foram calculadas a partir da planilha de medição do contrato; a prestação publicada traz apenas o total de gratuitos."
+    "As categorias de gratuidade deste fechamento foram calculadas a partir da planilha de medição do contrato; a prestação publicada traz apenas o total de gratuitos.",
+    "Idosos, PCD e funcionários deste fechamento vêm da planilha de medição do contrato (a prestação publicada somava essas categorias em 'outras gratuidades')."
    ],
    "linhas": [
     {
