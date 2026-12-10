@@ -4,11 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prestação de Contas do Transporte Coletivo — Foz do Iguaçu</title>
+<script>(function(){var t="escuro";try{var v=localStorage.getItem("foztrans-tema");if(v==="claro"||v==="escuro")t=v;else if(matchMedia("(prefers-color-scheme: light)").matches)t="claro"}catch(e){try{if(matchMedia("(prefers-color-scheme: light)").matches)t="claro"}catch(_){}}document.documentElement.setAttribute("data-tema",t)})()</script>
 <style>
 :root{
   --fundo:#0b1325; --painel:#121d36; --card:#16233f; --card2:#1a2a4a; --borda:#26365a;
-  --txt:#e8eefb; --txt2:#9db0cf; --azul:#4a90d9; --azul-cl:#7fb2f5; --verde:#2a9d8f; --laranja:#e9892b; --roxo:#9a7fd0; --vermelho:#e0675b; --amarelo:#b5a642; --cinza:#8a94a3;
+  --txt:#e8eefb; --txt2:#9db0cf; --trilho:#22335a; --hover:#1b2d52; --sel:#22407a; --cinza2:#6b7d99; color-scheme:dark; --azul:#4a90d9; --azul-cl:#7fb2f5; --verde:#2a9d8f; --laranja:#e9892b; --roxo:#9a7fd0; --vermelho:#e0675b; --amarelo:#b5a642; --cinza:#8a94a3;
 }
+:root[data-tema="claro"]{
+  --fundo:#e9eef6; --painel:#ffffff; --card:#f5f8fc; --card2:#e8eef7; --borda:#d3dbe8;
+  --txt:#1b2733; --txt2:#566474; --azul:#2f72c0; --azul-cl:#1f4e8c; --trilho:#dde5f0; --hover:#e6eef9; --sel:#d3e3f8; --cinza2:#8a99b0; color-scheme:light;
+}
+:root[data-tema="claro"] .marca img{height:52px;background:#2c599d;padding:4px 10px;border-radius:7px}
+:root[data-tema="claro"] .btn{color:var(--azul-cl)}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--txt);background:var(--fundo);font-size:14px;line-height:1.4}
@@ -16,8 +23,8 @@ button,select,input{font:inherit;color:inherit}
 #app{display:flex;flex-direction:column;height:100vh;min-height:600px;padding:10px 12px;gap:10px}
 .moldura{background:var(--painel);border:1px solid var(--borda);border-radius:14px}
 /* topo */
-.topo{display:flex;align-items:center;gap:12px;padding:8px 14px;flex-wrap:wrap}
-.marca{display:flex;align-items:center;gap:12px;line-height:1.15;padding-right:14px;border-right:1px solid var(--borda)}
+.topo{display:flex;align-items:center;gap:8px 10px;padding:8px 14px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:12px;line-height:1.15;padding-right:12px;border-right:1px solid var(--borda)}
 .marca img{height:44px;width:auto;display:block}
 .marca small{font-size:11px;color:var(--txt2);letter-spacing:.03em;max-width:120px}
 .chip{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--borda);border-radius:10px;padding:4px 12px;line-height:1.15}
@@ -27,6 +34,15 @@ button,select,input{font:inherit;color:inherit}
 select{background:var(--card);border:1px solid var(--borda);border-radius:9px;padding:7px 9px;cursor:pointer}
 .periodo{color:var(--txt2);font-size:12px}
 .sp{flex:1}
+a.pdf{display:inline-flex;align-items:center;gap:5px;margin-left:8px;vertical-align:middle;padding:3px 10px;border:1px solid var(--borda);border-radius:999px;background:var(--card);color:var(--azul-cl);font-weight:700;font-size:12px;text-decoration:none;white-space:nowrap}
+a.pdf:hover{background:var(--card2)}
+a.pdf svg{width:13px;height:13px;flex:none}
+.tema{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--borda);background:var(--card);border-radius:999px;padding:5px 9px;cursor:pointer;color:var(--txt2);font-size:14px;line-height:1}
+.tema:hover{background:var(--card2)}
+.tema .tr{width:34px;height:18px;border-radius:999px;background:var(--trilho);position:relative;flex:none;transition:background .15s}
+.tema .tr i{position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:var(--azul);transition:transform .15s}
+.tema[aria-checked="true"] .tr i{transform:translateX(16px)}
+.tema:focus-visible,a.pdf:focus-visible,.btn:focus-visible{outline:2px solid var(--azul-cl);outline-offset:2px}
 nav.abas{display:flex;gap:4px;background:var(--card);border:1px solid var(--borda);border-radius:11px;padding:3px;flex-wrap:wrap}
 nav.abas button{border:0;background:transparent;color:var(--txt2);padding:7px 12px;border-radius:8px;cursor:pointer;font-weight:600;font-size:13px;white-space:nowrap}
 nav.abas button:hover{color:var(--txt)}
@@ -49,14 +65,14 @@ section[hidden]{display:none}
 .linha2{flex:1;min-height:0;display:grid;gap:10px;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr)}
 .grafico{flex:1;min-height:0;position:relative}
 .grafico svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.grafico text{font-size:10.5px;fill:#9db0cf}
-.grafico .eixo{stroke:#26365a}
+.grafico text{font-size:10.5px;fill:var(--txt2)}
+.grafico .eixo{stroke:var(--borda)}
 .leg{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--txt2);margin-top:6px}
 .leg span{display:inline-flex;gap:5px;align-items:center}
 .sw{width:10px;height:10px;border-radius:3px;display:inline-block;flex:none}
 .hb{display:grid;grid-template-columns:minmax(90px,150px) 1fr auto;gap:7px 9px;align-items:center;font-size:13px}
 .hb .nome{display:flex;gap:6px;align-items:center}
-.trilho{background:#22335a;border-radius:5px;height:13px;overflow:hidden}
+.trilho{background:var(--trilho);border-radius:5px;height:13px;overflow:hidden}
 .trilho>i{display:block;height:100%;border-radius:5px}
 .hb .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .hb .num small{color:var(--txt2)}
@@ -71,7 +87,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 th.ord{cursor:pointer;user-select:none}th.ord:hover{color:var(--azul-cl)}
 th.ord[aria-sort="ascending"]::after{content:" ▲"}th.ord[aria-sort="descending"]::after{content:" ▼"}
 tbody tr{cursor:default}
-tbody tr.lin{cursor:pointer}tbody tr.lin:hover{background:#1b2d52}tbody tr.on{background:#22407a}
+tbody tr.lin{cursor:pointer}tbody tr.lin:hover{background:var(--hover)}tbody tr.on{background:var(--sel)}
 .rolagem{flex:1;min-height:0;overflow:auto;border:1px solid var(--borda);border-radius:10px}
 .ferr{display:flex;gap:8px;margin-bottom:8px}
 .ferr input{flex:1;background:var(--card2);border:1px solid var(--borda);border-radius:9px;padding:7px 11px}
@@ -89,11 +105,14 @@ dl.gloss dt{font-weight:700;color:var(--azul-cl)}dl.gloss dd{margin:0}
 #tip{position:fixed;pointer-events:none;background:#050b18;border:1px solid #3a4c6b;color:#fff;padding:6px 9px;border-radius:7px;font-size:12px;display:none;z-index:20;max-width:260px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .arbar{display:flex;height:18px;border-radius:6px;overflow:hidden;margin:6px 0}
+/* aba Linhas: lista + detalhe (uma coluna quando não há detalhamento) */
+.gl{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}.gl.semlin{grid-template-columns:minmax(0,1fr)}.gl.semlin #detLinha{display:none}
 /* telas estreitas ou baixas: fluxo normal, com rolagem da página */
 @media (max-width:899px),(max-height:599px){
   #app{height:auto;min-height:0}
   #painel,section[data-aba]{flex:none}
-  .linha2,.dois{grid-template-columns:1fr}
+  .linha2,.dois,.gl,.gl.semlin{grid-template-columns:minmax(0,1fr)}
+  .card{min-width:0}
   .grafico{height:300px;flex:none}
   .rolagem{max-height:420px}
   .card{flex:none}
@@ -101,9 +120,10 @@ dl.gloss dt{font-weight:700;color:var(--azul-cl)}dl.gloss dd{margin:0}
   .kpis{grid-template-columns:1fr 1fr}
   dl.gloss{grid-template-columns:1fr}
 }
+@media (max-width:1400px) and (min-width:900px){.marca small{display:none}.marca{padding-right:0;border-right:0}}
 @media print{
-  :root{--fundo:#fff;--painel:#fff;--card:#fff;--card2:#f1f4f9;--borda:#d5dce8;--txt:#1b2733;--txt2:#566474;--azul-cl:#1f4e8c}
-  #app{height:auto}.topo .btn,nav.abas,.ferr,.seg{display:none}
+  :root{--fundo:#fff;--painel:#fff;--card:#fff;--card2:#f1f4f9;--borda:#d5dce8;--txt:#1b2733;--txt2:#566474;--azul-cl:#1f4e8c;--trilho:#e3e9f2;--hover:#eef3fa;--sel:#dbe7f7;--cinza2:#8a99b0}
+  #app{height:auto}.topo .btn,.tema,nav.abas,.ferr,.seg,a.pdf{display:none}
   .marca img{background:#2c599d;padding:4px 8px;border-radius:6px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   section[hidden]{display:flex}section[data-aba]{break-inside:avoid;margin-bottom:12px}
   .grafico{height:260px;flex:none}.rolagem{max-height:none;overflow:visible}.linha2,.dois{grid-template-columns:1fr}
@@ -122,8 +142,9 @@ dl.gloss dt{font-weight:700;color:var(--azul-cl)}dl.gloss dd{margin:0}
     </div>
     <div class="periodo" id="periodo" aria-live="polite"></div>
     <div class="sp"></div>
+    <button class="tema" id="btnTema" type="button" role="switch" aria-checked="true" aria-label="Tema escuro" title="Alternar entre tema claro e escuro"><span aria-hidden="true">☀</span><span class="tr" aria-hidden="true"><i></i></span><span aria-hidden="true">☾</span></button>
     <button class="btn" id="btnDados" type="button" title="Baixar a série mensal em CSV">Dados abertos (CSV)</button>
-    <button class="btn" id="btnImp" type="button">Imprimir / PDF</button>
+    <button class="btn" id="btnImp" type="button">Imprimir</button>
   </header>
   <nav class="abas" id="abas" role="tablist" aria-label="Seções"></nav>
   <div id="erro" class="vazio" hidden>Não foi possível carregar os dados (dados.js). Verifique se o arquivo está na mesma pasta desta página.</div>
@@ -138,7 +159,7 @@ dl.gloss dt{font-weight:700;color:var(--azul-cl)}dl.gloss dd{margin:0}
     </section>
 
     <section data-aba="linhas" aria-label="Por linha" hidden>
-      <div class="linha2" style="grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)">
+      <div class="linha2 gl" id="glLinhas">
         <div class="card"><h3><span>Linhas</span><em id="nLinhas"></em></h3>
           <div class="ferr"><input type="search" id="busca" placeholder="Buscar linha por número ou nome" aria-label="Buscar linha"><button class="btn" type="button" id="btnTodas">Todas</button></div>
           <div class="rolagem" id="listaWrap"></div></div>
@@ -163,7 +184,7 @@ dl.gloss dt{font-weight:700;color:var(--azul-cl)}dl.gloss dd{margin:0}
 
     <section data-aba="frota" aria-label="Frota e operação" hidden>
       <div class="kpis" id="kpisOp"></div>
-      <div class="card" style="flex:1" id="frota"></div>
+      <div class="dois"><div class="card" id="frota"></div><div class="card" id="kmTipo"></div></div>
     </section>
 
     <section data-aba="evolucao" aria-label="Evolução" hidden>
@@ -188,6 +209,16 @@ dl.gloss dt{font-weight:700;color:var(--azul-cl)}dl.gloss dd{margin:0}
 (function(){
 "use strict";
 var D=window.DADOS;
+function claro(){return document.documentElement.getAttribute("data-tema")==="claro"}
+var PAGINA_PC="https://www.foztrans.pr.gov.br/prestacao-de-contas-do-transporte-coletivo/",BASE_PDF="https://www.foztrans.pr.gov.br/wp-content/uploads/";
+var ICO_PDF='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 1.75h5.5L13 5.25v9H4z"/><path d="M9.5 1.75v3.5H13"/><path d="M6.2 9.5h4.6M6.2 11.8h3"/></svg>';
+function linkPdf(f){
+  if(f.numero==null)return "";
+  var m=D.pdfs||{},u=m[f.numero],ok=!!u;
+  if(!ok)u=PAGINA_PC;else if(!/^https?:/.test(u))u=BASE_PDF+u;
+  return '<a class="pdf" href="'+esc(u)+'" target="_blank" rel="noopener" title="'+(ok?"Abrir o PDF oficial da prestação de contas (Fechamento "+f.numero+")":"Abrir a página das prestações de contas no site do Foztrans")+'">'+ICO_PDF+(ok?"Ver PDF":"Prestações no site")+'</a>';
+}
+function setPeriodo(f){$("#periodo").innerHTML=esc((f.numero?"Fechamento "+f.numero+" · ":"")+dtbr(f.inicio)+" a "+dtbr(f.fim))+linkPdf(f)}
 var $=function(s,el){return (el||document).querySelector(s)};
 var NF0=new Intl.NumberFormat("pt-BR",{maximumFractionDigits:0});
 function nf(n,d){return new Intl.NumberFormat("pt-BR",{minimumFractionDigits:d,maximumFractionDigits:d}).format(n)}
@@ -244,7 +275,7 @@ function grafico(el,itens,series,o){
     else{var h2=ih*(it.v||0)/nm;s+='<rect class="b" data-i="'+i+'" x="'+x+'" y="'+(m.t+ih-h2)+'" width="'+bw+'" height="'+Math.max(h2,0)+'" rx="3" fill="'+(it.cor||"#4a90d9")+'"/>';if(o.valores)s+='<text x="'+(x+bw/2)+'" y="'+(m.t+ih-h2-4)+'" text-anchor="middle" style="fill:#e8eefb;font-weight:600">'+o.fmt(it.v,true)+'</text>'}
     var cada=o.cada||1;if(i%cada===0||(o.rot&&(n-1-i)%cada===0)){var lx=x+bw/2,ly=H-m.b+14;s+=o.rot?'<text transform="translate('+lx+' '+ly+') rotate(-40)" text-anchor="end">'+esc(it.l)+'</text>':'<text x="'+lx+'" y="'+ly+'" text-anchor="middle">'+esc(it.l)+'</text>'}
   });
-  if(o.media!=null&&nm){var ym=m.t+ih-ih*o.media/nm;s+='<line x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+ym+'" y2="'+ym+'" stroke="#e8eefb" stroke-opacity=".55" stroke-dasharray="5 4"/><text x="'+(W-m.r-2)+'" y="'+(ym-4)+'" text-anchor="end" style="fill:#e8eefb">Média: '+o.fmt(o.media)+'</text>'}
+  if(o.media!=null&&nm){var ym=m.t+ih-ih*o.media/nm;s+='<line x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+ym+'" y2="'+ym+'" stroke="'+(claro()?"#3b4a60":"#e8eefb")+'" stroke-opacity=".55" stroke-dasharray="5 4"/><text x="'+(W-m.r-2)+'" y="'+(ym-4)+'" text-anchor="end" style="fill:#e8eefb">Média: '+o.fmt(o.media)+'</text>'}
   s+='</svg>';el.innerHTML=s;
   el.querySelectorAll("rect.b").forEach(function(r){
     var it=itens[+r.getAttribute("data-i")],html="<b>"+esc(it.l)+"</b>"+(it.extra?" · "+it.extra:"");
@@ -261,7 +292,7 @@ function catsDe(p){return CAT.map(function(c){return [c[1],p[c[3]]||0,c[2]]}).fi
 function resumo(){
   var f=atual,p=f.passageiros,x=deriva(f),op=f.operacao||{},nd=diasPeriodo(f),ar=climat(op),nv=nVeic(f);
   $("#chipPax").textContent=ent(p.total);
-  $("#periodo").textContent=(f.numero?"Fechamento "+f.numero+" · ":"")+dtbr(f.inicio)+" a "+dtbr(f.fim);
+  setPeriodo(f);
   document.title="Prestação de Contas do Transporte Coletivo — "+mesLong(f.id);
   $("#kpisResumo").innerHTML=
     kpi("","Passageiros",ent(p.total),"média de "+ent(p.total/nd)+" por dia")+
@@ -284,7 +315,7 @@ function resumo(){
     legenda($("#legResumo"),GRUPOS);
   }
   $("#catsResumo").innerHTML='<div class="hb" style="grid-template-columns:minmax(80px,140px) 1fr auto">'+barrasH(catsDe(p),p.total)+'</div>';
-  $("#divResumo").innerHTML='<div class="nota">Pagantes × gratuitos</div><div class="divisor"><div style="width:'+x.pctPag+'%;background:#4a90d9"></div><div style="flex:1;background:#8a9bb5"></div></div><div class="nota"><b style="color:#7fb2f5">'+pct(x.pctPag)+'</b> pagantes · <b>'+pct(x.pctGrat)+'</b> gratuitos</div>';
+  $("#divResumo").innerHTML='<div class="nota">Pagantes × gratuitos</div><div class="divisor"><div style="width:'+x.pctPag+'%;background:#4a90d9"></div><div style="flex:1;background:#8a9bb5"></div></div><div class="nota"><b style="color:var(--azul-cl)">'+pct(x.pctPag)+'</b> pagantes · <b>'+pct(x.pctGrat)+'</b> gratuitos</div>';
   var H=[];
   function dest(r,v){H.push('<div style="display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--borda)"><span class="nota">'+r+'</span><b style="text-align:right">'+v+'</b></div>')}
   if(ds.length){
@@ -306,8 +337,10 @@ function linhasDados(){
 }
 function linhas(){
   var L=linhasDados(),wrap=$("#listaWrap"),det=$("#detLinha");
-  $("#nLinhas").textContent=L.length?L.length+" linhas":"";
-  if(!L.length){wrap.innerHTML='<div class="vazio" style="margin:20px auto">O detalhamento por linha ainda não foi publicado para este fechamento.</div>';det.innerHTML='<div class="vazio">Escolha outro fechamento ou aguarde a próxima atualização.</div>';return}
+  var kc=atual.km&&atual.km.total,ki=atual.km&&atual.km.its_produtiva;
+  $("#nLinhas").textContent=L.length?L.length+" linhas"+(kc&&ki&&ki/kc<0.85?" · km medida pela telemetria cobre "+Math.round(100*ki/kc)+"% da km do contrato":""):"";
+  $("#glLinhas").classList.toggle("semlin",!L.length);
+  if(!L.length){wrap.innerHTML='<div class="vazio" style="margin:20px auto;max-width:560px">O detalhamento por linha (passageiros, km e IPK) deste fechamento ainda está em preparação.<br><br>Enquanto isso, o PDF oficial traz o resumo do mês: '+linkPdf(atual)+'</div>';det.innerHTML="";return}
   wrap.innerHTML='<table id="tabLinhas"><thead><tr></tr></thead><tbody></tbody></table>';
   var cols=[["codigo","Linha",0],["passageiros","Passageiros",1],["km","Km",1],["ipk","IPK",1]];
   function pinta(){
@@ -386,18 +419,30 @@ function custo(){
 }
 
 /* ---------- Frota ---------- */
+function kmTipo(){
+  var k=atual.km||{},t=k.por_tipo,el=$("#kmTipo"),NOM=[["micro","Micro"],["padron_sem_ar","Padron sem ar"],["padron_com_ar","Padron com ar"],["articulado","Articulado"]];
+  if(!t){el.innerHTML='<h3><span>Km paga por tipo de veículo</span></h3><div class="vazio">O quadro de quilometragem por tipo de veículo não está disponível para este fechamento.</div>';return}
+  var tot=NOM.reduce(function(s,n){return s+(t[n[0]]||0)},0),mx=Math.max.apply(null,NOM.map(function(n){return t[n[0]]||0}).concat([1]));
+  el.innerHTML='<h3><span>Km paga por tipo de veículo</span></h3><div class="rolagem" style="flex:none"><table><thead><tr><th>Tipo</th><th class="n">Km</th><th style="width:34%"></th><th class="n">% do total</th></tr></thead><tbody>'+
+    NOM.map(function(n){var v=t[n[0]]||0;return '<tr><td>'+n[1]+'</td><td class="n">'+ent(v)+'</td><td><div class="trilho"><i style="width:'+(100*v/mx)+'%;background:var(--azul)"></i></div></td><td class="n">'+pct(100*v/tot)+'</td></tr>'}).join("")+
+    '<tr><td><b>Total</b></td><td class="n"><b>'+ent(tot)+'</b></td><td></td><td class="n"><b>100%</b></td></tr></tbody></table></div>'+
+    '<p class="nota" style="margin:8px 0 0">Km paga = km programada mais até 5% de km ociosa, conforme a planilha de medição do contrato.'+(k.executada?' Km executada no período: '+ent(k.executada)+' km (IPK sobre a km executada: '+nf(div(atual.passageiros.total,k.executada),2)+').':'')+'</p>'}
 function frota(){
   var op=atual.operacao||{},ar=climat(op),fr=op.frota||[];
+  kmTipo();
   $("#kpisOp").innerHTML=(op.linhas!=null?kpi("","Linhas",ent(op.linhas),"percorrem bairros e regiões da cidade"):"")+
     (op.veiculos_total==null&&op.veiculos_pico!=null?kpi("c2","Veículos no pico",ent(op.veiculos_pico),"frota operante nos horários de maior demanda"):"")+
     (op.veiculos_total!=null?kpi("c2","Frota total",ent(op.veiculos_total),op.veiculos_operantes!=null?ent(op.veiculos_operantes)+" operantes + "+ent(op.veiculos_reserva)+" reserva":"operantes + reserva"):"")+
+    (op.veiculos_rodaram_media!=null?kpi("c1","Veículos rodando por dia",ent(Math.round(op.veiculos_rodaram_media)),"média do mês · máximo de "+ent(op.veiculos_rodaram_max)+" em um dia (GPS)"):"")+
     (ar?kpi("c4","Frota climatizada",pct(ar.pct),ent(ar.com)+" de "+ent(ar.base)+" veículos com ar"):"")+(ar&&ar.idade!=null?kpi("c3","Idade média",nf(ar.idade,1)+" anos","média ponderada da frota"):"");
   var el=$("#frota");
-  if(!fr.length){el.innerHTML='<h3><span>Frota por tipo</span></h3><div class="vazio">O quadro de frota por tipo está disponível a partir de jan/2026.</div>';return}
+  var par=el.parentNode;
+  if(!fr.length){el.style.display="none";par.style.gridTemplateColumns="minmax(0,1fr)";return}
+  el.style.display="";par.style.gridTemplateColumns="";
   var mx=Math.max.apply(null,fr.map(function(z){return z.quantidade}));
   el.innerHTML='<h3><span>Frota por tipo de veículo</span></h3><div class="rolagem"><table><thead><tr><th>Tipo</th><th class="n">Quantidade</th><th style="width:40%"></th><th class="n">Idade média (anos)</th></tr></thead><tbody>'+
     fr.map(function(z){return '<tr><td>'+esc(z.tipo)+'</td><td class="n">'+ent(z.quantidade)+'</td><td><div class="trilho"><i style="width:'+(100*z.quantidade/mx)+'%;background:var(--azul)"></i></div></td><td class="n">'+(z.idade_media==null?"—":nf(z.idade_media,1))+'</td></tr>'}).join("")+'</tbody></table></div>'+
-    (ar?'<div class="arbar"><div style="width:'+ar.pct+'%;background:var(--verde)"></div><div style="flex:1;background:#2c3b57"></div></div><p class="nota" style="margin:0"><b style="color:var(--verde)">■</b> com ar-condicionado ('+ent(ar.com)+') &nbsp; <b style="color:#6b7d99">■</b> sem ar ('+ent(ar.base-ar.com)+')'+(ar.semInfo?' · microônibus ('+ent(ar.semInfo)+') fora do cálculo: o demonstrativo não informa a climatização.':'')+'</p>':'');
+    (ar?'<div class="arbar"><div style="width:'+ar.pct+'%;background:var(--verde)"></div><div style="flex:1;background:var(--trilho)"></div></div><p class="nota" style="margin:0"><b style="color:var(--verde)">■</b> com ar-condicionado ('+ent(ar.com)+') &nbsp; <b style="color:var(--cinza2)">■</b> sem ar ('+ent(ar.base-ar.com)+')'+(ar.semInfo?' · microônibus ('+ent(ar.semInfo)+') fora do cálculo: o demonstrativo não informa a climatização.':'')+'</p>':'');
 }
 
 /* ---------- Evolução ---------- */
@@ -420,7 +465,7 @@ function evolucao(){
   seg.querySelectorAll("button").forEach(function(b){b.onclick=function(){metEv=b.getAttribute("data-k");evolucao()}});
   var m=METR[metEv],ids=FECH.map(function(f){return f.id}),falt=[];
   if(ids.length>1){var a=ids[0].split("-"),y=+a[0],mo=+a[1];for(var g=0;g<240&&(y+"-"+(mo<10?"0":"")+mo)<=ids[ids.length-1];g++){var id=y+"-"+(mo<10?"0":"")+mo;if(ids.indexOf(id)<0)falt.push(mesCurto(id));mo++;if(mo>12){mo=1;y++}}}
-  var it=FECH.map(function(f){return {l:mesCurto(f.id),v:m.v(f),cor:f.id===atual.id?"#7fb2f5":"#34609b",extra:f.numero?"Fechamento "+f.numero:""}}).filter(function(i){return i.v!=null});
+  var it=FECH.map(function(f){return {l:mesCurto(f.id),v:m.v(f),cor:f.id===atual.id?(claro()?"#2a6fb5":"#7fb2f5"):(claro()?"#a9c4e6":"#34609b"),extra:f.numero?"Fechamento "+f.numero:""}}).filter(function(i){return i.v!=null});
   $("#eEvo").textContent=it.length+" fechamentos";
   if(!it.length){$("#grafEvo").innerHTML='<div class="vazio">Sem dados deste indicador.</div>';return}
   grafico($("#grafEvo"),it,null,{titulo:m.r+" por fechamento",fmt:m.fmt,eixo:m.eixo,valores:it.length<=14,rot:it.length>9,cada:it.length>26?2:1});
@@ -463,6 +508,7 @@ $("#gloss").innerHTML=[
  ["Custo operacional","Quilometragem rodada × valor do quilômetro. Até 500.000 km vale o preço que inclui os custos fixos; acima disso, um preço menor, sem custos fixos."],
  ["Arrecadação","Dinheiro que entra pela venda de créditos nos cartões, passagens pagas em dinheiro e em crédito/débito nos ônibus, entre outras fontes."],
  ["Aporte do Município","Diferença entre o custo total do sistema e a arrecadação: valor que a Prefeitura complementa para manter o serviço."],
+ ["Km paga por tipo de veículo","Quilometragem que serve de base para o pagamento, separada por tipo de veículo (micro, padron sem ar, padron com ar e articulado). Inclui até 5% de quilometragem ociosa sobre a programada."],
  ["Frota climatizada","Percentual de veículos com ar-condicionado (padron com ar e articulados) sobre a frota informada. Microônibus ficam fora do cálculo porque o demonstrativo não informa a climatização."],
  ["Custo por passageiro","Custo total do sistema dividido pelo total de passageiros transportados no período."],
  ["Quilometragem por linha e por dia","Quilometragem produtiva medida pela telemetria dos veículos (sem saídas e recolhimentos da garagem). Pode diferir da quilometragem do contrato usada no custo."],
@@ -476,7 +522,7 @@ var anos=[];FECH.forEach(function(f){var y=f.id.slice(0,4);if(anos.indexOf(y)<0)
 $("#selAno").innerHTML=anos.map(function(y){return '<option value="'+y+'">'+y+'</option>'}).join("");
 function preencheMes(){
   var y=$("#selAno").value;
-  $("#selMes").innerHTML=FECH.filter(function(f){return f.id.slice(0,4)===y}).reverse().map(function(f){return '<option value="'+f.id+'">'+MESES[+f.id.slice(5)-1].replace(/^./,function(c){return c.toUpperCase()})+(f.numero?" (fech. "+f.numero+")":"")+'</option>'}).join("");
+  $("#selMes").innerHTML=FECH.filter(function(f){return f.id.slice(0,4)===y}).reverse().map(function(f){return '<option value="'+f.id+'">'+MESES[+f.id.slice(5)-1].replace(/^./,function(c){return c.toUpperCase()})+'</option>'}).join("");
 }
 function marcaSel(){$("#selAno").value=atual.id.slice(0,4);preencheMes();$("#selMes").value=atual.id}
 $("#selAno").onchange=function(){preencheMes();troca($("#selMes").value)};
@@ -487,7 +533,7 @@ function desenhaAba(){
 }
 function desenhaTudo(){
   $("#chipPax").textContent=ent(atual.passageiros.total);
-  $("#periodo").textContent=(atual.numero?"Fechamento "+atual.numero+" · ":"")+dtbr(atual.inicio)+" a "+dtbr(atual.fim);
+  setPeriodo(atual);
   $("#rodape").textContent="Fonte: Foztrans — prestação de contas do transporte coletivo, "+(atual.numero?"Fechamento "+atual.numero+", ":"")+"período de "+dtbr(atual.inicio)+" a "+dtbr(atual.fim)+". Passageiros: bilhetagem eletrônica. Quilometragem por linha e por dia: telemetria dos veículos."+(D.atualizado_em?" Dados atualizados em "+D.atualizado_em+".":"");
   desenhaAba();
 }
@@ -501,10 +547,17 @@ function abre(k){
 document.querySelectorAll("#abas button").forEach(function(b){b.onclick=function(){abre(b.getAttribute("data-aba"))}});
 window.addEventListener("hashchange",function(){abre(location.hash.slice(1))});
 $("#btnImp").onclick=function(){window.print()};
+function aplicaTema(t,salvar){
+  document.documentElement.setAttribute("data-tema",t);
+  var b=$("#btnTema");b.setAttribute("aria-checked",t==="escuro"?"true":"false");b.setAttribute("aria-label",t==="escuro"?"Tema escuro ativo — clique para o claro":"Tema claro ativo — clique para o escuro");
+  if(salvar){try{localStorage.setItem("foztrans-tema",t)}catch(e){}}
+}
+aplicaTema(claro()?"claro":"escuro",false);
+$("#btnTema").onclick=function(){aplicaTema(claro()?"escuro":"claro",true);desenhaTudo();postAltura()};
 $("#btnDados").onclick=function(){
-  var cab=["Fechamento","Mês","Início","Fim","Passageiros","Pagantes","Gratuitos","Estudantes","Idosos","PCD e acompanhantes","Funcionários","Outras gratuidades","Integração temporal","Km total","IPK","Custo total (R$)","Arrecadação total (R$)","Aporte do Município (R$)","Linhas","Veículos"];
+  var cab=["Fechamento","Mês","Início","Fim","Passageiros","Pagantes","Gratuitos","Estudantes","Idosos","PCD e acompanhantes","Funcionários","Outras gratuidades","Integração temporal","Km total","Km executada","Km micro","Km padron sem ar","Km padron com ar","Km articulado","IPK","Custo total (R$)","Arrecadação total (R$)","Aporte do Município (R$)","Linhas","Veículos"];
   var linhasCsv=[cab].concat(FECH.map(function(f){var p=f.passageiros,o=f.operacao||{},a=f.arrecadacao||{};
-    return [f.numero==null?"":f.numero,f.id,f.inicio,f.fim,p.total,p.pagantes,p.gratuitos,p.estudantes==null?"":p.estudantes,p.idosos==null?"":p.idosos,p.pcd==null?"":p.pcd,p.funcionarios==null?"":p.funcionarios,p.outras==null?"":p.outras,p.integracao==null?"":p.integracao,f.km.total==null?"":f.km.total,f.km.total?nf(p.total/f.km.total,3):"",f.custo.total==null?"":f.custo.total,a.total==null?"":a.total,f.aporte==null?"":f.aporte,o.linhas==null?"":o.linhas,nVeic(f)==null?"":nVeic(f)]}));
+    return [f.numero==null?"":f.numero,f.id,f.inicio,f.fim,p.total,p.pagantes,p.gratuitos,p.estudantes==null?"":p.estudantes,p.idosos==null?"":p.idosos,p.pcd==null?"":p.pcd,p.funcionarios==null?"":p.funcionarios,p.outras==null?"":p.outras,p.integracao==null?"":p.integracao,f.km.total==null?"":f.km.total,f.km.executada==null?"":f.km.executada,(f.km.por_tipo||{}).micro==null?"":f.km.por_tipo.micro,(f.km.por_tipo||{}).padron_sem_ar==null?"":f.km.por_tipo.padron_sem_ar,(f.km.por_tipo||{}).padron_com_ar==null?"":f.km.por_tipo.padron_com_ar,(f.km.por_tipo||{}).articulado==null?"":f.km.por_tipo.articulado,f.km.total?nf(p.total/f.km.total,3):"",f.custo.total==null?"":f.custo.total,a.total==null?"":a.total,f.aporte==null?"":f.aporte,o.linhas==null?"":o.linhas,nVeic(f)==null?"":nVeic(f)]}));
   var txt="﻿"+linhasCsv.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"'}).join(";")}).join("\r\n");
   var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([txt],{type:"text/csv;charset=utf-8"}));a.download="transporte-coletivo-serie-mensal.csv";document.body.appendChild(a);a.click();a.remove();
 };
