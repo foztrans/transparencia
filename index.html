@@ -143,7 +143,6 @@ dl.gloss dt{font-weight:700;color:var(--azul-cl)}dl.gloss dd{margin:0}
     <div class="periodo" id="periodo" aria-live="polite"></div>
     <div class="sp"></div>
     <button class="tema" id="btnTema" type="button" role="switch" aria-checked="true" aria-label="Tema escuro" title="Alternar entre tema claro e escuro"><span aria-hidden="true">☀</span><span class="tr" aria-hidden="true"><i></i></span><span aria-hidden="true">☾</span></button>
-    <button class="btn" id="btnDados" type="button" title="Baixar a série mensal em CSV">Dados abertos (CSV)</button>
     <button class="btn" id="btnImp" type="button">Imprimir</button>
   </header>
   <nav class="abas" id="abas" role="tablist" aria-label="Seções"></nav>
@@ -248,7 +247,7 @@ function semCat(z){var p=z.passageiros;return p.estudantes==null&&p.idosos==null
 function pv(z,c){var v=z.passageiros[c[3]];if(v!=null)return v;if(c[0]!=="pag"&&c[0]!=="est"&&semCat(z)){var s=0;z.dias.forEach(function(d){s+=(d.c&&d.c[c[0]])||0});return s||null}return null}
 function deriva(f){
   var p=f.passageiros,k=f.km.total,c=f.custo.total,x={};
-  x.ipk=div(p.total,k);x.ipke=f.km.executada?div(p.pagantes,f.km.executada):null;x.pctGrat=100*p.gratuitos/p.total;x.pctPag=100*p.pagantes/p.total;
+  x.ipk=div(p.total,k);x.pctGrat=100*p.gratuitos/p.total;x.pctPag=100*p.pagantes/p.total;
   x.custoPax=c==null?null:div(c,p.total);x.aportePct=(f.aporte==null||c==null)?null:100*f.aporte/c;
   x.aportePax=f.aporte==null?null:div(f.aporte,p.total);x.arrecPax=f.arrecadacao&&f.arrecadacao.total!=null?div(f.arrecadacao.total,p.total):null;
   return x;
@@ -299,7 +298,7 @@ function resumo(){
   document.title="Prestação de Contas do Transporte Coletivo — "+mesLong(f.id);
   $("#kpisResumo").innerHTML=
     kpi("","Passageiros",ent(p.total),"média de "+ent(p.total/nd)+" por dia")+
-    kpi("c2","Km rodados",nf(f.km.total,0),"IPK "+nf(x.ipk,2)+" passageiros por km"+(x.ipke!=null?" · IPKe "+nf(x.ipke,2):""))+
+    kpi("c2","Km rodados",nf(f.km.total,0),"IPK "+nf(x.ipk,2)+" passageiros por km")+
     kpi("c3","Gratuitos",pct(x.pctGrat),ent(p.gratuitos)+" passageiros")+
     (f.custo.total!=null?kpi("c4","Custo total",brlc(f.custo.total),x.custoPax!=null?brl(x.custoPax)+" por passageiro":""):"")+
     (f.aporte!=null?kpi("c5","Aporte do Município",brlc(f.aporte),pct(x.aportePct)+" do custo total"):"")+
@@ -431,7 +430,7 @@ function kmTipo(){
   el.innerHTML='<h3><span>Km paga por tipo de veículo</span></h3><div class="rolagem" style="flex:none"><table><thead><tr><th>Tipo</th><th class="n">Km</th><th style="width:34%"></th><th class="n">% do total</th></tr></thead><tbody>'+
     NOM.map(function(n){var v=t[n[0]]||0;return '<tr><td>'+n[1]+'</td><td class="n">'+ent(v)+'</td><td><div class="trilho"><i style="width:'+(100*v/mx)+'%;background:var(--azul)"></i></div></td><td class="n">'+pct(100*v/tot)+'</td></tr>'}).join("")+
     '<tr><td><b>Total</b></td><td class="n"><b>'+ent(tot)+'</b></td><td></td><td class="n"><b>100%</b></td></tr></tbody></table></div>'+
-    '<p class="nota" style="margin:8px 0 0">Km paga = km programada mais até 5% de km ociosa, conforme a planilha de medição do contrato.'+(k.executada?' Km executada no período: '+ent(k.executada)+' km (IPK sobre a km executada: '+nf(div(atual.passageiros.total,k.executada),2)+').':'')+'</p>'}
+    '<p class="nota" style="margin:8px 0 0">Km paga = km programada mais até 5% de km ociosa, conforme a planilha de medição do contrato.'+'</p>'}
 function frota(){
   var op=atual.operacao||{},rod=(op.frota_rodou||[]).filter(function(z){return z.quantidade>0&&!/sem tipo/i.test(z.tipo)}),usaRod=rod.length>0,fr=usaRod?rod:(op.frota||[]),ar=climat({frota:fr});
   var nRod=soma(rod,function(z){return z.quantidade});
@@ -458,9 +457,7 @@ function frota(){
 var METR={
   pax:{r:"Passageiros",v:function(f){return f.passageiros.total},fmt:function(v,c){return c?mi(v):ent(v)},eixo:mi},
   km:{r:"Km total (paga)",v:function(f){return f.km.total},fmt:function(v,c){return c?mi(v):nf(v,0)+" km"},eixo:mi},
-  kmexec:{g:"k",cor:"#e9892b",r:"Km rodada (executada)",v:function(f){return f.km.executada},fmt:function(v,c){return c?mi(v):nf(v,0)+" km"},eixo:mi},
   ipk:{g:"i",cor:"#4a90d9",r:"IPK",v:function(f){return deriva(f).ipk},fmt:function(v){return nf(v,2)},eixo:function(v){return nf(v,1)}},
-  ipke:{g:"i",cor:"#e9892b",r:"IPKe",v:function(f){return deriva(f).ipke},fmt:function(v){return nf(v,2)},eixo:function(v){return nf(v,1)}},
   grat:{r:"% gratuitos",v:function(f){return deriva(f).pctGrat},fmt:function(v){return pct(v)},eixo:function(v){return nf(v,0)+"%"}},
   veic:{r:"Frota",v:function(f){return f.operacao&&f.operacao.veiculos_total},fmt:function(v){return ent(v)},eixo:function(v){return NF0.format(v)}},
   linhasn:{r:"Linhas",v:function(f){return f.operacao&&f.operacao.linhas},fmt:function(v){return ent(v)},eixo:function(v){return NF0.format(v)}},
@@ -470,7 +467,6 @@ var METR={
   arrec:{g:"r",cor:"#2a9d8f",r:"Arrecadação total",v:function(f){return f.arrecadacao&&f.arrecadacao.total},fmt:function(v,c){return c?brlc(v):brl(v)},eixo:function(v){return v>=1e6?nf(v/1e6,1)+" mi":NF0.format(v)}},
   aporte:{g:"r",cor:"#e9892b",r:"Aporte do Município",v:function(f){return f.aporte},fmt:function(v,c){return c?brlc(v):brl(v)},eixo:function(v){return v>=1e6?nf(v/1e6,1)+" mi":NF0.format(v)}},
   vkm:{g:"vkm",linha:true,cor:"#4a90d9",r:"Valor pago por km rodado",v:function(f){var m=f.custo&&f.custo.medio_km;return m||null},fmt:function(v){return brl(v)},eixo:function(v){return nf(v,1)}},
-  vkme:{g:"vkm",linha:true,cor:"#e9892b",r:"Valor por km executada",v:function(f){var m=f.custo&&f.custo.medio_km,k=f.km&&f.km.total,e=f.km&&f.km.executada;return(m&&k&&e)?m*k/e:null},fmt:function(v){return brl(v)},eixo:function(v){return nf(v,1)}},
   arrecpax:{g:"rp",cor:"#2a9d8f",r:"Arrecadação por passageiro",v:function(f){return deriva(f).arrecPax},fmt:function(v){return brl(v)},eixo:function(v){return nf(v,1)}},
   aportepax:{g:"rp",cor:"#e9892b",r:"Aporte por passageiro",v:function(f){return deriva(f).aportePax},fmt:function(v){return brl(v)},eixo:function(v){return nf(v,1)}}
 };
@@ -479,7 +475,7 @@ Object.keys(METR).forEach(function(k){if(!METR[k].g)METR[k].g=GRP[k]||k});
 var COR_PAD=["#4a90d9","#e9892b","#2a9d8f","#9a7fd0"];
 [["pax","#4a90d9"],["km","#4a90d9"],["grat","#e9892b"],["ar","#2a9d8f"],["veic","#4a90d9"],["linhasn","#9a7fd0"],["custo","#4a90d9"],["custopax","#4a90d9"]].forEach(function(z){METR[z[0]].cor=z[1]});
 var selEv=["pax"],tipoEv=null;
-var ORD_EV=["pax","km","kmexec","ipk","ipke","grat","veic","linhasn","ar","custo","arrec","aporte","custopax","arrecpax","aportepax","vkm","vkme"];
+var ORD_EV=["pax","km","ipk","grat","veic","linhasn","ar","custo","arrec","aporte","custopax","arrecpax","aportepax","vkm"];
 /* barras e/ou linhas no mesmo gráfico; até dois eixos (esquerdo e direito) para indicadores de naturezas diferentes.
    itens: {l,vals[],sel,extra}; series: {k,r,cor,eixo:"e"|"d",tipo:"barra"|"linha",fmt,ef,livre} */
 function graficoCombo(el,itens,series,o){
@@ -583,8 +579,7 @@ $("#gloss").innerHTML=[
  ["Passageiros gratuitos","Estudantes, idosos, pessoas com deficiência e acompanhantes, funcionários e integração temporal, conforme a legislação vigente."],
  ["Integração temporal","Troca de linha em até 1h30 sem pagar nova passagem. Cada embarque conta como passageiro transportado."],
  ["IPK — passageiros por quilômetro","Quantos passageiros foram transportados, em média, a cada quilômetro rodado. Quanto maior, mais bem aproveitada a quilometragem."],
- ["IPKe — IPK equivalente","Passageiros pagantes equivalentes (total menos gratuitos) divididos pela quilometragem executada. É o índice que a planilha de medição do contrato chama de IpkE. O IPK do painel usa todos os passageiros sobre a km paga."],
- ["Valor pago por km rodado","Custo operacional do mês dividido pela quilometragem paga (o \"custo médio do km\" da prestação de contas). \"Valor por km executada\" divide o mesmo custo pela quilometragem que os ônibus de fato rodaram."],
+ ["Valor pago por km rodado","Custo operacional do mês dividido pela quilometragem paga (o \"custo médio do km\" da prestação de contas)."],
  ["Custo operacional","Quilometragem rodada × valor do quilômetro. Até 500.000 km vale o preço que inclui os custos fixos; acima disso, um preço menor, sem custos fixos."],
  ["Arrecadação","Dinheiro que entra pela venda de créditos nos cartões, passagens pagas em dinheiro e em crédito/débito nos ônibus, entre outras fontes."],
  ["Aporte do Município","Diferença entre o custo total do sistema e a arrecadação: valor que a Prefeitura complementa para manter o serviço."],
@@ -634,13 +629,6 @@ function aplicaTema(t,salvar){
 }
 aplicaTema(claro()?"claro":"escuro",false);
 $("#btnTema").onclick=function(){aplicaTema(claro()?"escuro":"claro",true);desenhaTudo();postAltura()};
-$("#btnDados").onclick=function(){
-  var cab=["Fechamento","Mês","Início","Fim","Passageiros","Pagantes","Gratuitos","Estudantes","Idosos","PCD e acompanhantes","Funcionários","Outras gratuidades","Integração temporal","Km total","Km executada","Km micro","Km padron sem ar","Km padron com ar","Km articulado","IPK","IPKe","Custo total (R$)","Arrecadação total (R$)","Aporte do Município (R$)","Linhas","Veículos"];
-  var linhasCsv=[cab].concat(FECH.map(function(f){var p=f.passageiros,o=f.operacao||{},a=f.arrecadacao||{};
-    return [f.numero==null?"":f.numero,f.id,f.inicio,f.fim,p.total,p.pagantes,p.gratuitos,p.estudantes==null?"":p.estudantes,p.idosos==null?"":p.idosos,p.pcd==null?"":p.pcd,p.funcionarios==null?"":p.funcionarios,p.outras==null?"":p.outras,p.integracao==null?"":p.integracao,f.km.total==null?"":f.km.total,f.km.executada==null?"":f.km.executada,(f.km.por_tipo||{}).micro==null?"":f.km.por_tipo.micro,(f.km.por_tipo||{}).padron_sem_ar==null?"":f.km.por_tipo.padron_sem_ar,(f.km.por_tipo||{}).padron_com_ar==null?"":f.km.por_tipo.padron_com_ar,(f.km.por_tipo||{}).articulado==null?"":f.km.por_tipo.articulado,f.km.total?nf(p.total/f.km.total,3):"",deriva(f).ipke==null?"":nf(deriva(f).ipke,3),f.custo.total==null?"":f.custo.total,a.total==null?"":a.total,f.aporte==null?"":f.aporte,o.linhas==null?"":o.linhas,nVeic(f)==null?"":nVeic(f)]}));
-  var txt="﻿"+linhasCsv.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"'}).join(";")}).join("\r\n");
-  var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([txt],{type:"text/csv;charset=utf-8"}));a.download="transporte-coletivo-serie-mensal.csv";document.body.appendChild(a);a.click();a.remove();
-};
 /* só no modo "fluxo" (tela estreita/baixa) a altura do quadro segue o conteúdo; no layout de uma tela o quadro tem altura fixa */
 function fluido(){return matchMedia("(max-width:899px),(max-height:599px)").matches}
 function postAltura(){if(!fluido())return;try{parent.postMessage({tipo:"foztrans-altura",altura:document.documentElement.scrollHeight},"*")}catch(e){}}
