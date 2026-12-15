@@ -278,7 +278,7 @@ function pv(z,c){var v=z.passageiros[c[3]];if(v!=null)return v;if(c[0]!=="pag"&&
 function deriva(f){
   var p=f.passageiros,k=f.km.total,c=f.custo.total,x={};
   x.ipk=div(p.total,k);x.pctGrat=100*p.gratuitos/p.total;x.pctPag=100*p.pagantes/p.total;
-  x.custoPax=c==null?null:div(c,p.total);x.aportePct=(f.aporte==null||c==null)?null:100*f.aporte/c;
+  x.custoPax=c==null?null:div(c,p.total);x.tecnica=c==null?null:div(c,p.pagantes);x.aportePct=(f.aporte==null||c==null)?null:100*f.aporte/c;
   x.aportePax=f.aporte==null?null:div(f.aporte,p.total);x.arrecPax=f.arrecadacao&&f.arrecadacao.total!=null?div(f.arrecadacao.total,p.total):null;
   return x;
 }
@@ -449,7 +449,7 @@ function custo(){
   var ip2=FECH.filter(function(z){return z.custo.total!=null&&z.aporte!=null&&z.arrecadacao&&z.arrecadacao.total!=null}).map(function(z){var v=[z.arrecadacao.total,z.aporte];return {l:mesCurto(z.id),vals:v,tot:v[0]+v[1],extra:z.id===f.id?"selecionado":""}});
   if(ip2.length){grafico($("#grafPaga"),ip2,PAGA,{titulo:"Arrecadação e aporte por mês",rot:ip2.length>9,fmt:function(v){return brlc(v)},eixo:function(v){return v>=1e6?nf(v/1e6,1)+" mi":NF0.format(v)}});legenda($("#legPaga"),PAGA)}
   else{$("#grafPaga").innerHTML='<div class="vazio">Sem dados de arrecadação e aporte.</div>';$("#legPaga").innerHTML=""}
-  $("#kpisCusto").innerHTML=(x.custoPax!=null?kpi("","Custo por passageiro",brl(x.custoPax),"custo total ÷ passageiros"):"")+(x.arrecPax!=null?kpi("c2","Arrecadação por passageiro",brl(x.arrecPax),"arrecadação ÷ passageiros"):"")+(x.aportePax!=null?kpi("c3","Aporte por passageiro",brl(x.aportePax),pct(x.aportePct)+" do custo total"):"")+(cu.medio_km!=null?kpi("c4","Custo médio por km",brl(cu.medio_km,3),"custo operacional ÷ km rodados"):"");
+  $("#kpisCusto").innerHTML=(x.tecnica!=null?kpi("c5","Tarifa técnica",brl(x.tecnica),"custo total ÷ passageiros pagantes"):"")+(x.custoPax!=null?kpi("","Custo por passageiro",brl(x.custoPax),"custo total ÷ passageiros"):"")+(x.arrecPax!=null?kpi("c2","Arrecadação por passageiro",brl(x.arrecPax),"arrecadação ÷ passageiros"):"")+(x.aportePax!=null?kpi("c3","Aporte por passageiro",brl(x.aportePax),pct(x.aportePct)+" do custo total"):"")+(cu.medio_km!=null?kpi("c4","Custo médio por km",brl(cu.medio_km,3),"custo operacional ÷ km rodados"):"");
 }
 
 /* ---------- Frota ---------- */
@@ -493,6 +493,7 @@ var METR={
   linhasn:{r:"Linhas",v:function(f){return f.operacao&&f.operacao.linhas},fmt:function(v){return ent(v)},eixo:function(v){return NF0.format(v)}},
   ar:{r:"% frota com ar",v:function(f){var a=climat(f.operacao);return a&&a.pct},fmt:function(v){return pct(v)},eixo:function(v){return nf(v,0)+"%"}},
   custo:{r:"Custo total",v:function(f){return f.custo.total},fmt:function(v,c){return c?brlc(v):brl(v)},eixo:function(v){return v>=1e6?nf(v/1e6,1)+" mi":NF0.format(v)}},
+  tecnica:{g:"rp",cor:"#9a7fd0",r:"Tarifa técnica",v:function(f){return deriva(f).tecnica},fmt:function(v){return brl(v)},eixo:function(v){return nf(v,1)}},
   custopax:{r:"Custo por passageiro",v:function(f){return deriva(f).custoPax},fmt:function(v){return brl(v)},eixo:function(v){return nf(v,1)}},
   arrec:{g:"r",cor:"#2a9d8f",r:"Arrecadação total",v:function(f){return f.arrecadacao&&f.arrecadacao.total},fmt:function(v,c){return c?brlc(v):brl(v)},eixo:function(v){return v>=1e6?nf(v/1e6,1)+" mi":NF0.format(v)}},
   aporte:{g:"r",cor:"#e9892b",r:"Aporte do Município",v:function(f){return f.aporte},fmt:function(v,c){return c?brlc(v):brl(v)},eixo:function(v){return v>=1e6?nf(v/1e6,1)+" mi":NF0.format(v)}},
@@ -807,6 +808,7 @@ $("#gloss").innerHTML=[
  ["Km paga por tipo de veículo","Quilometragem que serve de base para o pagamento, separada por tipo de veículo (micro, padron sem ar, padron com ar e articulado). Inclui até 5% de quilometragem ociosa sobre a programada."],
  ["Frota climatizada","Percentual de veículos com ar-condicionado (padron com ar e articulados) sobre a frota informada. Microônibus ficam fora do cálculo porque o demonstrativo não informa a climatização."],
  ["Custo por passageiro","Custo total do sistema dividido pelo total de passageiros transportados no período."],
+ ["Tarifa técnica","Quanto o sistema custa, em média, para cada passageiro pagante: custo total do mês ÷ passageiros pagantes (equivalentes). É a tarifa que cobriria sozinha todo o custo, sem aporte do Município. A tarifa pública cobrada do usuário é menor porque mais da metade dos embarques são gratuitos (estudantes, idosos, pessoas com deficiência, integração temporal e outros), e a diferença é coberta pelo aporte do Município, como prevê o contrato."],
  ["Quilometragem por linha e por dia","Quilometragem produtiva medida pela telemetria dos veículos (sem saídas e recolhimentos da garagem). Pode diferir da quilometragem do contrato usada no custo."],
  ["Por hora","Passageiros por hora: distribuição dos embarques registrados pela bilhetagem, ajustada ao total diário. Veículos em operação: ônibus com viagem comercial em andamento na hora, pelo GPS, sem saídas e recolhimentos da garagem."],
  ["Lotação (estimativa)","A bilhetagem registra o embarque, não o desembarque. A ocupação é estimada acumulando os embarques ao longo da viagem, o que tende a superestimar a lotação. O ranking principal é o de passageiros por viagem."],
