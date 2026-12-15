@@ -129,6 +129,24 @@ dl.gloss dt{font-weight:700;color:var(--azul-cl)}dl.gloss dd{margin:0}
   .grafico{height:260px;flex:none}.rolagem{max-height:none;overflow:visible}.linha2,.dois{grid-template-columns:1fr}
   .grafico text{fill:#566474}
 }
+/* extras: por hora, lotação, mapa de calor, integrações e mês a mês */
+.xc{flex:1;min-height:0;display:flex;flex-direction:column;gap:10px}
+.xb{flex-wrap:wrap;align-items:center;margin-bottom:0}
+.xb select{max-width:100%}
+.mapaWrap{flex:1;min-height:380px;position:relative;border:1px solid var(--borda);border-radius:10px;overflow:hidden;background:var(--card2)}
+#mapaDiv{position:absolute;inset:0}
+#mapaMsg{position:absolute;inset:0;margin:auto;height:fit-content;z-index:500;background:var(--painel)}
+.leg-esc{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--txt2);flex-wrap:wrap}
+.leg-esc i{display:block;width:160px;height:10px;border-radius:5px;background:linear-gradient(90deg,#ffffb2,#fecc5c,#fd8d3c,#f03b20,#bd0026)}
+.tres{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.tres h4{margin:0 0 4px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--txt2)}
+ol.rank{margin:0;padding:0;list-style:none;font-size:13px}
+ol.rank li{display:flex;justify-content:space-between;gap:10px;padding:4px 0;border-bottom:1px solid var(--borda)}
+ol.rank li span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+ol.rank small{color:var(--txt2)}
+.cheio{grid-column:1/-1}
+@media (max-width:899px),(max-height:599px){.mapaWrap{height:440px;flex:none}.xc{flex:none}}
+
 </style>
 </head>
 <body>
@@ -191,6 +209,18 @@ dl.gloss dt{font-weight:700;color:var(--azul-cl)}dl.gloss dd{margin:0}
         <div class="seg" id="segEvo"></div><div class="grafico" id="grafEvo"></div><div class="leg" id="legEvo"></div><p class="nota" id="notaEvo" style="margin:6px 0 0"></p></div>
     </section>
 
+    <section data-aba="mensal" aria-label="Mês a mês" hidden><div class="xc" id="mensalConteudo"></div></section>
+
+    <section data-aba="horas" aria-label="Por hora" hidden><div class="xc" id="horasConteudo"></div></section>
+
+    <section data-aba="lotacao" aria-label="Lotação das linhas" hidden><div class="xc" id="lotConteudo"></div></section>
+
+    <section data-aba="mapa" aria-label="Mapa de calor" hidden>
+      <div class="xc"><div class="ferr xb" id="mapaBar"></div>
+        <div class="mapaWrap" id="mapaWrap"><div id="mapaDiv"></div><div id="mapaMsg" class="vazio" hidden></div></div>
+        <div class="leg-esc" id="mapaLeg"></div><p class="nota" id="mapaNota" style="margin:0"></p></div>
+    </section>
+
     <section data-aba="curiosidades" aria-label="Curiosidades" hidden>
       <div class="grade" id="cur"></div>
     </section>
@@ -203,7 +233,7 @@ dl.gloss dt{font-weight:700;color:var(--azul-cl)}dl.gloss dd{margin:0}
 </div>
 <div id="tip" role="tooltip"></div>
 
-<script>document.write('<script src="dados.js?v='+Math.floor(Date.now()/600000)+'"><\/script>')</script>
+<script>document.write('<script src="dados.js?v='+Math.floor(Date.now()/600000)+'"><\/script><script src="extras.js?v='+Math.floor(Date.now()/600000)+'" onerror="void 0"><\/script>')</script>
 <script>
 (function(){
 "use strict";
@@ -569,8 +599,199 @@ function curiosidades(){
     add("Dia de menor movimento",ent(dn.passageiros),dtbr(dn.data)+" ("+DIAS[new Date(dn.data+"T12:00:00").getDay()]+")")}
   var L=f.linhas||[];
   if(L.length){var t=L.slice().sort(function(a,b){return b.passageiros-a.passageiros})[0];add("Linha mais utilizada",esc(t.codigo),esc(t.nome)+": "+ent(t.passageiros)+" passageiros ("+pct(100*t.passageiros/p.total)+" do total)")}
-  $("#cur").innerHTML=C.join("");
+  $("#cur").innerHTML=C.join("")+integHtml();ligaInteg();
 }
+
+/* ---------- extras (extras.js + heat_AAAA-MM.js): mês a mês, por hora, lotação, mapa de calor e integrações ---------- */
+var X=window.EXTRAS||null,XM=X&&X.meses?Object.keys(X.meses).sort():[];
+var MOSTRA_PPV=false;   /* true acrescenta o indicador "passageiros por veículo em operação" na aba Por hora */
+var ST={mes:XM.length?XM[XM.length-1]:null,h:{t:0},l:{t:-1,fx:-1,ord:"ppv",min:20,sel:null},m:{t:-1,fx:-1,cam:"emb",linha:"",base:"rua"},i:{t:-1,fx:-1},ano:null};
+var T_ROT=["Dias úteis","Sábados","Domingos e feriados"];
+function ucf(s){return s.replace(/^./,function(c){return c.toUpperCase()})}
+function selX(id,lab,ops,val){return '<select id="'+id+'" aria-label="'+esc(lab)+'">'+ops.map(function(o){return '<option value="'+esc(o[0])+'"'+(String(o[0])===String(val)?" selected":"")+'>'+esc(o[1])+'</option>'}).join("")+'</select>'}
+function opMes(){return XM.slice().reverse().map(function(m){return [m,ucf(mesLong(m))+(X.meses[m].completo?"":" (parcial)")]})}
+function opT(todos){return (todos?[[-1,"Todos os tipos de dia"]]:[]).concat(T_ROT.map(function(r,i){return [i,r]}))}
+function opFx(){return [[-1,"Todas as faixas"]].concat(X.faixas.map(function(r,i){return [i,r]}))}
+function lig(id,fn){var e=$("#"+id);if(e)e.onchange=function(){fn(e.value)}}
+function semX(el){el.innerHTML='<div class="vazio">Estes dados ainda não foram publicados. Gere-os com o Transparencia_extras e envie o extras.js para a mesma pasta desta página.</div>'}
+function nomeL(c){return (X&&X.linhas&&X.linhas[c])||""}
+function fmtMil(v){return v>=1000?nf(v/1000,v>=10000?0:1)+" mil":NF0.format(v)}
+function notasX(b){return (b.notas&&b.notas.length?'<p class="nota" style="margin:0"><b>Ocorrências do mês:</b> '+b.notas.map(esc).join(" ")+'</p>':"")}
+function mudaMes(v){ST.mes=v;desenhaAba()}
+
+/* ----- Mês a mês: série por mês de calendário × mesmo mês do ano anterior ----- */
+function dadosMensais(){
+  var dia={},M={};
+  FECH.forEach(function(f){(f.dias||[]).forEach(function(d){dia[d.data]=d.passageiros})});
+  Object.keys(dia).forEach(function(d){var ym=d.slice(0,7),m=M[ym]||(M[ym]={id:ym,tot:0,n:0});m.tot+=dia[d];m.n++});
+  function ndm(ym){var p=ym.split("-");return new Date(+p[0],+p[1],0).getDate()}
+  Object.keys(M).forEach(function(ym){var m=M[ym];m.nd=ndm(ym);m.comp=m.n===m.nd;m.prim=dia[ym+"-01"]!=null;m.fonte="dias"});
+  XM.forEach(function(ym){var px=X.meses[ym].pax;if(!px||!px.dias)return;var m=M[ym];if(m&&m.n>=px.dias)return;
+    M[ym]={id:ym,tot:px.total,n:px.dias,nd:ndm(ym),comp:px.dias===ndm(ym),prim:true,fonte:"prov"}});
+  return {M:M,dia:dia}
+}
+function somaDias(dia,ym,n){var s=0;for(var d=1;d<=n;d++){var k=ym+"-"+(d<10?"0":"")+d;if(dia[k]==null)return null;s+=dia[k]}return s}
+function mensal(){
+  var el=$("#mensalConteudo"),DM=dadosMensais(),M=DM.M,ids=Object.keys(M).sort(),anos=[];
+  ids.forEach(function(i){var y=i.slice(0,4);if(anos.indexOf(y)<0)anos.push(y)});
+  if(!anos.length){semX(el);return}
+  var ano=ST.ano&&anos.indexOf(ST.ano)>=0?ST.ano:anos[anos.length-1],ant=String(+ano-1);
+  var seg='<div class="seg" id="segAno">'+anos.map(function(y){return '<button type="button" data-y="'+y+'" aria-pressed="'+(y===ano)+'">'+y+'</button>'}).join("")+'</div>';
+  var L=[],totA=0,totC=0,nA=0,maior=null;
+  for(var k=1;k<=12;k++){
+    var ym=ano+"-"+(k<10?"0":"")+k,pm=ant+"-"+(k<10?"0":"")+k,m=M[ym],pv=null,cmp=null;
+    if(m){totA+=m.tot;nA+=m.n;if(m.prim&&m.n>0){var s=somaDias(DM.dia,pm,m.n);if(s!=null){cmp=s;totC+=m.tot;pv=s}}
+      if(m.comp&&(!maior||m.tot>maior.tot))maior=m}
+    var mp=M[pm],cheioAnt=mp&&mp.comp?mp.tot:null;
+    L.push({k:k,ym:ym,m:m,cmp:cmp,ant:cheioAnt!=null?cheioAnt:cmp,pm:mp});
+  }
+  var base=totC?0:0,cmpTot=0;L.forEach(function(r){if(r.cmp!=null)cmpTot+=r.cmp});
+  var ult=ids.filter(function(i){return i.slice(0,4)===ano}).pop(),mu=M[ult],ate=mu?(mu.n<mu.nd?" até "+("0"+mu.n).slice(-2)+"/"+ult.slice(5):""):"";
+  var K=kpi("","Passageiros em "+ano+ate,ent(totA),ent(nA?totA/nA:0)+" por dia, em média")+
+    kpi("c2","Contra "+ant+", mesmos dias",totC&&cmpTot?(function(p){return (p>0?"+":p<0?"−":"")+nf(Math.abs(p),1)+"%"})(100*(totC-cmpTot)/cmpTot):"—",totC&&cmpTot?ent(totC-cmpTot)+" passageiros de diferença":"sem meses comparáveis")+
+    (maior?kpi("c3","Mês de maior movimento",ucf(MES3[+maior.id.slice(5)-1])+"/"+maior.id.slice(2,4),ent(maior.tot)+" passageiros"):"");
+  var itens=L.map(function(r){return {l:MES3[r.k-1],vals:[r.m?r.m.tot:null,r.ant!=null&&(!r.m||r.m.comp||r.cmp!=null)?(r.m&&!r.m.comp&&r.cmp!=null?r.cmp:r.ant):null],extra:r.m?(r.m.fonte==="prov"?"provisório (sem fechamento)":(r.m.comp?"":"parcial"))+(r.m.comp?"":""):""}});
+  var tab='<table><thead><tr><th>Mês</th><th class="n">Passageiros</th><th class="n">Média por dia</th><th class="n">'+ant+'</th><th class="n">Var.</th><th>Situação</th></tr></thead><tbody>'+L.filter(function(r){return r.m}).map(function(r){
+    var m=r.m,v=r.cmp!=null&&r.cmp?100*(m.tot-r.cmp)/r.cmp:null,fech=FECH.filter(function(f){return f.id===m.id&&f.inicio===m.id+"-01"})[0];
+    return '<tr><td>'+ucf(MESES[r.k-1])+(m.comp?"":' <span class="nota">(1 a '+m.n+')</span>')+'</td><td class="n">'+ent(m.tot)+'</td><td class="n">'+ent(m.tot/m.n)+'</td><td class="n">'+(r.cmp!=null?ent(r.cmp):"—")+'</td><td class="n">'+(v==null?"—":(v>0?"+":v<0?"−":"")+nf(Math.abs(v),1)+"%")+'</td><td>'+(m.fonte==="prov"?"Provisório":(fech&&fech.numero?"Fechamento "+fech.numero:"Fechamentos"))+'</td></tr>'}).join("")+'</tbody></table>';
+  el.innerHTML=seg+'<div class="kpis">'+K+'</div><div class="linha2" style="grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)"><div class="card"><h3><span>'+ano+' × '+ant+', mês a mês</span><em>passageiros por mês de calendário</em></h3><div class="grafico" id="mGraf"></div><div class="leg" id="mLeg"></div></div>'+
+    '<div class="card"><h3><span>Tabela</span></h3><div class="rolagem">'+tab+'</div></div></div>'+
+    '<p class="nota" style="margin:0">Mês de calendário (dia 1 ao último dia), somando os dias dos fechamentos; meses sem fechamento vêm da bilhetagem e são provisórios. Mês em andamento é comparado com os mesmos dias do ano anterior.</p>';
+  graficoCombo($("#mGraf"),itens,[{k:"a",r:ano,cor:"#4a90d9",eixo:"e",tipo:"barra",fmt:ent,ef:fmtMil},{k:"b",r:ant,cor:"#e9892b",eixo:"e",tipo:"barra",fmt:ent,ef:fmtMil}],{titulo:"Passageiros por mês, "+ano+" e "+ant,cada:1});
+  legenda($("#mLeg"),[["a",ano,"#4a90d9"],["b",ant+" (mesmo mês)","#e9892b"]]);
+  el.querySelectorAll("#segAno button").forEach(function(b){b.onclick=function(){ST.ano=b.getAttribute("data-y");mensal()}});
+}
+
+/* ----- Por hora: passageiros e veículos em operação ----- */
+var ORD_H=[4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,0];
+var FX_H=[["Madrugada","00h–04h",[0,1,2,3,4]],["Pico da manhã","05h–07h",[5,6,7]],["Manhã","08h–10h",[8,9,10]],["Meio-dia (troca de turno escolar)","11h–13h",[11,12,13]],["Tarde","14h–15h",[14,15]],["Pico da tarde","16h–18h",[16,17,18]],["Noite","19h–23h",[19,20,21,22,23]]];
+function horas(){
+  var el=$("#horasConteudo");if(!X||!ST.mes){semX(el);return}
+  var b=X.meses[ST.mes],t=ST.h.t,H=b.horas&&b.horas[t];
+  var bar='<div class="ferr xb">'+selX("hMes","Mês",opMes(),ST.mes)+selX("hT","Tipo de dia",opT(false),t)+'<span class="nota">'+(H?"Média de "+H.dias+" "+T_ROT[t].toLowerCase()+" do mês":"")+'</span></div>';
+  function liga(){lig("hMes",mudaMes);lig("hT",function(v){ST.h.t=+v;horas()})}
+  if(!H){el.innerHTML=bar+'<div class="vazio">Sem '+T_ROT[t].toLowerCase()+' neste mês.</div>'+notasX(b);liga();return}
+  var P=H.pass,V=H.veic,tot=soma(P,function(x){return x}),h;
+  function pico(a,z){var m=a;for(h=a;h<=z;h++)if(P[h]>P[m])m=h;return m}
+  var pm=pico(4,10),pt=pico(14,20),fm=0;for(h=0;h<24;h++)if(H.vmax[h]>H.vmax[fm])fm=h;
+  var K=kpi("","Passageiros por dia",ent(tot),"média dos "+T_ROT[t].toLowerCase())+
+    kpi("c2","Pico da manhã",pm+"h",ent(P[pm])+" passageiros · "+ent(V[pm])+" veículos")+
+    kpi("c3","Pico da tarde",pt+"h",ent(P[pt])+" passageiros · "+ent(V[pt])+" veículos")+
+    kpi("c4","Frota máxima em operação",ent(H.fmax),"veículos ao mesmo tempo (às "+fm+"h)");
+  var maxPct=0,rows=FX_H.map(function(f){var p=soma(f[2],function(x){return P[x]}),v=soma(f[2],function(x){return V[x]})/f[2].length;maxPct=Math.max(maxPct,p);return {n:f[0],r:f[1],p:p,v:v}});
+  var tab='<table><thead><tr><th>Faixa</th><th>Horário</th><th class="n">Passageiros</th><th class="n">% do dia</th><th class="n">Veículos</th></tr></thead><tbody>'+rows.map(function(r){return '<tr><td>'+esc(r.n)+'</td><td>'+r.r+'</td><td class="n">'+ent(r.p)+'</td><td class="n">'+pct(100*r.p/tot)+'</td><td class="n">'+ent(r.v)+'</td></tr>'}).join("")+'</tbody></table>';
+  var g2=MOSTRA_PPV?'<div class="card" style="flex:1"><h3><span>Passageiros por veículo em operação</span><em>embarques da hora ÷ veículos em circulação</em></h3><div class="grafico" id="hGraf2"></div></div>':"";
+  el.innerHTML=bar+'<div class="kpis">'+K+'</div><div class="linha2" style="grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)"><div class="card"><h3><span>Passageiros e veículos por hora</span><em>média de um dia</em></h3><div class="grafico" id="hGraf"></div><div class="leg" id="hLeg"></div></div>'+
+    '<div class="card"><h3><span>Resumo por faixa</span></h3><div class="rolagem">'+tab+'</div></div></div>'+g2+notasX(b)+
+    '<p class="nota" style="margin:0">Veículos em operação: ônibus com viagem comercial em andamento na hora (rastreamento por GPS), sem saídas e recolhimentos da garagem e sem veículos fora de Foz. Madrugada: poucos veículos, valores sujeitos a conferência.</p>';
+  var itens=ORD_H.map(function(x){return {l:x+"h",vals:[P[x],V[x]],extra:"máx. "+H.vmax[x]+" veículos"}});
+  graficoCombo($("#hGraf"),itens,[{k:"p",r:"Passageiros por hora",cor:"#4a90d9",eixo:"e",tipo:"barra",fmt:ent,ef:fmtMil},{k:"v",r:"Veículos em operação (eixo direito)",cor:"#e9892b",eixo:"d",tipo:"linha",fmt:function(v){return nf(v,1)},ef:function(v){return NF0.format(v)}}],{titulo:"Passageiros e veículos por hora"});
+  legenda($("#hLeg"),[["p","Passageiros por hora","#4a90d9"],["v","Veículos em operação (eixo direito)","#e9892b"]]);
+  if(MOSTRA_PPV){var it2=ORD_H.map(function(x){return {l:x+"h",vals:[V[x]>=5&&x>3?P[x]/V[x]:null]}});
+    graficoCombo($("#hGraf2"),it2,[{k:"q",r:"Passageiros por veículo",cor:"#2a9d8f",eixo:"e",tipo:"barra",fmt:function(v){return nf(v,1)},ef:function(v){return NF0.format(v)}}],{titulo:"Passageiros por veículo"})}
+  liga();
+}
+
+/* ----- Lotação por linha ----- */
+function lotAgg(b){
+  var t=ST.l.t,fx=ST.l.fx,m={};
+  (b.lotacao||[]).forEach(function(r){if(t>=0&&r[1]!==t)return;if(fx>=0&&r[2]!==fx)return;
+    var a=m[r[0]]||(m[r[0]]={cod:r[0],v:0,p:0,cp:0,a80:0,a100:0});a.v+=r[3];a.p+=r[4];a.cp+=r[5];a.a80+=r[6];a.a100+=r[7]});
+  return Object.keys(m).map(function(k){var a=m[k];a.ppv=a.v?a.p/a.v:0;a.p80=a.cp?100*a.a80/a.cp:null;a.p100=a.cp?100*a.a100/a.cp:null;return a}).filter(function(a){return a.v>=ST.l.min})
+}
+function lotacao(){
+  var el=$("#lotConteudo");if(!X||!ST.mes){semX(el);return}
+  var b=X.meses[ST.mes],S=ST.l;
+  var bar='<div class="ferr xb">'+selX("lMes","Mês",opMes(),ST.mes)+selX("lT","Tipo de dia",opT(true),S.t)+selX("lF","Faixa horária",opFx(),S.fx)+
+    selX("lO","Ordenar por",[["ppv","Passageiros por viagem"],["pax","Total de passageiros"],["p80","% de viagens cheias (estim.)"]],S.ord)+
+    selX("lM","Mínimo de viagens",[[1,"Qualquer nº de viagens"],[10,"10 viagens ou mais"],[20,"20 viagens ou mais"],[50,"50 viagens ou mais"],[100,"100 viagens ou mais"]],S.min)+'</div>';
+  function liga(){lig("lMes",mudaMes);lig("lT",function(v){S.t=+v;lotacao()});lig("lF",function(v){S.fx=+v;lotacao()});lig("lO",function(v){S.ord=v;lotacao()});lig("lM",function(v){S.min=+v;lotacao()})}
+  var A=lotAgg(b);
+  if(!A.length){el.innerHTML=bar+'<div class="vazio">Sem viagens com estes filtros. Tente reduzir o mínimo de viagens ou escolher outra faixa.</div>';liga();return}
+  var chave={ppv:function(a){return a.ppv},pax:function(a){return a.p},p80:function(a){return a.p80==null?-1:a.p80}}[S.ord];
+  A.sort(function(a,c){return chave(c)-chave(a)});
+  if(!S.sel||!A.some(function(a){return a.cod===S.sel}))S.sel=A[0].cod;
+  var mx=Math.max.apply(null,A.map(function(a){return a.ppv}));
+  var tab='<table><thead><tr><th>#</th><th>Linha</th><th class="n">Viagens</th><th class="n">Passageiros</th><th class="n">Pass./viagem</th><th class="n" title="Estimativa">≥ 80%*</th><th class="n" title="Estimativa">≥ 100%*</th></tr></thead><tbody>'+A.map(function(a,i){
+    return '<tr class="lin'+(a.cod===S.sel?" on":"")+'" data-c="'+esc(a.cod)+'"><td>'+(i+1)+'</td><td><b>'+esc(a.cod)+'</b> '+esc(nomeL(a.cod))+'</td><td class="n">'+ent(a.v)+'</td><td class="n">'+ent(a.p)+'</td><td class="n">'+nf(a.ppv,1)+'</td><td class="n">'+(a.p80==null?"—":pct(a.p80,0))+'</td><td class="n">'+(a.p100==null?"—":pct(a.p100,0))+'</td></tr>'}).join("")+'</tbody></table>';
+  var a0=A.filter(function(a){return a.cod===S.sel})[0];
+  el.innerHTML=bar+'<div class="linha2 gl"><div class="card"><h3><span>Linhas mais lotadas</span><em>'+A.length+' linhas</em></h3><div class="rolagem">'+tab+'</div></div>'+
+    '<div class="card"><h3><span><b>'+esc(a0.cod)+'</b> '+esc(nomeL(a0.cod))+'</span><em>passageiros por viagem, por faixa</em></h3><div class="kpis" style="margin-bottom:8px">'+kpi("","Passageiros por viagem",nf(a0.ppv,1),ent(a0.v)+" viagens no filtro")+kpi("c2","Viagens ≥ 80% da capacidade*",a0.p80==null?"—":pct(a0.p80,0),"estimativa")+'</div><div class="grafico" id="lGraf"></div></div></div>'+notasX(b)+
+    '<p class="nota" style="margin:0">* Estimativa. A bilhetagem registra o embarque, não o desembarque: a ocupação é calculada acumulando os embarques ao longo da viagem contra a capacidade do veículo, o que tende a superestimar a lotação. Use o ranking de passageiros por viagem como referência principal. Linhas escolares ficam de fora. Só viagens com embarque registrado.</p>';
+  var perf=[];for(var f=0;f<X.faixas.length;f++){var v=0,p=0;(b.lotacao||[]).forEach(function(r){if(r[0]===a0.cod&&r[2]===f&&(S.t<0||r[1]===S.t)){v+=r[3];p+=r[4]}});perf.push({l:X.faixas[f],vals:[v>=3?p/v:null],extra:v?ent(v)+" viagens":"sem viagens"})}
+  graficoCombo($("#lGraf"),perf,[{k:"q",r:"Passageiros por viagem",cor:"#4a90d9",eixo:"e",tipo:"barra",fmt:function(v){return nf(v,1)},ef:function(v){return NF0.format(v)}}],{titulo:"Perfil da linha por faixa horária"});
+  el.querySelectorAll("tr.lin").forEach(function(tr){tr.onclick=function(){S.sel=tr.getAttribute("data-c");lotacao()}});
+  liga();
+}
+
+/* ----- Mapa de calor ----- */
+var MAP=null,TILE=null,TILE_K=null,CAMADA=null,AJUSTOU=null,LF="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/";
+var BASES={rua:["Mapa de ruas","https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}","Esri"],claro:["Mapa claro","https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}","Esri"],sat:["Satélite","https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}","Esri"],osm:["OpenStreetMap","https://tile.openstreetmap.org/{z}/{x}/{y}.png","© OpenStreetMap"]};
+var RAMPA=[[255,255,178],[254,204,92],[253,141,60],[240,59,32],[189,0,38]];
+function rampa(u){u=Math.max(0,Math.min(1,u))*(RAMPA.length-1);var i=Math.min(RAMPA.length-2,Math.floor(u)),f=u-i,a=RAMPA[i],c=RAMPA[i+1];return "rgb("+[0,1,2].map(function(k){return Math.round(a[k]+(c[k]-a[k])*f)}).join(",")+")"}
+function carregaLeaflet(ok,falha){
+  if(window.L)return ok();
+  var c=document.createElement("link");c.rel="stylesheet";c.href=LF+"leaflet.css";document.head.appendChild(c);
+  var s=document.createElement("script");s.src=LF+"leaflet.js";s.onload=ok;s.onerror=falha;document.head.appendChild(s);
+}
+function carregaHeat(m,ok,falha){
+  window.HEAT=window.HEAT||{};if(window.HEAT[m])return ok(window.HEAT[m]);
+  var b=X.meses[m];if(!b||!b.heat)return falha();
+  var s=document.createElement("script");s.src=b.heat+"?v="+Math.floor(Date.now()/600000);s.onload=function(){window.HEAT[m]?ok(window.HEAT[m]):falha()};s.onerror=falha;document.head.appendChild(s);
+}
+function msgMapa(t){var e=$("#mapaMsg");e.hidden=!t;if(t)e.textContent=t}
+function mapa(){
+  var S=ST.m;
+  if(!X||!ST.mes){$("#mapaBar").innerHTML="";msgMapa("Estes dados ainda não foram publicados. Gere-os com o Transparencia_extras e envie extras.js e heat_AAAA-MM.js para a mesma pasta desta página.");return}
+  msgMapa("Carregando o mapa…");
+  carregaHeat(ST.mes,function(H){
+    var linhas=H.l.slice().sort();
+    $("#mapaBar").innerHTML=selX("mMes","Mês",opMes(),ST.mes)+selX("mCam","Camada",[["emb","Embarques"],["int","Integrações"]],S.cam)+selX("mT","Tipo de dia",opT(true),S.t)+selX("mF","Faixa horária",opFx(),S.fx)+
+      selX("mL","Linha",[["","Todas as linhas"]].concat(linhas.map(function(c){return [c,c+" "+nomeL(c)]})),S.linha)+selX("mB","Fundo do mapa",Object.keys(BASES).map(function(k){return [k,BASES[k][0]]}),S.base);
+    lig("mMes",mudaMes);lig("mCam",function(v){S.cam=v;mapa()});lig("mT",function(v){S.t=+v;mapa()});lig("mF",function(v){S.fx=+v;mapa()});lig("mL",function(v){S.linha=v;mapa()});lig("mB",function(v){S.base=v;mapa()});
+    carregaLeaflet(function(){msgMapa(null);desenhaMapa(H)},function(){msgMapa("Não foi possível carregar a biblioteca do mapa. Verifique a conexão e tente de novo.")});
+  },function(){$("#mapaBar").innerHTML=selX("mMes","Mês",opMes(),ST.mes);lig("mMes",mudaMes);msgMapa("Este mês ainda não tem mapa de calor publicado.")});
+}
+function desenhaMapa(H){
+  var S=ST.m,b=X.meses[ST.mes];
+  if(!MAP){MAP=L.map("mapaDiv",{preferCanvas:true}).setView([-25.5478,-54.5882],12)}
+  if(TILE_K!==S.base){if(TILE)MAP.removeLayer(TILE);TILE=L.tileLayer(BASES[S.base][1],{maxZoom:19,attribution:BASES[S.base][2]}).addTo(MAP);TILE_K=S.base}
+  if(CAMADA){MAP.removeLayer(CAMADA);CAMADA=null}
+  var int=S.cam==="int",li=S.linha?H.l.indexOf(S.linha):-1,acc={},tot=0,nd=0;
+  b.ndias.forEach(function(n,i){if(S.t<0||S.t===i)nd+=n});
+  H.r.forEach(function(r){var t=Math.floor(r[2]/7),fx=r[2]%7;
+    if(S.t>=0&&t!==S.t)return;if(S.fx>=0&&fx!==S.fx)return;if(S.linha&&r[1]!==li)return;if((r[3]===21)!==int)return;
+    acc[r[0]]=(acc[r[0]]||0)+r[4];tot+=r[4]});
+  var ks=Object.keys(acc),vs=ks.map(function(k){return acc[k]}).sort(function(a,c){return a-c}),p95=vs.length?vs[Math.min(vs.length-1,Math.floor(vs.length*0.95))]:1;
+  var g=L.layerGroup(),dl=H.passo[0]/2,dn=H.passo[1]/2,rd=L.canvas({padding:0.5}),rot=int?"integrações":"embarques";
+  ks.forEach(function(k){var c=H.c[+k],v=acc[k];
+    L.rectangle([[c[0]-dl,c[1]-dn],[c[0]+dl,c[1]+dn]],{renderer:rd,stroke:false,fillColor:rampa(Math.sqrt(v/p95)),fillOpacity:0.72})
+      .bindTooltip(ent(v)+" "+rot+" no mês"+(nd?" (≈ "+ent(v/nd)+" por dia)":""),{sticky:true}).addTo(g)});
+  g.addTo(MAP);CAMADA=g;
+  if(ks.length&&AJUSTOU!==ST.mes){try{MAP.fitBounds(g.getBounds(),{padding:[20,20]})}catch(e){}AJUSTOU=ST.mes}
+  setTimeout(function(){MAP.invalidateSize()},50);
+  $("#mapaLeg").innerHTML=ks.length?'<span>Menos</span><i></i><span>Mais ('+rot+' por célula de ~200 m; escala até o percentil 95)</span><span style="margin-left:auto">'+ent(tot)+' '+rot+' em '+ent(ks.length)+' células</span>':"Sem registros com estes filtros.";
+  $("#mapaNota").textContent="O ponto de cada embarque é a posição do ônibus no momento da validação do cartão (GPS), agrupada em células de cerca de 200 m. Células com poucos registros no mês e linhas escolares ficam de fora, e não há filtro por perfil de passageiro. "+(b.completo?"":"Mês em andamento: dados até "+dtbr(b.periodo[1])+".");
+}
+
+/* ----- Linhas que mais integram (aba Curiosidades) ----- */
+function integHtml(){
+  if(!X||!ST.mes)return "";
+  var b=X.meses[ST.mes],S=ST.i,pares={},env={},rec={},tot=0;
+  (b.integ||[]).forEach(function(r){if(S.t>=0&&r[2]!==S.t)return;if(S.fx>=0&&r[3]!==S.fx)return;
+    var k=r[0]+">"+r[1],a=pares[k]||(pares[k]={o:r[0],d:r[1],n:0,s:0});a.n+=r[4];a.s+=r[4]*r[5];env[r[0]]=(env[r[0]]||0)+r[4];rec[r[1]]=(rec[r[1]]||0)+r[4];tot+=r[4]});
+  function top(o,n){return Object.keys(o).map(function(k){return [k,o[k]]}).sort(function(a,c){return c[1]-a[1]}).slice(0,n)}
+  var P=Object.keys(pares).map(function(k){return pares[k]}).sort(function(a,c){return c.n-a.n}).slice(0,10);
+  function nl(c){return '<b>'+esc(c)+'</b> <small>'+esc(nomeL(c))+'</small>'}
+  var vazio='<li><span>Sem dados com estes filtros</span><span></span></li>';
+  return '<div class="card cur cheio"><h3><span>Linhas que mais integram</span><em>troca de linha sem nova tarifa, até 1h30 depois</em></h3>'+
+    '<div class="ferr xb">'+selX("iMes","Mês",opMes(),ST.mes)+selX("iT","Tipo de dia",opT(true),S.t)+selX("iF","Faixa horária",opFx(),S.fx)+'<span class="nota">'+ent(tot)+' integrações no filtro</span></div>'+
+    '<div class="tres"><div><h4>Pares que mais integram</h4><ol class="rank">'+(P.length?P.map(function(p){return '<li><span>'+nl(p.o)+' → '+nl(p.d)+'</span><span>'+ent(p.n)+' <small>· '+nf(p.s/p.n,0)+' min</small></span></li>'}).join(""):vazio)+'</ol></div>'+
+    '<div><h4>Linhas que mais enviam passageiros</h4><ol class="rank">'+(tot?top(env,8).map(function(z){return '<li><span>'+nl(z[0])+'</span><span>'+ent(z[1])+' <small>· '+pct(100*z[1]/tot,0)+'</small></span></li>'}).join(""):vazio)+'</ol></div>'+
+    '<div><h4>Linhas que mais recebem passageiros</h4><ol class="rank">'+(tot?top(rec,8).map(function(z){return '<li><span>'+nl(z[0])+'</span><span>'+ent(z[1])+' <small>· '+pct(100*z[1]/tot,0)+'</small></span></li>'}).join(""):vazio)+'</ol></div></div>'+
+    '<p class="nota" style="margin:8px 0 0">O tempo é o intervalo entre os dois embarques (inclui a viagem), não a espera na troca. Pares com poucas integrações no mês ficam de fora. Linhas escolares não entram.</p></div>';
+}
+function ligaInteg(){lig("iMes",function(v){ST.mes=v;curiosidades()});lig("iT",function(v){ST.i.t=+v;curiosidades()});lig("iF",function(v){ST.i.fx=+v;curiosidades()})}
 
 /* ---------- glossário ---------- */
 $("#gloss").innerHTML=[
@@ -587,11 +808,17 @@ $("#gloss").innerHTML=[
  ["Frota climatizada","Percentual de veículos com ar-condicionado (padron com ar e articulados) sobre a frota informada. Microônibus ficam fora do cálculo porque o demonstrativo não informa a climatização."],
  ["Custo por passageiro","Custo total do sistema dividido pelo total de passageiros transportados no período."],
  ["Quilometragem por linha e por dia","Quilometragem produtiva medida pela telemetria dos veículos (sem saídas e recolhimentos da garagem). Pode diferir da quilometragem do contrato usada no custo."],
+ ["Por hora","Passageiros por hora: distribuição dos embarques registrados pela bilhetagem, ajustada ao total diário. Veículos em operação: ônibus com viagem comercial em andamento na hora, pelo GPS, sem saídas e recolhimentos da garagem."],
+ ["Lotação (estimativa)","A bilhetagem registra o embarque, não o desembarque. A ocupação é estimada acumulando os embarques ao longo da viagem, o que tende a superestimar a lotação. O ranking principal é o de passageiros por viagem."],
+ ["Pares de integração","Linha de origem e linha de destino de uma integração temporal. O tempo é o intervalo entre os dois embarques."],
+ ["Mapa de calor","Concentração de embarques (ou integrações) em células de cerca de 200 m, pela posição do ônibus na validação do cartão. Células com poucos registros e linhas escolares ficam de fora."],
+ ["Dado provisório","Mês ainda sem fechamento da prestação de contas: o total vem direto da bilhetagem e pode mudar quando o fechamento for publicado."],
+ ["Tipo de dia","Dia útil, sábado ou domingo/feriado conforme a operação real do dia: um dia atípico em que a frota operou como dia útil conta como dia útil."],
  ["Fonte dos dados","Passageiros: sistema de bilhetagem eletrônica. Quilometragem: medição do contrato e telemetria. Valores: prestação de contas do Foztrans. Nenhum dado identifica passageiros."]
 ].map(function(g){return "<dt>"+esc(g[0])+"</dt><dd>"+esc(g[1])+"</dd>"}).join("");
 
 /* ---------- seletores, abas, utilidades ---------- */
-var ABAS=[["resumo","Resumo"],["linhas","Linhas"],["gratuidades","Gratuidades"],["custo","Custo e quem paga"],["frota","Frota"],["evolucao","Evolução"],["curiosidades","Curiosidades"],["saiba","Entenda os números"]],ABA="resumo";
+var ABAS=[["resumo","Resumo"],["linhas","Linhas"],["gratuidades","Gratuidades"],["custo","Custo e quem paga"],["frota","Frota"],["evolucao","Evolução"]].concat(window.EXTRAS?[["mensal","Mês a mês"],["horas","Por hora"],["lotacao","Lotação"],["mapa","Mapa de calor"]]:[],[["curiosidades","Curiosidades"],["saiba","Entenda os números"]]),ABA="resumo";
 $("#abas").innerHTML=ABAS.map(function(a){return '<button type="button" role="tab" data-aba="'+a[0]+'" aria-selected="false">'+a[1]+'</button>'}).join("");
 var anos=[];FECH.forEach(function(f){var y=f.id.slice(0,4);if(anos.indexOf(y)<0)anos.push(y)});anos.reverse();
 $("#selAno").innerHTML=anos.map(function(y){return '<option value="'+y+'">'+y+'</option>'}).join("");
@@ -602,9 +829,9 @@ function preencheMes(){
 function marcaSel(){$("#selAno").value=atual.id.slice(0,4);preencheMes();$("#selMes").value=atual.id}
 $("#selAno").onchange=function(){preencheMes();troca($("#selMes").value)};
 $("#selMes").onchange=function(){troca($("#selMes").value)};
-function troca(id){atual=FECH.filter(function(f){return f.id===id})[0]||atual;selL=null;busca="";var b=$("#busca");if(b)b.value="";desenhaTudo()}
+function troca(id){atual=FECH.filter(function(f){return f.id===id})[0]||atual;if(X&&X.meses&&X.meses[id])ST.mes=id;selL=null;busca="";var b=$("#busca");if(b)b.value="";desenhaTudo()}
 function desenhaAba(){
-  switch(ABA){case "resumo":resumo();break;case "linhas":linhas();break;case "gratuidades":gratuidades();break;case "custo":custo();break;case "frota":frota();break;case "evolucao":evolucao();break;case "curiosidades":curiosidades();break}
+  switch(ABA){case "resumo":resumo();break;case "linhas":linhas();break;case "gratuidades":gratuidades();break;case "custo":custo();break;case "frota":frota();break;case "evolucao":evolucao();break;case "curiosidades":curiosidades();break;case "mensal":mensal();break;case "horas":horas();break;case "lotacao":lotacao();break;case "mapa":mapa();break}
 }
 function desenhaTudo(){
   $("#chipPax").textContent=ent(atual.passageiros.total);
@@ -636,7 +863,7 @@ var temp=null;
 function aoRedimensionar(){clearTimeout(temp);temp=setTimeout(function(){desenhaAba();postAltura()},120)}
 window.addEventListener("resize",aoRedimensionar);
 var abaAntes=null;
-window.addEventListener("beforeprint",function(){abaAntes=ABA;ABAS.forEach(function(a){ABA=a[0];desenhaAba()});ABA=abaAntes});
+window.addEventListener("beforeprint",function(){abaAntes=ABA;ABAS.forEach(function(a){if(a[0]==="mapa")return;ABA=a[0];desenhaAba()});ABA=abaAntes});
 window.addEventListener("afterprint",function(){abre(abaAntes||ABA)});
 marcaSel();
 gratuidades();custo();frota();evolucao();curiosidades();linhas();
